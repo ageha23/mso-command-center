@@ -1,8 +1,116 @@
 {
-  "lastRun": "2026-11-30T23:56:56.485728+00:00",
+  "lastRun": "2026-12-02T08:33:39.558912+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 19,
+  "addedThisRun": 13,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHZXemFjZF9XWkFvUS1GWDI1VnJ1NmtsNEVDT3kyUFRqYjR0a3R5NzRvUHVNNTlCRUVpOUZWbE0xT01NVEEwVVNtZi1PbDJ0UHNucm1TWEY1Vm5KNENjQzRTNXdCUk9obmlfV096Z3NTU2JqT0dyN1prelpoc1NLNWtvTnpKWjZqVXJNVmRPTlRfck05X2hfMmNPQ2c?oc=5",
+      "type": "article",
+      "title": "European AI-first law firm aims to become English ABS - Legal Futures",
+      "date": "2026-12-02",
+      "source": "Legal Futures",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWHZXemFjZF9XWkFvUS1GWDI1VnJ1NmtsNEVDT3kyUFRqYjR0a3R5NzRvUHVNNTlCRUVpOUZWbE0xT01NVEEwVVNtZi1PbDJ0UHNucm1TWEY1Vm5KNENjQzRTNXdCUk9obmlfV096Z3NTU2JqT0dyN1prelpoc1NLNWtvTnpKWjZqVXJNVmRPTlRfck05X2hfMmNPQ2c?oc=5",
+      "snippet": "European AI-first law firm aims to become English ABS &nbsp;&nbsp; Legal Futures"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VWJjN3RnVGdYcVVEVlR1SzVqeGxWeVVDZC1WNlhYZnJlRmRoMWROMzFQNXNheXM0UG5TQmFfTmR4NFFiaElERlhlSkhGVXRJNGFsV3lNdDJ0bFU?oc=5",
+      "type": "article",
+      "title": "5 Best Credit Repair Companies of December 2026 - MONEY",
+      "date": "2026-12-02",
+      "source": "MONEY",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VWJjN3RnVGdYcVVEVlR1SzVqeGxWeVVDZC1WNlhYZnJlRmRoMWROMzFQNXNheXM0UG5TQmFfTmR4NFFiaElERlhlSkhGVXRJNGFsV3lNdDJ0bFU?oc=5",
+      "snippet": "5 Best Credit Repair Companies of December 2026 &nbsp;&nbsp; MONEY"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWMtRWt3ajdDZVQxd3pUYUptU3hlU2Zqc2hITGdBTEd0aVV4NmtyeTlNLThWWjN1ZWJaX1RVczB1cWIwMnY1bGs3bGpoazZHcDBReDlRWDN6OHZiU1dWSGd1RWRwN0luU3ZyYUVoWDRfOG1zNHB5RTJWemlfSjM0UzVqNE81UQ?oc=5",
+      "type": "article",
+      "title": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It - JD Supra",
+      "date": "2026-12-01",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWMtRWt3ajdDZVQxd3pUYUptU3hlU2Zqc2hITGdBTEd0aVV4NmtyeTlNLThWWjN1ZWJaX1RVczB1cWIwMnY1bGs3bGpoazZHcDBReDlRWDN6OHZiU1dWSGd1RWRwN0luU3ZyYUVoWDRfOG1zNHB5RTJWemlfSjM0UzVqNE81UQ?oc=5",
+      "snippet": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0pnbmxuNFQwbDc5RnVRYmtmVnNTTDdvVkU4eEtfNElEd01jamlnTUlpUDY2SUFScXlOMTYzMXM5UllyWld6ZXliamJXSTVNUUtVb3ptcUFBR24zVlNlYlN5VlV2dWcya01hcUNmU2d3THdEendCYlB4el9wVFdaUkozdExTTElGUy1RMzhRUXZzdkxwMlAwV3ZabkVXWU5oM0xubk1xZkRtaktZdEVpT2FMcHBUbE5MNFZUenptVQ?oc=5",
+      "type": "article",
+      "title": "6 Arizona Republic projects honored in national journalism competition - azcentral.com and The Arizona Republic",
+      "date": "2026-12-01",
+      "source": "azcentral.com and The Arizona Republic",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0pnbmxuNFQwbDc5RnVRYmtmVnNTTDdvVkU4eEtfNElEd01jamlnTUlpUDY2SUFScXlOMTYzMXM5UllyWld6ZXliamJXSTVNUUtVb3ptcUFBR24zVlNlYlN5VlV2dWcya01hcUNmU2d3THdEendCYlB4el9wVFdaUkozdExTTElGUy1RMzhRUXZzdkxwMlAwV3ZabkVXWU5oM0xubk1xZkRtaktZdEVpT2FMcHBUbE5MNFZUenptVQ?oc=5",
+      "snippet": "6 Arizona Republic projects honored in national journalism competition &nbsp;&nbsp; azcentral.com and The Arizona Republic"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0J2amJ6VWhSaExCbGtYOHlNNUt2LWE4WlVoRkprYWNtVWlLNUdRb3lNT2NpSW82U2hqaFhoOHBDVUNBV2FCTVFwM3hMWG5SSEFnRHctRlFuVy1KbUhBclpfQVZITkd6bC1mNWtBdE1fWXVqcThXSUhpVS1yNkFoNGY3dVBhMDhadE1FdmY1dEY0Z2NHMkxCcWJNZ1NiYWt0VzhNbVlfcmhJYzZxWkQyMmlkZE83Y0EzUVhKSjNzUEswQQ?oc=5",
+      "type": "article",
+      "title": "SRA launches Corporate Strategy consultation as it plans ‘regulatory and professional reset’ - Today's Family Lawyer",
+      "date": "2026-12-01",
+      "source": "Today's Family Lawyer",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0J2amJ6VWhSaExCbGtYOHlNNUt2LWE4WlVoRkprYWNtVWlLNUdRb3lNT2NpSW82U2hqaFhoOHBDVUNBV2FCTVFwM3hMWG5SSEFnRHctRlFuVy1KbUhBclpfQVZITkd6bC1mNWtBdE1fWXVqcThXSUhpVS1yNkFoNGY3dVBhMDhadE1FdmY1dEY0Z2NHMkxCcWJNZ1NiYWt0VzhNbVlfcmhJYzZxWkQyMmlkZE83Y0EzUVhKSjNzUEswQQ?oc=5",
+      "snippet": "SRA launches Corporate Strategy consultation as it plans ‘regulatory and professional reset’ &nbsp;&nbsp; Today's Family Lawyer"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMimAJBVV95cUxQd200bUJuVmFIekxfQUUzb2RFcTJnREE2dVVxVlY5cFVwZFE5WkFIMG04SkV6a0t2c3A0SU5rZ25UUnl3YWhvUkZidDY4MV81RUk3bXotVkxTMGNhSlR1VTRydjR2ZktsQWJDWG9menlzSTh5MEc4NWl4Y2N6Nm0xSDhYSGVPVkV0dnRTelp4QkhzdDNRV2toTUIySXRvSmxGemQyUlVBV2ZTTGgyMkZWS2lvcU9vSVhUVHp1eWxqWkdIMUVQS1MyakN0SkYxT0VrWFAxRzhpOVVHaDJFRmZiZnZxbC1lRXR3aGpnbEpOTzVHdjEwcFlidk5LWllYSFpWRUVJZkR4NDhuWURERWo1VHJ2LXJMTWxo?oc=5",
+      "type": "article",
+      "title": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy - TradingView",
+      "date": "2026-12-01",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQd200bUJuVmFIekxfQUUzb2RFcTJnREE2dVVxVlY5cFVwZFE5WkFIMG04SkV6a0t2c3A0SU5rZ25UUnl3YWhvUkZidDY4MV81RUk3bXotVkxTMGNhSlR1VTRydjR2ZktsQWJDWG9menlzSTh5MEc4NWl4Y2N6Nm0xSDhYSGVPVkV0dnRTelp4QkhzdDNRV2toTUIySXRvSmxGemQyUlVBV2ZTTGgyMkZWS2lvcU9vSVhUVHp1eWxqWkdIMUVQS1MyakN0SkYxT0VrWFAxRzhpOVVHaDJFRmZiZnZxbC1lRXR3aGpnbEpOTzVHdjEwcFlidk5LWllYSFpWRUVJZkR4NDhuWURERWo1VHJ2LXJMTWxo?oc=5",
+      "snippet": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy &nbsp;&nbsp; TradingView"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd21ONEcwRk12eXBtMW5UeEVSeWJYb25WRVR5RFI5c2RtOUhrN0gxaGpvYlF0QkVudWdxYl9Wc0g4SFJmUlVFNGZvQjRKUG40SUtoSEZ5NUpHS0syNS1Pd3VVUW41U01XdnJzVjlJblJxdDFJem5MMXRBU3BhZk50cnp3NjdHUlJLZWtVV2owYUVRb0xneS1yeXRJaHZsSV9ieUh5VUs0dmRRUno0emdiaUFIZkM5ZXFyOGcwSXpOVkU5SEVEUkxwbEM3ejNPSnZ4SjBNSFYtbTU?oc=5",
+      "type": "article",
+      "title": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It - Legal 500",
+      "date": "2026-12-01",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd21ONEcwRk12eXBtMW5UeEVSeWJYb25WRVR5RFI5c2RtOUhrN0gxaGpvYlF0QkVudWdxYl9Wc0g4SFJmUlVFNGZvQjRKUG40SUtoSEZ5NUpHS0syNS1Pd3VVUW41U01XdnJzVjlJblJxdDFJem5MMXRBU3BhZk50cnp3NjdHUlJLZWtVV2owYUVRb0xneS1yeXRJaHZsSV9ieUh5VUs0dmRRUno0emdiaUFIZkM5ZXFyOGcwSXpOVkU5SEVEUkxwbEM3ejNPSnZ4SjBNSFYtbTU?oc=5",
+      "snippet": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHl0cWRnY3BPaE9YXzlCbG1YWVkzdXQ2UU40NDMwTkprTkl3VjJCME43bEFhMlZyU245WWs1TS1yZzk4NVluS1VFdmluNmk0dHBzT3pPaXpSUW1iTTVUUF9oci1QcG9IZU9hV1VoZU5WMHZpLVBvbFB3T09FY2dtT2p0MmtnSGQ4dmJWaUpSaHhIeHJlcHREQ0FjdlRYSlp5MzRMVFZtZ2pfNmwtNGNySXJBOWcxVHBRbmc?oc=5",
+      "type": "article",
+      "title": "How Law Firms Can Use Alumni Relations to Drive Business Development - The Social Media Butterfly",
+      "date": "2026-12-01",
+      "source": "The Social Media Butterfly",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHl0cWRnY3BPaE9YXzlCbG1YWVkzdXQ2UU40NDMwTkprTkl3VjJCME43bEFhMlZyU245WWs1TS1yZzk4NVluS1VFdmluNmk0dHBzT3pPaXpSUW1iTTVUUF9oci1QcG9IZU9hV1VoZU5WMHZpLVBvbFB3T09FY2dtT2p0MmtnSGQ4dmJWaUpSaHhIeHJlcHREQ0FjdlRYSlp5MzRMVFZtZ2pfNmwtNGNySXJBOWcxVHBRbmc?oc=5",
+      "snippet": "How Law Firms Can Use Alumni Relations to Drive Business Development &nbsp;&nbsp; The Social Media Butterfly"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTBHTGhyMUNlR0dQMjdtQTNNZHpsV1kwZDZUX19Xenh3NGIybUZUc0YzT3R1MEJVdk0tQld6am1TOENpTUZxOTE3Y2JsV0JvRjYzYkp4Mkd1dW9mejZZTE41N2w4SzRKdjFPdmpaME41YVFtTFNfT0ZJbm1qUE5kaDJXbXVrX0U4ODVzN3QxR2lJeUxhQVVTaw?oc=5",
+      "type": "article",
+      "title": "Oklahoma and Tulsa Counties had 908 eviction cases Thanksgiving week - The Journal Record",
+      "date": "2026-12-01",
+      "source": "The Journal Record",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTBHTGhyMUNlR0dQMjdtQTNNZHpsV1kwZDZUX19Xenh3NGIybUZUc0YzT3R1MEJVdk0tQld6am1TOENpTUZxOTE3Y2JsV0JvRjYzYkp4Mkd1dW9mejZZTE41N2w4SzRKdjFPdmpaME41YVFtTFNfT0ZJbm1qUE5kaDJXbXVrX0U4ODVzN3QxR2lJeUxhQVVTaw?oc=5",
+      "snippet": "Oklahoma and Tulsa Counties had 908 eviction cases Thanksgiving week &nbsp;&nbsp; The Journal Record"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGs0MEhva2JBNEw5MzF0ZEZUa1oxaHh6QTB2RTN1dXVNU0JzZDVNeE1SQ1RzbVRQTGdjME9WM1RqOTdYcEFhWjhfaDdIa0FtcWV1U1g5T2d1cmFtSHBvaXBDY1ZGaV9NMzd0UC1JTENrVVlrQnNyS1E4dG56eFhHSWU4eFFlTWlERm5WQkxQQy1xZUZqOV80b1hLZ2JXcjZlcHFfS250TlRHOURFQVNXSmp3eFp3MGc?oc=5",
+      "type": "article",
+      "title": "Foreign Arbitration Venue Does Not Exclude Indian Courts’ Jurisdiction: Supreme Court - TaxGuru",
+      "date": "2026-12-01",
+      "source": "TaxGuru",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGs0MEhva2JBNEw5MzF0ZEZUa1oxaHh6QTB2RTN1dXVNU0JzZDVNeE1SQ1RzbVRQTGdjME9WM1RqOTdYcEFhWjhfaDdIa0FtcWV1U1g5T2d1cmFtSHBvaXBDY1ZGaV9NMzd0UC1JTENrVVlrQnNyS1E4dG56eFhHSWU4eFFlTWlERm5WQkxQQy1xZUZqOV80b1hLZ2JXcjZlcHFfS250TlRHOURFQVNXSmp3eFp3MGc?oc=5",
+      "snippet": "Foreign Arbitration Venue Does Not Exclude Indian Courts’ Jurisdiction: Supreme Court &nbsp;&nbsp; TaxGuru"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlF3UEUyY010MmVwQXAtLURPZGphdmtPMzZuNHlmUW0wc1U5V3I5UUZKckJWQ01JVXo0aW84dGhyUnJGdEl5ZklVQ0I0NDB1QWRsQXVHNGRNd3pPV29DS3VkTGJUNm45aHRUV3VWYm5mbnNzRUpqVEhSY0I5dmo1bks4LUlGSDUzOW1XNnZFemoyUlVLVFF1N0t6UTBPX2toMDM3dy1ULXM4TGlBcG9ySnZGRjI0b3NybWdCY21CRno0YXJkLVpnYk1qMFVZZw?oc=5",
+      "type": "article",
+      "title": "Henderson Loggie’s Shona Campbell on private equity and the next generation of partners - Scottish Financial News",
+      "date": "2026-12-01",
+      "source": "Scottish Financial News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlF3UEUyY010MmVwQXAtLURPZGphdmtPMzZuNHlmUW0wc1U5V3I5UUZKckJWQ01JVXo0aW84dGhyUnJGdEl5ZklVQ0I0NDB1QWRsQXVHNGRNd3pPV29DS3VkTGJUNm45aHRUV3VWYm5mbnNzRUpqVEhSY0I5dmo1bks4LUlGSDUzOW1XNnZFemoyUlVLVFF1N0t6UTBPX2toMDM3dy1ULXM4TGlBcG9ySnZGRjI0b3NybWdCY21CRno0YXJkLVpnYk1qMFVZZw?oc=5",
+      "snippet": "Henderson Loggie’s Shona Campbell on private equity and the next generation of partners &nbsp;&nbsp; Scottish Financial News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbWRBYk81MFpqQkNNLXpBem1uZF93a1hVZzlhMGRuYktMNkg5UGRCSDdEX2FFWFdLdS1za1lwQkhCeHBPZzRGcm85M0RROGc3akJ4RnBaMEJGT0N6WW1zNU5RYzgwdjVUN1k0LUo5dUwtRGVVSnJhbDF3VVZIVEVySmlfNE1wbHJxOU1oanE1LTdjaEN0SklWOFBGanc1b0ZCRDYzY09KaXRvUDk3bHlLRWFET0NuMW5BUTNJTXdyOEVBT2Z3TzBfZllXNUV4YUdrVmJpY2NiQXlwbC1KbXJ5eUZDc2NDaFJER0ZQMEpULURYSTB0aS1xZElR?oc=5",
+      "type": "article",
+      "title": "U.S. News & World Report wades into wealth management rankings, adds advisor summit for 2027, eyeing the void left by the Forbes/Shook scandal - RIABiz",
+      "date": "2026-12-01",
+      "source": "RIABiz",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbWRBYk81MFpqQkNNLXpBem1uZF93a1hVZzlhMGRuYktMNkg5UGRCSDdEX2FFWFdLdS1za1lwQkhCeHBPZzRGcm85M0RROGc3akJ4RnBaMEJGT0N6WW1zNU5RYzgwdjVUN1k0LUo5dUwtRGVVSnJhbDF3VVZIVEVySmlfNE1wbHJxOU1oanE1LTdjaEN0SklWOFBGanc1b0ZCRDYzY09KaXRvUDk3bHlLRWFET0NuMW5BUTNJTXdyOEVBT2Z3TzBfZllXNUV4YUdrVmJpY2NiQXlwbC1KbXJ5eUZDc2NDaFJER0ZQMEpULURYSTB0aS1xZElR?oc=5",
+      "snippet": "U.S. News & World Report wades into wealth management rankings, adds advisor summit for 2027, eyeing the void left by the Forbes/Shook scandal &nbsp;&nbsp; RIABiz"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW1mQlF1enZUSmV4cWdCTU1wbEVwTXlBeUFNVUxuWGdUREx3M2dTMTcyWkxfeURXTmJ1bTFrOS1oaXphRHVRMVlyOG9KX1RDU3BaTk9IOVA4VWVDZmhQekhxM3VBcjJ4Rm5rV0VjSUNXemJXTThtZGRacEtsbFRkS2QxVGdyNlBxQ0NEdWxtT2hEelZ6eXpNTGF3SXg4WGM0ak5ZYW5Rd216UXBvNUswMEZnUzJHZ2JN?oc=5",
       "type": "article",
@@ -137,6 +245,15 @@
       "source": "The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMy1DOEExVXdyZmY4SFY2MGN6TUpqQ3gwRnFHdXFDNEZvd0dUeTQ5ckQ0MmpsV196MWZaeUx1LWFnQ0NNYWV4c2FoSE82bGI1UDJ4MnZrb0ozdHJnZnc4cUpEdmIzSm5hX2s0Sl9TVU5YbGJ5ZWxmN1pUUk45bUR2cnd2anduN0lyVmd3WXB1dkJHTW8ySUh3VjB0VFRpY0xyQ0wxNGQxQUJnd2FYdlpsUGJn?oc=5",
       "snippet": "PE-Backed Firms Have 2027 to Build an Exit-Ready India GCC, GrowGCC Report Says &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVdZWWJSMDdHMTR2QXVTUXAyREtDUXdFUEd6TUpHS0QzWFByT19uS0lkSjl4cVV2TmFjeVc4WmVrbERCdWhXWkFkUmlyZHVmc1YwZVZLWnBqbWRPUzZMdUxieU9xc0JCV2syWG1MeTU1UU14S2hKbGZsM29DR3RrbWJYNUhBNXp1LVhXWlVGSmxRTWJhXzJkOEY1d3pDajZ4d1FPdENVRl9rR2hjOU5EUmhR0gFWQVVfeXFMUDE4S3RjZUV5cGphVGlfY2xUVjc5Z1pVRm5wTElLc0FXdWgyTnlWTEV6eHJMd0ptRkxNdnd0QkpNbmtkTUN2MG5sODYtNjdmLUJqQk5BWWc?oc=5",
+      "type": "article",
+      "title": "Alabama Agrees To Reforms In DOJ Prison Conditions Case - Law360",
+      "date": "2026-11-30",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVdZWWJSMDdHMTR2QXVTUXAyREtDUXdFUEd6TUpHS0QzWFByT19uS0lkSjl4cVV2TmFjeVc4WmVrbERCdWhXWkFkUmlyZHVmc1YwZVZLWnBqbWRPUzZMdUxieU9xc0JCV2syWG1MeTU1UU14S2hKbGZsM29DR3RrbWJYNUhBNXp1LVhXWlVGSmxRTWJhXzJkOEY1d3pDajZ4d1FPdENVRl9rR2hjOU5EUmhR0gFWQVVfeXFMUDE4S3RjZUV5cGphVGlfY2xUVjc5Z1pVRm5wTElLc0FXdWgyTnlWTEV6eHJMd0ptRkxNdnd0QkpNbmtkTUN2MG5sODYtNjdmLUJqQk5BWWc?oc=5",
+      "snippet": "Alabama Agrees To Reforms In DOJ Prison Conditions Case &nbsp;&nbsp; Law360"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXhEd294RlhNMUJ3Vlpxa0Vsdmd6LUlBSHFTcTh5cXlHb2VxZnd4dGNVLVZncDJrU0ZZd2dEOU5SZ0oxQ2dpcHkyaUxHMTZ6aU10b3E4NVRfNXpBdl81SFB4MUx5a1FBazV3RXBYb2ZMT1FPWjNNSEFhTFJ3S0dRUDJOWEllSURia1h5XzdzbEJ5cGwteE8zY2FyX3NqZDJfS3lSdW1ERQ?oc=5",
@@ -1235,123 +1352,6 @@
       "source": "Legal 500",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeDNWQUl6bDhNQTlQbWlXT2R1RzFyTnlmaWtBd0JkYWF5Z20ybVZLWHJGR0xxdHhXQTB5bDhJVVNkZVBVRHhtcURrM2tORkk4MWVhM0lSVXhOWkRHdDVyRWFncVNZbW8zZmFHRmp4bl9POC1URTVFdTdaMlJvTTdYNGlxbms0T09ybDNUWjE1eFVQa3N6WmI2bTBIWkZkMUNQaVg4TmwzWC1CWWlobGZfMjhndjN0Q1ljaEJ0eU94UVZaVGJ2YVVEa0RHRjNfSUFOTGIxWG9XQk85ZC1Vc1RtYjhjbDE?oc=5",
       "snippet": "More Flexibility On Form S-8: Key Takeaways From Recent SEC Staff Guidance &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUNNTmJLeXh0RTR5TlFVc2VVbFVCWFBFUENzbEpEQW9qZ19KR1RrdWNaME96MWJ4d3JhUndPQTZocTV6bGxnX293RjEyNFNjN0JRRTQ3YnV3WDktdDBCVFJnYTFOUnRjbUtmbDdaMGZob0VHTHpUTU9KSU42NEtvM2F2cnYyeERYbUZZX3UzNzl6R2xjZ3pjQmVtVEFUeXpyX3p2TlFQemo5Y0kxdUE0TFNrX01ZR1U1bEFrV0gxbnNXaFFLQjl0aDR4bVc?oc=5",
-      "type": "article",
-      "title": "Big Bets, Early AI Investments Fuel the Fastest-Growing UK Firms - Bloomberg Law News",
-      "date": "2026-11-20",
-      "source": "Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMUNNTmJLeXh0RTR5TlFVc2VVbFVCWFBFUENzbEpEQW9qZ19KR1RrdWNaME96MWJ4d3JhUndPQTZocTV6bGxnX293RjEyNFNjN0JRRTQ3YnV3WDktdDBCVFJnYTFOUnRjbUtmbDdaMGZob0VHTHpUTU9KSU42NEtvM2F2cnYyeERYbUZZX3UzNzl6R2xjZ3pjQmVtVEFUeXpyX3p2TlFQemo5Y0kxdUE0TFNrX01ZR1U1bEFrV0gxbnNXaFFLQjl0aDR4bVc?oc=5",
-      "snippet": "Big Bets, Early AI Investments Fuel the Fastest-Growing UK Firms &nbsp;&nbsp; Bloomberg Law News"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tU1BjeTdkNXBSUzc0akNjb2pwRFdoVWpMWEduRDBEUVhnQkFEbF9uOExxLWR6VXZjOGJRdDNXQnJqWTRHcUFkR0V4dkRzNmlNclh1RkpxOHk?oc=5",
-      "type": "article",
-      "title": "What Happened To Big Law? - Defector",
-      "date": "2026-11-20",
-      "source": "Defector",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tU1BjeTdkNXBSUzc0akNjb2pwRFdoVWpMWEduRDBEUVhnQkFEbF9uOExxLWR6VXZjOGJRdDNXQnJqWTRHcUFkR0V4dkRzNmlNclh1RkpxOHk?oc=5",
-      "snippet": "What Happened To Big Law? &nbsp;&nbsp; Defector"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW1vX1V1RENhX3JfV1lCc2E4S2VKbDB1RW9NbXptQWhLMVNLUmNoeTJQRmQ5c3Q2aWR6VjFRZ3NyTEpBVU95aFFYUG9odUI5YzVGMENVU2ZIcmpueUNiaU9IaEp5ZFJjTTBIV2FkdlZ5NGFOS040WUhkMzZVQndVTVBMcjE?oc=5",
-      "type": "article",
-      "title": "Financing law firm MSOs: Structuring deals for growth and managing lender risk - JD Supra",
-      "date": "2026-11-20",
-      "source": "JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLW1vX1V1RENhX3JfV1lCc2E4S2VKbDB1RW9NbXptQWhLMVNLUmNoeTJQRmQ5c3Q2aWR6VjFRZ3NyTEpBVU95aFFYUG9odUI5YzVGMENVU2ZIcmpueUNiaU9IaEp5ZFJjTTBIV2FkdlZ5NGFOS040WUhkMzZVQndVTVBMcjE?oc=5",
-      "snippet": "Financing law firm MSOs: Structuring deals for growth and managing lender risk &nbsp;&nbsp; JD Supra"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0hVX1BFenUwWmhTcnY3eEZWOHBac1FuTy14MEhnNVBTRF9nb2VYd1RreUdPSE9BYW42Z3hyNTg2M0tmOVNzeE8zc3Z2cWd5X3lqckdmLUNpc2Qtb0NnRVQyZ3RsOVRIUElYbWhPa2RrQmowanBZQ0p2OC1QZUlxRV94TWVEMFVqZkZkS0JmZjRTWWVfUkdsbERuN3J3dVh1aHZIakxxNi0?oc=5",
-      "type": "article",
-      "title": "CT personal injury firms sign pledge to refuse private equity money - Hartford Business Journal",
-      "date": "2026-11-20",
-      "source": "Hartford Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX0hVX1BFenUwWmhTcnY3eEZWOHBac1FuTy14MEhnNVBTRF9nb2VYd1RreUdPSE9BYW42Z3hyNTg2M0tmOVNzeE8zc3Z2cWd5X3lqckdmLUNpc2Qtb0NnRVQyZ3RsOVRIUElYbWhPa2RrQmowanBZQ0p2OC1QZUlxRV94TWVEMFVqZkZkS0JmZjRTWWVfUkdsbERuN3J3dVh1aHZIakxxNi0?oc=5",
-      "snippet": "CT personal injury firms sign pledge to refuse private equity money &nbsp;&nbsp; Hartford Business Journal"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWRpaGNKRXZLMWRkLXRPQUNNbVRSbkh1TzNFWVZWbU9CemRWc0FRVzlNVjhSNDR4LXhtYVZLcWZoZGNGMDZhV1JrM3NTSlJTa0ZLNzllMm9ka09zWFRHN0RHeEsxOS1OakpMNVUyalROQnNDalJMMVBnUnN5RXdxVGItOA?oc=5",
-      "type": "article",
-      "title": "Tennessee Says Not Now To Investor-Owned Law Firms, Raising The Stakes On MSO Fees - JD Supra",
-      "date": "2026-11-20",
-      "source": "JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUWRpaGNKRXZLMWRkLXRPQUNNbVRSbkh1TzNFWVZWbU9CemRWc0FRVzlNVjhSNDR4LXhtYVZLcWZoZGNGMDZhV1JrM3NTSlJTa0ZLNzllMm9ka09zWFRHN0RHeEsxOS1OakpMNVUyalROQnNDalJMMVBnUnN5RXdxVGItOA?oc=5",
-      "snippet": "Tennessee Says Not Now To Investor-Owned Law Firms, Raising The Stakes On MSO Fees &nbsp;&nbsp; JD Supra"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzA2a1lURWRpXzZXSUt5OFFxVFZNYkk2WENtZHpLc0lrQ3BtSHE3dFdWcVdZUlFaU0NpeDdhWTdaeEdFcjNzaUZyWmRkdXd0WWtmUlA2aUJJOWIyUGdoUkFOX005amozQ2tUNl9qeXljWVJXblhsaGhoRTBFa1FpcXdQUDU5TjVTOThDRHdvVTBzWXo4NnBQMmFrR3dublp0OWFLSTI3VW5UQ0VsQjNCdjRBcV9YazZTQ0FpdndlUm95RGdxdV9ieUtZUUJqaktscjhaR0I5QVRwMlBPcjBZU2lWVWU1eU0?oc=5",
-      "type": "article",
-      "title": "The Recorder: Exiting A Successful Professional Practice: The MSO Alternative - Legal 500",
-      "date": "2026-11-20",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObzA2a1lURWRpXzZXSUt5OFFxVFZNYkk2WENtZHpLc0lrQ3BtSHE3dFdWcVdZUlFaU0NpeDdhWTdaeEdFcjNzaUZyWmRkdXd0WWtmUlA2aUJJOWIyUGdoUkFOX005amozQ2tUNl9qeXljWVJXblhsaGhoRTBFa1FpcXdQUDU5TjVTOThDRHdvVTBzWXo4NnBQMmFrR3dublp0OWFLSTI3VW5UQ0VsQjNCdjRBcV9YazZTQ0FpdndlUm95RGdxdV9ieUtZUUJqaktscjhaR0I5QVRwMlBPcjBZU2lWVWU1eU0?oc=5",
-      "snippet": "The Recorder: Exiting A Successful Professional Practice: The MSO Alternative &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMixgFBVV95cUxPcldGV0xjMHdPVFktc3luMUpCVjdXNUtFWDVPWVBmVVlyU0FjS1JqNi1FNnBfbE1VNDlWZjFNVEVSQjlJb0RJeDZlcy1pQ3FONGJ2TFFtUHk4Y0hvTFBGRDNiWkMxZjJmbF83c3J4UFY5ZFdJbV9vMFlJQjZTU1BFcHlmVVpSQU5VMFBnaFJrT3lsNlcxak9zQ0FOdndkZ1VYN2tJX3hLNV8wVzZhcExXd19WTkhTOEppcUlPRExEanVwanFMTnc?oc=5",
-      "type": "article",
-      "title": "Flip-Up Structuring In Startups: A Legal And Tax Framework - Legal 500",
-      "date": "2026-11-20",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcldGV0xjMHdPVFktc3luMUpCVjdXNUtFWDVPWVBmVVlyU0FjS1JqNi1FNnBfbE1VNDlWZjFNVEVSQjlJb0RJeDZlcy1pQ3FONGJ2TFFtUHk4Y0hvTFBGRDNiWkMxZjJmbF83c3J4UFY5ZFdJbV9vMFlJQjZTU1BFcHlmVVpSQU5VMFBnaFJrT3lsNlcxak9zQ0FOdndkZ1VYN2tJX3hLNV8wVzZhcExXd19WTkhTOEppcUlPRExEanVwanFMTnc?oc=5",
-      "snippet": "Flip-Up Structuring In Startups: A Legal And Tax Framework &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWDRWd0l0VFEtM0NiSzB3SWVRRjlCb1J4NzQ2MEFRVXJoeWFfZ2E0SkRtMDlXMWpCQTJ5SjhuMFNvbFMwS09KMFppQXU4VTJHTV9yY1NubkVxdkptMHhBbWJGd1Q3SGpCQ0ROVWExS01tcjZpblE?oc=5",
-      "type": "article",
-      "title": "Carlos Montemor joins McLane Middleton as COO - NH Business Review",
-      "date": "2026-11-20",
-      "source": "NH Business Review",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWDRWd0l0VFEtM0NiSzB3SWVRRjlCb1J4NzQ2MEFRVXJoeWFfZ2E0SkRtMDlXMWpCQTJ5SjhuMFNvbFMwS09KMFppQXU4VTJHTV9yY1NubkVxdkptMHhBbWJGd1Q3SGpCQ0ROVWExS01tcjZpblE?oc=5",
-      "snippet": "Carlos Montemor joins McLane Middleton as COO &nbsp;&nbsp; NH Business Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHU3N2xHajFYZ2FycTRiUHZyekhaNjA2aVhsclJwVy1veHpFdTY1STZpYWJBcnNCaGF1Y1ZhV29Ka25adlN5QzY5OWtvR0xRVXJiZk16S1YtNlB0SFJTTW1nNGNNcGk1VlM0b1Zlb0NRN2x4akVPWWxId2pzMGpOX1REVmRjenNDSXc?oc=5",
-      "type": "article",
-      "title": "Lantern Community Services Hires Anti-Union Law Firm to Block Workers’ Ability to Unionize - New York City Central Labor Council, AFL-CIO",
-      "date": "2026-11-20",
-      "source": "New York City Central Labor Council, AFL-CIO",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNHU3N2xHajFYZ2FycTRiUHZyekhaNjA2aVhsclJwVy1veHpFdTY1STZpYWJBcnNCaGF1Y1ZhV29Ka25adlN5QzY5OWtvR0xRVXJiZk16S1YtNlB0SFJTTW1nNGNNcGk1VlM0b1Zlb0NRN2x4akVPWWxId2pzMGpOX1REVmRjenNDSXc?oc=5",
-      "snippet": "Lantern Community Services Hires Anti-Union Law Firm to Block Workers’ Ability to Unionize &nbsp;&nbsp; New York City Central Labor Council, AFL-CIO"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1pfR0xMMkpsRnlxVWh6WHNPWno4VWFnXzRtZmh2d2NvUWR5NUZqV1l3TU44RTlCRE5pYnZDSDBsdms5V3F1Tk11Tm9IYVhsRjBRTFpjNFNyOFhKOW1rTndBQS1vU0xZZElTaWZLbzIzY3JfUEIyTGFScDRmRU1Gb2RPSEpHQnZGWWlwVUlibS1kTEU?oc=5",
-      "type": "article",
-      "title": "MD rules committee considers restricting access to family law records - Maryland Daily Record",
-      "date": "2026-11-20",
-      "source": "Maryland Daily Record",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR1pfR0xMMkpsRnlxVWh6WHNPWno4VWFnXzRtZmh2d2NvUWR5NUZqV1l3TU44RTlCRE5pYnZDSDBsdms5V3F1Tk11Tm9IYVhsRjBRTFpjNFNyOFhKOW1rTndBQS1vU0xZZElTaWZLbzIzY3JfUEIyTGFScDRmRU1Gb2RPSEpHQnZGWWlwVUlibS1kTEU?oc=5",
-      "snippet": "MD rules committee considers restricting access to family law records &nbsp;&nbsp; Maryland Daily Record"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiekFVX3lxTE9LQVR2dEZfV3M5T3Bsc0wtenJmS3plMi1XVHBQTnpwNHJhN2xDam90d05KNzQ2Nm1OUmV4aGV5WXdNaTJaNUdXS2dOY3dWdEdPN09oUU85WmloTG1vbFdLbjZRQ2tJLU1uY2Q2MW02czhSb0d2UWZCc0h3?oc=5",
-      "type": "article",
-      "title": "Morocco - Aviation Laws and Regulations 2026 - ICLG",
-      "date": "2026-11-20",
-      "source": "ICLG",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9LQVR2dEZfV3M5T3Bsc0wtenJmS3plMi1XVHBQTnpwNHJhN2xDam90d05KNzQ2Nm1OUmV4aGV5WXdNaTJaNUdXS2dOY3dWdEdPN09oUU85WmloTG1vbFdLbjZRQ2tJLU1uY2Q2MW02czhSb0d2UWZCc0h3?oc=5",
-      "snippet": "Morocco - Aviation Laws and Regulations 2026 &nbsp;&nbsp; ICLG"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMipwFBVV95cUxNQmFzdHpUMnphbTk2aWR3ZC1taE9fY2phVDhsbm5ic1hQRXpFbDM3cmc2MFpYOGc1V0tXMU5WajVJVldlNjh1ZnRGODQ3cjl1NnJHNHNWc1dpYW9GQWJISXExV3FaUWpwQkdPOVJoMXVhZWozc0M4SjZyeHoweGJ6a2l6eUg5Y1JVMF9JQ1VQandEci1HTXF2QWZGZ2J2cnFscXpIdXlDb9IBVkFVX3lxTFBaTGUxRHl5QXgwT25sU2dkRGFpNWdTaFBRWDdpRTNHMlJXRlJQMnFtQmFSSkpEQW1HaUFpYzZEbDF0WkV1Q1FyYzh1UGpxckNZS3NJWnhR?oc=5",
-      "type": "article",
-      "title": "7th Circ. Backs Insurer In Condo's $4.3M Hail Damage Suit - Law360",
-      "date": "2026-11-20",
-      "source": "Law360",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQmFzdHpUMnphbTk2aWR3ZC1taE9fY2phVDhsbm5ic1hQRXpFbDM3cmc2MFpYOGc1V0tXMU5WajVJVldlNjh1ZnRGODQ3cjl1NnJHNHNWc1dpYW9GQWJISXExV3FaUWpwQkdPOVJoMXVhZWozc0M4SjZyeHoweGJ6a2l6eUg5Y1JVMF9JQ1VQandEci1HTXF2QWZGZ2J2cnFscXpIdXlDb9IBVkFVX3lxTFBaTGUxRHl5QXgwT25sU2dkRGFpNWdTaFBRWDdpRTNHMlJXRlJQMnFtQmFSSkpEQW1HaUFpYzZEbDF0WkV1Q1FyYzh1UGpxckNZS3NJWnhR?oc=5",
-      "snippet": "7th Circ. Backs Insurer In Condo's $4.3M Hail Damage Suit &nbsp;&nbsp; Law360"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2Z1dl82dk90WGxpazNiQXlWYmJmaUt4WkxrVk9pZHlldFV3REZ3aTZXSTlXRGc5VnRheGNpcHpPMjl5MmVXS0Z5aHVjUlRIaEtlamIxQ1VuUzg1enVOdDBhUTIwaURzd1BHb0ZBT2ZRSjJUZzZ0czZsdWRqem5GTnRna2V0ZURWWEZ6UzR4V2JuR0xoNXNuTFpqTjJkRTVpQVhR?oc=5",
-      "type": "article",
-      "title": "Why are reverse mergers increasing despite rising IPO activity? - Winston Taylor",
-      "date": "2026-11-20",
-      "source": "Winston Taylor",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOT2Z1dl82dk90WGxpazNiQXlWYmJmaUt4WkxrVk9pZHlldFV3REZ3aTZXSTlXRGc5VnRheGNpcHpPMjl5MmVXS0Z5aHVjUlRIaEtlamIxQ1VuUzg1enVOdDBhUTIwaURzd1BHb0ZBT2ZRSjJUZzZ0czZsdWRqem5GTnRna2V0ZURWWEZ6UzR4V2JuR0xoNXNuTFpqTjJkRTVpQVhR?oc=5",
-      "snippet": "Why are reverse mergers increasing despite rising IPO activity? &nbsp;&nbsp; Winston Taylor"
     }
   ]
 }
