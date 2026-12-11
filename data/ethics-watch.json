@@ -1,8 +1,152 @@
 {
-  "lastRun": "2026-12-10T01:20:15.023479+00:00",
+  "lastRun": "2026-12-11T04:13:28.018701+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 16,
+  "addedThisRun": 17,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0l3X3FIMXhTaXhyczR2M0hoRlRQUzdIMjhPa256TFl6Q09EcU1uT0E0ekgxajhWdjhCMW44N21QX29vMlZTV1VBejVLNXUyUlBXTV9PZWpnSl83N1JaS2ZlNEFBaTBYUzRuWlhqQThrdm5MOVNMZzJtWHBxX3plOHBxVGpDNy1sb1ZfWDMtamlxNlNRWGVQSkxqUHJ4bXBCVDdoVUtDdnhtazFTdWJtREpn?oc=5",
+      "type": "article",
+      "title": "Healthcare Supply Chain Management Market Expected to Grow Robustly with a 12% CAGR Projection - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0l3X3FIMXhTaXhyczR2M0hoRlRQUzdIMjhPa256TFl6Q09EcU1uT0E0ekgxajhWdjhCMW44N21QX29vMlZTV1VBejVLNXUyUlBXTV9PZWpnSl83N1JaS2ZlNEFBaTBYUzRuWlhqQThrdm5MOVNMZzJtWHBxX3plOHBxVGpDNy1sb1ZfWDMtamlxNlNRWGVQSkxqUHJ4bXBCVDdoVUtDdnhtazFTdWJtREpn?oc=5",
+      "snippet": "Healthcare Supply Chain Management Market Expected to Grow Robustly with a 12% CAGR Projection &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUJfM3JpTmxoWDEzanVmbXB4NGpXb25BNzc2LWhoR1ppYW4wSm5hdWZhbTlLZ2JDYWR6enEtaGMzVi1rVThPU2NuVmMxc1NnQnMtdFNTRTZMNG40czJUeTFrWUtkM3cxQVNOai1zdnBDaHc2RDdjV0VEeE1RR1RhbnpSbS1zWjhIb0c1MHpwdGh3WjRNOWxYc2gxVTlRakV1TkpVQk5iM0V5Tzg?oc=5",
+      "type": "article",
+      "title": "Korean Snack Maker DaesanFood Expands Into Global Markets After 35 Years - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTUJfM3JpTmxoWDEzanVmbXB4NGpXb25BNzc2LWhoR1ppYW4wSm5hdWZhbTlLZ2JDYWR6enEtaGMzVi1rVThPU2NuVmMxc1NnQnMtdFNTRTZMNG40czJUeTFrWUtkM3cxQVNOai1zdnBDaHc2RDdjV0VEeE1RR1RhbnpSbS1zWjhIb0c1MHpwdGh3WjRNOWxYc2gxVTlRakV1TkpVQk5iM0V5Tzg?oc=5",
+      "snippet": "Korean Snack Maker DaesanFood Expands Into Global Markets After 35 Years &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGVTeUJPbUl5cVVMdzVzZnd2VG5MRy0zZkZoeUtxcGlHcG9LWVVSQ1JpTjJONXh4T2MwdVppczVLcG50OG9DMmR3LVBPRGZ3WmdHcHdWUFoyeERjUzFiT201VzR5SmxGX3NFQmd4VElQdEt3WG1NOEwzMkk1Tk9ob3FzT0xRdHI5S1cwZmFhWFBpVEg1blhENmRKeURtWTZ1NnlXSEFQenFYTUk?oc=5",
+      "type": "article",
+      "title": "StudioX AI Adds MCP Apps: AI Agent Tools Now Bring Their Own Screens - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeGVTeUJPbUl5cVVMdzVzZnd2VG5MRy0zZkZoeUtxcGlHcG9LWVVSQ1JpTjJONXh4T2MwdVppczVLcG50OG9DMmR3LVBPRGZ3WmdHcHdWUFoyeERjUzFiT201VzR5SmxGX3NFQmd4VElQdEt3WG1NOEwzMkk1Tk9ob3FzT0xRdHI5S1cwZmFhWFBpVEg1blhENmRKeURtWTZ1NnlXSEFQenFYTUk?oc=5",
+      "snippet": "StudioX AI Adds MCP Apps: AI Agent Tools Now Bring Their Own Screens &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3RJX09uNXpTaC1oRUhabDhZTDBsM3lnQXpDenZRQkFpQ09pMXlFSzFyX1JUMDNkQWVaTXFFUm5wc3lqU1dnazVXRjZxYmxCUnVSZE1IMzhPSGQ5ZGRaVV9Za0dHRnJTNUVHSmFmNWpDMVFGUDFCbkZuQ3l5QlRzMWxuUQ?oc=5",
+      "type": "article",
+      "title": "Value-Based Pricing and Pitching: A Refresh for Law Firms - JD Supra",
+      "date": "2026-12-11",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOd3RJX09uNXpTaC1oRUhabDhZTDBsM3lnQXpDenZRQkFpQ09pMXlFSzFyX1JUMDNkQWVaTXFFUm5wc3lqU1dnazVXRjZxYmxCUnVSZE1IMzhPSGQ5ZGRaVV9Za0dHRnJTNUVHSmFmNWpDMVFGUDFCbkZuQ3l5QlRzMWxuUQ?oc=5",
+      "snippet": "Value-Based Pricing and Pitching: A Refresh for Law Firms &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFYydDltZzFMWDk3U0JETEwxNHluZUpaWXo2QlFEeE4xZTYtaFZuRm1MUVRXR1VWS3ZXR3RoSnR0VkpkNWN3U2tLQy1ic3hIc25RY2pUMnE5dkF1aVZQNzBYeUYtT05lRVlwWTJ5TjRNT3V2VjVyWHpZSFpFcExfNFVobEF3M0ZKbDJSc3lrYURJWnRKeFYtYVdHbUQwUThBdW90NWtwRng3NGdy?oc=5",
+      "type": "article",
+      "title": "Firm creates “technical\" career path for lawyers to focus on detail - Legal Futures",
+      "date": "2026-12-11",
+      "source": "Legal Futures",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFYydDltZzFMWDk3U0JETEwxNHluZUpaWXo2QlFEeE4xZTYtaFZuRm1MUVRXR1VWS3ZXR3RoSnR0VkpkNWN3U2tLQy1ic3hIc25RY2pUMnE5dkF1aVZQNzBYeUYtT05lRVlwWTJ5TjRNT3V2VjVyWHpZSFpFcExfNFVobEF3M0ZKbDJSc3lrYURJWnRKeFYtYVdHbUQwUThBdW90NWtwRng3NGdy?oc=5",
+      "snippet": "Firm creates “technical\" career path for lawyers to focus on detail &nbsp;&nbsp; Legal Futures"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkpuTDhORkQwbng0Z2RTWnExTGtESElCTDQ4R2lSdnJpWUt2eTRPc0xzdWxCcUttMGVJWWZWLVBnNDVvMWgzakRRaGoxYlNsUFVPcVNXWldVRWNSelRBb3hnVVlNSEV5bzZRaUtkczJMdEIwb1hRZDdPWFpJM3F0S2RGLVU0QmZaSktVcGJkZzRiN0ZQM0N4OE9jVEpjOHJub1dkbExiRjktOHVj?oc=5",
+      "type": "article",
+      "title": "VestGen adds tax, estate and benefits services for HNW clients - InvestmentNews",
+      "date": "2026-12-10",
+      "source": "InvestmentNews",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkpuTDhORkQwbng0Z2RTWnExTGtESElCTDQ4R2lSdnJpWUt2eTRPc0xzdWxCcUttMGVJWWZWLVBnNDVvMWgzakRRaGoxYlNsUFVPcVNXWldVRWNSelRBb3hnVVlNSEV5bzZRaUtkczJMdEIwb1hRZDdPWFpJM3F0S2RGLVU0QmZaSktVcGJkZzRiN0ZQM0N4OE9jVEpjOHJub1dkbExiRjktOHVj?oc=5",
+      "snippet": "VestGen adds tax, estate and benefits services for HNW clients &nbsp;&nbsp; InvestmentNews"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWRHVWNBaUpqT01YcUlBUkFJcVpSSS1TN0diVnZ6dXE2aUZ0ZnB3cjBBempIS1JOMTdtT2ZNUWhtVDh3VlZoNllIRFRjdjd4cmxsZmJJZFR6UXlUeHIxSTlnUTVPNm4zY2QyVkt5dm1kT3c5TDVuUExnSzUwTkxPT2YxOFp6VU1wMXFNYlN5SW5iczhJcDNNSVFLeTg?oc=5",
+      "type": "article",
+      "title": "AI-native law firm Sprintlaw secures regulatory approval in Arizona - Legal IT Insider",
+      "date": "2026-12-10",
+      "source": "Legal IT Insider",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWWRHVWNBaUpqT01YcUlBUkFJcVpSSS1TN0diVnZ6dXE2aUZ0ZnB3cjBBempIS1JOMTdtT2ZNUWhtVDh3VlZoNllIRFRjdjd4cmxsZmJJZFR6UXlUeHIxSTlnUTVPNm4zY2QyVkt5dm1kT3c5TDVuUExnSzUwTkxPT2YxOFp6VU1wMXFNYlN5SW5iczhJcDNNSVFLeTg?oc=5",
+      "snippet": "AI-native law firm Sprintlaw secures regulatory approval in Arizona &nbsp;&nbsp; Legal IT Insider"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGRlbjg4LW5KSk82LXdwNnM3QzFuRVJUSXpGQzRmQm1xN25KUUt6dV9KS0FfYVRDLXlERkk5UkFNb2xtb0NUT1BWNS1sQkU2YXJQOTVNOEpESHJtRG1Rc09McngxelB2TTUwaVR0dzdCbkFzSG9za0tTb2xiNjQydVJjc2VKU01MWmpjbFFKWnM3MG9ucmxEeUFJWUxJZ3EzeGc?oc=5",
+      "type": "article",
+      "title": "Sprintlaw first Aussie AI-native to secure US licence - Lawyers Weekly",
+      "date": "2026-12-10",
+      "source": "Lawyers Weekly",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcGRlbjg4LW5KSk82LXdwNnM3QzFuRVJUSXpGQzRmQm1xN25KUUt6dV9KS0FfYVRDLXlERkk5UkFNb2xtb0NUT1BWNS1sQkU2YXJQOTVNOEpESHJtRG1Rc09McngxelB2TTUwaVR0dzdCbkFzSG9za0tTb2xiNjQydVJjc2VKU01MWmpjbFFKWnM3MG9ucmxEeUFJWUxJZ3EzeGc?oc=5",
+      "snippet": "Sprintlaw first Aussie AI-native to secure US licence &nbsp;&nbsp; Lawyers Weekly"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVNTZVJ4cS1RdDBGRmNlSEpnanp5ZVFDZXZKVFQ4bFMydHczQVYzdWo4UmxWZmNvVjZxVkJQYTAyM29EVzZMSlNkX1U1RkxmNV9XMWctalNla2JtYmRzc1RyTEpyQUI3dUVuSWxHa1B3VC1pTmxHbjNvM3ZxcE9YYkJZR0laWWE3bzRqSnVFZjFQM3lWMF9PUXIyNjBHazN3VW1MVEY3R1J3TG5SRjNURHRvNA?oc=5",
+      "type": "article",
+      "title": "Pets Over Profits Act would restrict private equity ownership of veterinary practices - DVM360",
+      "date": "2026-12-10",
+      "source": "DVM360",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVVNTZVJ4cS1RdDBGRmNlSEpnanp5ZVFDZXZKVFQ4bFMydHczQVYzdWo4UmxWZmNvVjZxVkJQYTAyM29EVzZMSlNkX1U1RkxmNV9XMWctalNla2JtYmRzc1RyTEpyQUI3dUVuSWxHa1B3VC1pTmxHbjNvM3ZxcE9YYkJZR0laWWE3bzRqSnVFZjFQM3lWMF9PUXIyNjBHazN3VW1MVEY3R1J3TG5SRjNURHRvNA?oc=5",
+      "snippet": "Pets Over Profits Act would restrict private equity ownership of veterinary practices &nbsp;&nbsp; DVM360"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMixgFBVV95cUxOclB5TDJ5U0E5TkM4TE0zRDdKSl83Z3ZEdTJ6VWY2Mlh2Y0sxbTctRlJBN3lMRkdjVkpuN1UxWEVDYnBZU1RFRXhwX3BUNVREOXJjaEJqS0ZpZGxhREhGT1ltRUtHNm9GWF9abkRROWtmQi1rZ01tZ0JFNmhlbFVwZHh0VU55bkx5Wmt2US1ORXRvdGl5ODcybVNfRl9Hc25tMUU1TDdOYW1fSS15Q3pBVHVFOHlVMFB5bzBKNUpKTlAwSHlFV3c?oc=5",
+      "type": "article",
+      "title": "EY MENA and ServiceNow to advance agentic customer experiences across the MENA region - EY",
+      "date": "2026-12-10",
+      "source": "EY",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOclB5TDJ5U0E5TkM4TE0zRDdKSl83Z3ZEdTJ6VWY2Mlh2Y0sxbTctRlJBN3lMRkdjVkpuN1UxWEVDYnBZU1RFRXhwX3BUNVREOXJjaEJqS0ZpZGxhREhGT1ltRUtHNm9GWF9abkRROWtmQi1rZ01tZ0JFNmhlbFVwZHh0VU55bkx5Wmt2US1ORXRvdGl5ODcybVNfRl9Hc25tMUU1TDdOYW1fSS15Q3pBVHVFOHlVMFB5bzBKNUpKTlAwSHlFV3c?oc=5",
+      "snippet": "EY MENA and ServiceNow to advance agentic customer experiences across the MENA region &nbsp;&nbsp; EY"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmpIZ2VhSTdTblNLRFN4b0dEMDQ2aHV4M3BXQW0xS0haOHNmbDVPWm5nZy1LYmNZM1FQUmFQREI3RnYzT2hjbTRweXJLbjdUdnpMX3VPRXZ2VnBXdjBVemFtTzdhRVotVlJEYXRNZnptQnpJUHhlVlRDQlIwM01UMDltUFpicVltTUVfcWo1MktLUnBGVWZpSWZqMjVRVFdscVY4?oc=5",
+      "type": "article",
+      "title": "How CISOs can build resilience against communications outages - TechTarget",
+      "date": "2026-12-10",
+      "source": "TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUmpIZ2VhSTdTblNLRFN4b0dEMDQ2aHV4M3BXQW0xS0haOHNmbDVPWm5nZy1LYmNZM1FQUmFQREI3RnYzT2hjbTRweXJLbjdUdnpMX3VPRXZ2VnBXdjBVemFtTzdhRVotVlJEYXRNZnptQnpJUHhlVlRDQlIwM01UMDltUFpicVltTUVfcWo1MktLUnBGVWZpSWZqMjVRVFdscVY4?oc=5",
+      "snippet": "How CISOs can build resilience against communications outages &nbsp;&nbsp; TechTarget"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEFkRExCUzBmZVlxZ0tYWXlBd2hyVW8zc3QteWxMaWdHWlVrM2hQaXpOTjhGYkszRW81cnB1eWJtaDBsNEhscTY5TnVubnN3S3EzN190aFFtVU95Mm5tMVRaOGprdTAxWVh4RTN0QzN4TTdGLXlUNFF2cC1GZUt2VnhCNzhUOEVpTzhoMFBIbExxbzVmc0MyYXZLUmw?oc=5",
+      "type": "article",
+      "title": "Layoffs, closures tracker: Judi Health cuts workforce by 6% - Modern Healthcare",
+      "date": "2026-12-10",
+      "source": "Modern Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWEFkRExCUzBmZVlxZ0tYWXlBd2hyVW8zc3QteWxMaWdHWlVrM2hQaXpOTjhGYkszRW81cnB1eWJtaDBsNEhscTY5TnVubnN3S3EzN190aFFtVU95Mm5tMVRaOGprdTAxWVh4RTN0QzN4TTdGLXlUNFF2cC1GZUt2VnhCNzhUOEVpTzhoMFBIbExxbzVmc0MyYXZLUmw?oc=5",
+      "snippet": "Layoffs, closures tracker: Judi Health cuts workforce by 6% &nbsp;&nbsp; Modern Healthcare"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlQ5OW5tWXFpaWtXeXVUY253ajNfS0ZhdHpJOEk3ZzlLRzBFajQ5Qi1GaU1UV1N3cEVLVG5FVGlIUmQ1N1RablJzOWRJbGhfdHh6dExlUzJHUHhtMjZhY3lORjB4dVFvSkdjNGVOWktJcEZ5eGt6Q0dfUDNRTVdodEFtRlVyQlctTDFv0gGQAUFVX3lxTE5SR215UTZvSGVXWWdiQXVvNUh2ZHJNNjdLUEIzUjA5TzQxUTlxamtxSUhIYjE1MTNvS2cyRDhvNXJDNzJWdERRWUJoTTgxbVJQN2JoNjUyb2FhV0Yya0hOelMwNC1EQU1sSWw5Y0dLdzJaT3VPSnZVbnN6UXd5aDQ3cm9XYS1QaU1mcWhUc3JtQQ?oc=5",
+      "type": "article",
+      "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing - CNBC",
+      "date": "2026-12-10",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTlQ5OW5tWXFpaWtXeXVUY253ajNfS0ZhdHpJOEk3ZzlLRzBFajQ5Qi1GaU1UV1N3cEVLVG5FVGlIUmQ1N1RablJzOWRJbGhfdHh6dExlUzJHUHhtMjZhY3lORjB4dVFvSkdjNGVOWktJcEZ5eGt6Q0dfUDNRTVdodEFtRlVyQlctTDFv0gGQAUFVX3lxTE5SR215UTZvSGVXWWdiQXVvNUh2ZHJNNjdLUEIzUjA5TzQxUTlxamtxSUhIYjE1MTNvS2cyRDhvNXJDNzJWdERRWUJoTTgxbVJQN2JoNjUyb2FhV0Yya0hOelMwNC1EQU1sSWw5Y0dLdzJaT3VPSnZVbnN6UXd5aDQ3cm9XYS1QaU1mcWhUc3JtQQ?oc=5",
+      "snippet": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing &nbsp;&nbsp; CNBC"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21Dd0c4akJlX2V1RjNhQWNUeW9VVWtLb3RjVFVpR1RDa0hkWUNfTzVVOU5vNjZRVjdQMXlLWk9reGNRQ0xzOW9tUVBMcTB6ZEdSUG94U1NuT1A1M2lPdTNaaEVFbEl4RWhVVVdvRXpsNlMxSGxfcElBeGlHQmxsN2k4Yk4zbzdoRUsyTnIybnI3c3VyNjB6Z3g2ZFdUTUVPT2x4VVZfSXNaTlFLaC1TU3Z2ONIBswFBVV95cUxPN21Dd0c4akJlX2V1RjNhQWNUeW9VVWtLb3RjVFVpR1RDa0hkWUNfTzVVOU5vNjZRVjdQMXlLWk9reGNRQ0xzOW9tUVBMcTB6ZEdSUG94U1NuT1A1M2lPdTNaaEVFbEl4RWhVVVdvRXpsNlMxSGxfcElBeGlHQmxsN2k4Yk4zbzdoRUsyTnIybnI3c3VyNjB6Z3g2ZFdUTUVPT2x4VVZfSXNaTlFLaC1TU3Z2OA?oc=5",
+      "type": "article",
+      "title": "D.C. Court of Appeals Clarifies the Obvious Risk Doctrine in Product Failure-to-Warn Claims - An Obvious Condition Does Not Necessarily Mean an Obvious Harm - The National Law Review",
+      "date": "2026-12-10",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN21Dd0c4akJlX2V1RjNhQWNUeW9VVWtLb3RjVFVpR1RDa0hkWUNfTzVVOU5vNjZRVjdQMXlLWk9reGNRQ0xzOW9tUVBMcTB6ZEdSUG94U1NuT1A1M2lPdTNaaEVFbEl4RWhVVVdvRXpsNlMxSGxfcElBeGlHQmxsN2k4Yk4zbzdoRUsyTnIybnI3c3VyNjB6Z3g2ZFdUTUVPT2x4VVZfSXNaTlFLaC1TU3Z2ONIBswFBVV95cUxPN21Dd0c4akJlX2V1RjNhQWNUeW9VVWtLb3RjVFVpR1RDa0hkWUNfTzVVOU5vNjZRVjdQMXlLWk9reGNRQ0xzOW9tUVBMcTB6ZEdSUG94U1NuT1A1M2lPdTNaaEVFbEl4RWhVVVdvRXpsNlMxSGxfcElBeGlHQmxsN2k4Yk4zbzdoRUsyTnIybnI3c3VyNjB6Z3g2ZFdUTUVPT2x4VVZfSXNaTlFLaC1TU3Z2OA?oc=5",
+      "snippet": "D.C. Court of Appeals Clarifies the Obvious Risk Doctrine in Product Failure-to-Warn Claims - An Obvious Condition Does Not Necessarily Mean an Obvious Harm &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnhkMDF3OERjTE9vLUY2YkNCTmxvS2RrQlRjUmdvVjYyZjJEWmUyZ29yR1d3dVJfX2FvLVZ5czh6M1gteVFuNzJWdWtoUXZUakU4ZzMxMm95QTZsQkN2VjB4MEd3N1c1bUctLTdUTXpTRUVxUmVPQ0tRdFh1ZE9KNnZTeVFNWjhLcUdpQ2NVMW56bjBpd1FsUzNDWFBxSHI0ajdOZDZ6SlBnNlA5MHZIS1Vn0gFWQVVfeXFMTWNranBuNXRmb3JGZjk2ZFhYaVNXbW1DaXVQQUE3QVd0bmhRSXhybzVyTF9JSFJpRHg2MHJzQkpMdW5rNUhaSFBvTkJLbjZGNzZsT2J3ZWc?oc=5",
+      "type": "article",
+      "title": "Ark. Justices Criticized For Response To Altered Exam Results - Law360",
+      "date": "2026-12-10",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYnhkMDF3OERjTE9vLUY2YkNCTmxvS2RrQlRjUmdvVjYyZjJEWmUyZ29yR1d3dVJfX2FvLVZ5czh6M1gteVFuNzJWdWtoUXZUakU4ZzMxMm95QTZsQkN2VjB4MEd3N1c1bUctLTdUTXpTRUVxUmVPQ0tRdFh1ZE9KNnZTeVFNWjhLcUdpQ2NVMW56bjBpd1FsUzNDWFBxSHI0ajdOZDZ6SlBnNlA5MHZIS1Vn0gFWQVVfeXFMTWNranBuNXRmb3JGZjk2ZFhYaVNXbW1DaXVQQUE3QVd0bmhRSXhybzVyTF9JSFJpRHg2MHJzQkpMdW5rNUhaSFBvTkJLbjZGNzZsT2J3ZWc?oc=5",
+      "snippet": "Ark. Justices Criticized For Response To Altered Exam Results &nbsp;&nbsp; Law360"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxQdENsLS1tZ0dFQjF1VWQ2SGdBSEN6UXU1dDBLT25rREJKSUZaZWptbjhIT3Nxc2RhTUg1d0hVMm8wb1FicjhTQ1NpWnltM1RYcERrSWxFbmtyNkpwcGpnc2RORUtLbk9iOEhwY3dISzZXWjRET3Zvbi1WVUtSWmI1ZjFtdWtJbE53Q1h6NW54TFlDTFAtSmE5cGd6RXh2NFhSNkZ5NF9IRE12clRmSHk0c2pB?oc=5",
+      "type": "article",
+      "title": "Miami-Dade Ethics Commission Dismisses Complaint Against Coral Gables Mayor Vince Lago Over UM Deal - Wisevoter",
+      "date": "2026-12-10",
+      "source": "Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdENsLS1tZ0dFQjF1VWQ2SGdBSEN6UXU1dDBLT25rREJKSUZaZWptbjhIT3Nxc2RhTUg1d0hVMm8wb1FicjhTQ1NpWnltM1RYcERrSWxFbmtyNkpwcGpnc2RORUtLbk9iOEhwY3dISzZXWjRET3Zvbi1WVUtSWmI1ZjFtdWtJbE53Q1h6NW54TFlDTFAtSmE5cGd6RXh2NFhSNkZ5NF9IRE12clRmSHk0c2pB?oc=5",
+      "snippet": "Miami-Dade Ethics Commission Dismisses Complaint Against Coral Gables Mayor Vince Lago Over UM Deal &nbsp;&nbsp; Wisevoter"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWp2X1lSRHVlbm5ZQWxmT1d1Znlkd2pVa2xzdGU0cDlxYk54UWFybjZmem5jWHY1RFg5NlMwUGYtcy1IUHU3R202X2pTRU5kOEc3MEttOWN5LVNlbDJXN0Q2S3JOREtRckpabWtrWnViaUVFcTcwQVplcFRnc3JMY3lDUDk4QkpsaG9CUnJRX0JBLWJyem5nZUptWHlvdHFyc0lVc3pzYXNPLUJWMjJONU16ZFJxSlFfcHZxZlB1MVRRRnJ3QlpjMVV2cE5MSlVMOXNOSEJmNjVuZURX?oc=5",
       "type": "article",
@@ -137,6 +281,15 @@
       "source": "Crypto News",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN3p3VENadk1iaXlGTGdlbzItelp3MEFHQVVYbWZQa1dDVDRFRlFqQUJjMDZFUTNMaXFoN3NGd0taemF3dmlIRnZFaGhxRU9zNGtROTVkT3FjVnJFX1A2a2ZGSW9XM0dnZUNYMV83OEdXQWQ5SzRtUkRNWmg5Ql9ZTDJDNlFCcF9pSWRj?oc=5",
       "snippet": "Under the CLARITY Act, who would police politicians’ crypto ties? &nbsp;&nbsp; Crypto News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxORlhBUlZDcFR4WVNteFBPR0NTeGdQdzc3RnlOZ292V19STU9XdUtTcVM0Y2Z0X201MjBkNUhzeUd3SzNOWkV1djVGdlQ0Y2ttR2tlT2xQY0hzbngwRER1eFN2YnZma1VuYWNrd0tlWDlxdUY4NzNRTUNJOGM0enFKdDJqZWRBd2Y3ZGF0eW8zeFpseTFhOGFGYXk0dE5Od1Q1N0NpOUt4NkdjOWdwVlpsN2ljSjJjRmNSbGc?oc=5",
+      "type": "article",
+      "title": "Supreme Court Sides With Consumer Suing Paramount Over Data-Sharing - Law.com",
+      "date": "2026-12-09",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlhBUlZDcFR4WVNteFBPR0NTeGdQdzc3RnlOZ292V19STU9XdUtTcVM0Y2Z0X201MjBkNUhzeUd3SzNOWkV1djVGdlQ0Y2ttR2tlT2xQY0hzbngwRER1eFN2YnZma1VuYWNrd0tlWDlxdUY4NzNRTUNJOGM0enFKdDJqZWRBd2Y3ZGF0eW8zeFpseTFhOGFGYXk0dE5Od1Q1N0NpOUt4NkdjOWdwVlpsN2ljSjJjRmNSbGc?oc=5",
+      "snippet": "Supreme Court Sides With Consumer Suing Paramount Over Data-Sharing &nbsp;&nbsp; Law.com"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUtOaGljZDBTRlNCdVRiTEZoVEl0WmNraURLdzJzeVpsSDUzbmFNM0Z1ZHdSUVJYWHVLZ0k0YlBXNlZNZk0zWGNJOThaZHUweDBYdkdNUlZYRll5bXIwa1R6MXlKaDZBX1dhMzdmZEdpbmljS0tlNWtfYTlLa042Ui1JeEo?oc=5",
@@ -1199,159 +1352,6 @@
       "source": "Financial Times",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5",
       "snippet": "AI disruption prompts US law firms to delay private equity deals &nbsp;&nbsp; Financial Times"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNWdVVFR2bWJiQzFvNnk4SWNBMFRfTjdPcVRVMExpZHVvYkM5b1BQZ2JGeEVISXY2S0phaTB1V3pleUVRejE3YVVvQTFWbDFTS3FyaFlRdzhqZ1pVdXJUczVsZ0VvdDdnNE56eUl5YVNnY21V?oc=5",
-      "type": "article",
-      "title": "Take-Two CEO says generative AI had zero part in building GTA VI - Crypto Briefing",
-      "date": "2026-11-29",
-      "source": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpNWdVVFR2bWJiQzFvNnk4SWNBMFRfTjdPcVRVMExpZHVvYkM5b1BQZ2JGeEVISXY2S0phaTB1V3pleUVRejE3YVVvQTFWbDFTS3FyaFlRdzhqZ1pVdXJUczVsZ0VvdDdnNE56eUl5YVNnY21V?oc=5",
-      "snippet": "Take-Two CEO says generative AI had zero part in building GTA VI &nbsp;&nbsp; Crypto Briefing"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHl4OWc5VXhReFBaVE9vc2JKbmI1akJDeHc3U0wxWTlWNWdFYzkxZndiTUQ5UVpMeUd3T3pMYkh4b05VcFhEckV3a2xyOUlDaFRXMnVJSm1ReGdnQ0dNelpXR21pUVc2QklVYXkxQWxEX3dBTVUxZFkyMnJmbm5ILTBlOXJlQW81eWpWRQ?oc=5",
-      "type": "article",
-      "title": "U.S. law firms delay private equity decisions as AI complicates deal models - Traders Union",
-      "date": "2026-11-29",
-      "source": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHl4OWc5VXhReFBaVE9vc2JKbmI1akJDeHc3U0wxWTlWNWdFYzkxZndiTUQ5UVpMeUd3T3pMYkh4b05VcFhEckV3a2xyOUlDaFRXMnVJSm1ReGdnQ0dNelpXR21pUVc2QklVYXkxQWxEX3dBTVUxZFkyMnJmbm5ILTBlOXJlQW81eWpWRQ?oc=5",
-      "snippet": "U.S. law firms delay private equity decisions as AI complicates deal models &nbsp;&nbsp; Traders Union"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxQczlYTG5YRzZuRjlpMzc4dy1XNXNaV2NrdWFlbFk5SGhOTlZLWU5zUkVQLVZQOFRCVGlwQ3dGV3FDRXBsNlZXM25BYm92eGZpakxfdGFxVUxPMGREYnQtSFdHS196NkYyNlBRV2thaWh0eUR1SGQyTG5ibGNiMHZnTk0yR2JWazVwSE9KMW1NQVFsLTFLQzFkYXlEdDMya1JS?oc=5",
-      "type": "article",
-      "title": "ʻGiant Boot On My Neck’: Turmoil Splits Honolulu Ethics Commission - Honolulu Civil Beat",
-      "date": "2026-11-29",
-      "source": "Honolulu Civil Beat",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQczlYTG5YRzZuRjlpMzc4dy1XNXNaV2NrdWFlbFk5SGhOTlZLWU5zUkVQLVZQOFRCVGlwQ3dGV3FDRXBsNlZXM25BYm92eGZpakxfdGFxVUxPMGREYnQtSFdHS196NkYyNlBRV2thaWh0eUR1SGQyTG5ibGNiMHZnTk0yR2JWazVwSE9KMW1NQVFsLTFLQzFkYXlEdDMya1JS?oc=5",
-      "snippet": "ʻGiant Boot On My Neck’: Turmoil Splits Honolulu Ethics Commission &nbsp;&nbsp; Honolulu Civil Beat"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEZlTWx4cExGRFA4RUtvQ2VPZmxxU2h4MFg0dnpaZDNrSzlCc0NNcVFpdVNnWEFMUmVSYURVNnV6U1FDdG1TdVZHRTEyR3daVHp4cUZJclgtaXI3RkM4Vm5BUjNuRDhwdTBYTk1XV0h5ZU8tTEhfTWpjRzUydENKOGN4eXREMjdBRWhMNXczVVpNQmo0UDBUeTRPbE9pTFlMVm93Q2RLWmdEZkdUaWJDejB0a2F4TXNBWmtaMURFTXJRR2t0bnBfbTV0VnBiMWlpblE?oc=5",
-      "type": "article",
-      "title": "First Sale Doctrine: Resale of Trademarked Goods - Thomson Reuters Legal Solutions",
-      "date": "2026-11-29",
-      "source": "Thomson Reuters Legal Solutions",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSEZlTWx4cExGRFA4RUtvQ2VPZmxxU2h4MFg0dnpaZDNrSzlCc0NNcVFpdVNnWEFMUmVSYURVNnV6U1FDdG1TdVZHRTEyR3daVHp4cUZJclgtaXI3RkM4Vm5BUjNuRDhwdTBYTk1XV0h5ZU8tTEhfTWpjRzUydENKOGN4eXREMjdBRWhMNXczVVpNQmo0UDBUeTRPbE9pTFlMVm93Q2RLWmdEZkdUaWJDejB0a2F4TXNBWmtaMURFTXJRR2t0bnBfbTV0VnBiMWlpblE?oc=5",
-      "snippet": "First Sale Doctrine: Resale of Trademarked Goods &nbsp;&nbsp; Thomson Reuters Legal Solutions"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGMzZ2dJMEpzRFlJSU52Mlp1eHVnQUNMb3FFR0dqTjlVTlhsZWY5UUVrOEhGc3BwdDVxRDAxNzZaQXZuODR3WTZQaW1wSThPNk5sRkFPejg5UXJ4NDNJcWh4cVRjQ3ZvblBPRXpEdlBrX2xWNy1RUTlXeVJyTkRuQllqNFhlNHNWOXFpc0JXa2o1eFF3Ukk2YWJtY3RDS3ZoZmxKaDdPZUNpcWRueGp4TVotbTJvTHlOdE5vS1BySzdpMG1HdDNSQmZ6aFhLWnRh?oc=5",
-      "type": "article",
-      "title": "Quasi-Judicial Authority Cannot Exercise Substantive Review Without Statutory Power: Supreme Court - TaxGuru",
-      "date": "2026-11-29",
-      "source": "TaxGuru",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMGMzZ2dJMEpzRFlJSU52Mlp1eHVnQUNMb3FFR0dqTjlVTlhsZWY5UUVrOEhGc3BwdDVxRDAxNzZaQXZuODR3WTZQaW1wSThPNk5sRkFPejg5UXJ4NDNJcWh4cVRjQ3ZvblBPRXpEdlBrX2xWNy1RUTlXeVJyTkRuQllqNFhlNHNWOXFpc0JXa2o1eFF3Ukk2YWJtY3RDS3ZoZmxKaDdPZUNpcWRueGp4TVotbTJvTHlOdE5vS1BySzdpMG1HdDNSQmZ6aFhLWnRh?oc=5",
-      "snippet": "Quasi-Judicial Authority Cannot Exercise Substantive Review Without Statutory Power: Supreme Court &nbsp;&nbsp; TaxGuru"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmJhMnNLbUVXMWtGc2VaSkNDZ3hfS2NfZWZfVFJHbDFNV055b21mcm5RT0hxdjFHZEdCQWllSEF5VzdYSEVkZnE4M0htc1hDRWk5ZlhnalFCWjYyNVFGd1Y0ZEUtNmw3cS0tMkdTUmNJSzM3RnBxdUl1dUwzMmRWdWNkU2pwY3k4NmlpZlVfR2cxbmJxMG1Wbg?oc=5",
-      "type": "article",
-      "title": "Private Equity Law Firms Italy: A Fund Manager's Options, Costs and Timetable - Global Advisory Experts",
-      "date": "2026-11-29",
-      "source": "Global Advisory Experts",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcmJhMnNLbUVXMWtGc2VaSkNDZ3hfS2NfZWZfVFJHbDFNV055b21mcm5RT0hxdjFHZEdCQWllSEF5VzdYSEVkZnE4M0htc1hDRWk5ZlhnalFCWjYyNVFGd1Y0ZEUtNmw3cS0tMkdTUmNJSzM3RnBxdUl1dUwzMmRWdWNkU2pwY3k4NmlpZlVfR2cxbmJxMG1Wbg?oc=5",
-      "snippet": "Private Equity Law Firms Italy: A Fund Manager's Options, Costs and Timetable &nbsp;&nbsp; Global Advisory Experts"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxQYnFjODZrN2Z5Vnh5WkdDMVdqeWJMaGF1RDN2OEhOMl95MGs0QWlUZ1djYzNJSHhtZHNfYWQxaU9tdFc0QV9fX25fTThLYmxLcFBmb3BwcmNYY2dqSkQyV0FlOHV6bjNmcU9qZWRrLTJYZ1VDVHVKWUg5V0lJczAzdnpsdER5dlhCWE92ekRBU0E1TXhCZHY3Sm1Kc2xwR2V4OWc?oc=5",
-      "type": "article",
-      "title": "Audit regulators list six private equity risk areas, citing Japan's bar on outside investors - Tokyo Brief",
-      "date": "2026-11-29",
-      "source": "Tokyo Brief",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYnFjODZrN2Z5Vnh5WkdDMVdqeWJMaGF1RDN2OEhOMl95MGs0QWlUZ1djYzNJSHhtZHNfYWQxaU9tdFc0QV9fX25fTThLYmxLcFBmb3BwcmNYY2dqSkQyV0FlOHV6bjNmcU9qZWRrLTJYZ1VDVHVKWUg5V0lJczAzdnpsdER5dlhCWE92ekRBU0E1TXhCZHY3Sm1Kc2xwR2V4OWc?oc=5",
-      "snippet": "Audit regulators list six private equity risk areas, citing Japan's bar on outside investors &nbsp;&nbsp; Tokyo Brief"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiowJBVV95cUxQUnNzWExqaHFWeldYMTlSS3MtTGNtYV9XcWFnOVlYRnZ2ZEpMdTRUQVlnbzU5dzBQMm1ScnNteWtSbzZMalp3c2Z3RmFkYW43enlYU1Z6dGNQWmFneWxhWTNNZ3FnSE1rTmdFdnF6dFBXdTZZejZJaG9VVzI5a01MNUlHSWZyczZoUk1fa20tTUQ2aWVzNGF3cVh3QXlmT3JWaUxhNXc5QWtud0ZoM2ZxV2pZNFJBYmtGQkxqREQ0MWhreU1yQ3RycElMMmVFWVVwM1dmTkNIYmlQWmZCMkdxanMwdU5vd0dCcUJrZl9kWEM4ZnU2dkxTVHlVNkd6a28zUWFOb0xIU3NxLVl4VEEwdzNLcGJhVEMzV1ZTaUtHazBBdnPSAagCQVVfeXFMTVNVcnJMRXVXb3RIUzNCbEJIWGVfRG1hYXdYTXpVRmYySENTckJtenNhMUNndVNzQXpGZjdvZWtvZ09vUUhvdmpvcjFxTEZ3b093NmdURHRDcFp0QUtESUhXSkx1bVVhMmhNT0k3aEYyLVZ5aWs0N0JpY1pjU3hDbkZBemZBWEJ2SXdNOVl3blB3N0VsZXRkMUdLSnFEek1JRmVDR3BlVHRFdWJnSGdpam0zc2VFVUtPWVI0NjV2QmhvMEtOZUJBZ0RZTkw5b2RxQmtLY29fVVZFdUM5NnZVX2QxWkFDcldBODVSZ1doNlN5aFNVbVNzZzVSVk45OEdrMzM1ZDVUbUFBenE0M2NOdE9qcU1SNXdKSEM5aUtoOXF2SGRJbmlyTFY?oc=5",
-      "type": "article",
-      "title": "Private capital must balance valuation discipline, patient investment and management autonomy to drive susta.. - ETLegalWorld",
-      "date": "2026-11-28",
-      "source": "ETLegalWorld",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUnNzWExqaHFWeldYMTlSS3MtTGNtYV9XcWFnOVlYRnZ2ZEpMdTRUQVlnbzU5dzBQMm1ScnNteWtSbzZMalp3c2Z3RmFkYW43enlYU1Z6dGNQWmFneWxhWTNNZ3FnSE1rTmdFdnF6dFBXdTZZejZJaG9VVzI5a01MNUlHSWZyczZoUk1fa20tTUQ2aWVzNGF3cVh3QXlmT3JWaUxhNXc5QWtud0ZoM2ZxV2pZNFJBYmtGQkxqREQ0MWhreU1yQ3RycElMMmVFWVVwM1dmTkNIYmlQWmZCMkdxanMwdU5vd0dCcUJrZl9kWEM4ZnU2dkxTVHlVNkd6a28zUWFOb0xIU3NxLVl4VEEwdzNLcGJhVEMzV1ZTaUtHazBBdnPSAagCQVVfeXFMTVNVcnJMRXVXb3RIUzNCbEJIWGVfRG1hYXdYTXpVRmYySENTckJtenNhMUNndVNzQXpGZjdvZWtvZ09vUUhvdmpvcjFxTEZ3b093NmdURHRDcFp0QUtESUhXSkx1bVVhMmhNT0k3aEYyLVZ5aWs0N0JpY1pjU3hDbkZBemZBWEJ2SXdNOVl3blB3N0VsZXRkMUdLSnFEek1JRmVDR3BlVHRFdWJnSGdpam0zc2VFVUtPWVI0NjV2QmhvMEtOZUJBZ0RZTkw5b2RxQmtLY29fVVZFdUM5NnZVX2QxWkFDcldBODVSZ1doNlN5aFNVbVNzZzVSVk45OEdrMzM1ZDVUbUFBenE0M2NOdE9qcU1SNXdKSEM5aUtoOXF2SGRJbmlyTFY?oc=5",
-      "snippet": "Private capital must balance valuation discipline, patient investment and management autonomy to drive susta.. &nbsp;&nbsp; ETLegalWorld"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirwJBVV95cUxQT2c3WnlISmlSQl8xQ3UweTN6NkVwSjhiaFk5MHRjTFVkVS1HYmlJRlduSWJ6TEVncmtYc2R5ekx4NXRLQ2V5emx0b3E4Tm42Wkg4N2VsX2hheXBqMFY4Y1dCa013Ri1qUDNpY1Nyd3lKdTA0bWV6Mmh5aWp3STFTQUYtQXRmWWlpT2xSOGkzTjYwT3FWUEdlZkdNZ1lFemZKMHJUMTUxWWRycVVDOVdvTjVaLXFBM3lraUNmZm5NYWw3a1NORWh1aG5GTHpfUlBVM3QydExEcDRPekRZRWVDYzNwemhzeEdBU0l6ZGZ6LXBHVHczZW5fSEJkVEZRS0V5MmplWXlDRnN6LVNlZlk2QkFXOWlkS29VbWFRejNUNUk2d0JhUGFacmU0QWR2Q2M?oc=5",
-      "type": "article",
-      "title": "Littleton Law Firm Marks Second Year of Support for Candlelighters Childhood Cancer Family Alliance in Houston - mykxlg.com",
-      "date": "2026-11-28",
-      "source": "mykxlg.com",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQT2c3WnlISmlSQl8xQ3UweTN6NkVwSjhiaFk5MHRjTFVkVS1HYmlJRlduSWJ6TEVncmtYc2R5ekx4NXRLQ2V5emx0b3E4Tm42Wkg4N2VsX2hheXBqMFY4Y1dCa013Ri1qUDNpY1Nyd3lKdTA0bWV6Mmh5aWp3STFTQUYtQXRmWWlpT2xSOGkzTjYwT3FWUEdlZkdNZ1lFemZKMHJUMTUxWWRycVVDOVdvTjVaLXFBM3lraUNmZm5NYWw3a1NORWh1aG5GTHpfUlBVM3QydExEcDRPekRZRWVDYzNwemhzeEdBU0l6ZGZ6LXBHVHczZW5fSEJkVEZRS0V5MmplWXlDRnN6LVNlZlk2QkFXOWlkS29VbWFRejNUNUk2d0JhUGFacmU0QWR2Q2M?oc=5",
-      "snippet": "Littleton Law Firm Marks Second Year of Support for Candlelighters Childhood Cancer Family Alliance in Houston &nbsp;&nbsp; mykxlg.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcldUYnlrQkwyTzNwMEVUcG5uWnFNXzFxUmhlMG9GVHczN0pHbU9MQ2dXazRQVkIxRHUxTG5sS21wTllaS1BLWnVGZ2NSLVFtNzItTUxoeVhWMHQzVUJwWE1nM09OMkZVTVMtUVB0MTFRVjduS3hZdjNiUThmbklBbEk5NXUwMkNMYkVjSXlObUhieDAyX3VQZkU5V0NXY1pnUDhaS1RBbUIwZzB5UjVMMHZHUDlVazZ4RldPdElhNG1TTzNfYlJFdi1OSmVfZWRmdWZZMVQ5YXZDQ3Zlb3Y2aHg0ejM?oc=5",
-      "type": "article",
-      "title": "The effective tax rate in practice: between transparency and active management - kpmg.com",
-      "date": "2026-11-28",
-      "source": "kpmg.com",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcldUYnlrQkwyTzNwMEVUcG5uWnFNXzFxUmhlMG9GVHczN0pHbU9MQ2dXazRQVkIxRHUxTG5sS21wTllaS1BLWnVGZ2NSLVFtNzItTUxoeVhWMHQzVUJwWE1nM09OMkZVTVMtUVB0MTFRVjduS3hZdjNiUThmbklBbEk5NXUwMkNMYkVjSXlObUhieDAyX3VQZkU5V0NXY1pnUDhaS1RBbUIwZzB5UjVMMHZHUDlVazZ4RldPdElhNG1TTzNfYlJFdi1OSmVfZWRmdWZZMVQ5YXZDQ3Zlb3Y2aHg0ejM?oc=5",
-      "snippet": "The effective tax rate in practice: between transparency and active management &nbsp;&nbsp; kpmg.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikgFBVV95cUxQcFV5bk9ZMDVCc005MHdrRjlvMHZQTzVSTXZHMDhXeVhYRlI2ZnhVbVpKY2hfd3B4aWN4Vms1Q0E1M3VLZTFBLXlpQ05DdUZEUnlYQ2F5Q0lIOVcyYWtLd3U2bEItTFZacExLdnNabDVQM0pWdmtKWmZhX1FhMXFMa2NrV1VtWVJhTGwzUm54MkhJQdIBkgFBVV95cUxQcFV5bk9ZMDVCc005MHdrRjlvMHZQTzVSTXZHMDhXeVhYRlI2ZnhVbVpKY2hfd3B4aWN4Vms1Q0E1M3VLZTFBLXlpQ05DdUZEUnlYQ2F5Q0lIOVcyYWtLd3U2bEItTFZacExLdnNabDVQM0pWdmtKWmZhX1FhMXFMa2NrV1VtWVJhTGwzUm54MkhJQQ?oc=5",
-      "type": "article",
-      "title": "Independent action not available after appeal on the issue - The National Law Review",
-      "date": "2026-11-27",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcFV5bk9ZMDVCc005MHdrRjlvMHZQTzVSTXZHMDhXeVhYRlI2ZnhVbVpKY2hfd3B4aWN4Vms1Q0E1M3VLZTFBLXlpQ05DdUZEUnlYQ2F5Q0lIOVcyYWtLd3U2bEItTFZacExLdnNabDVQM0pWdmtKWmZhX1FhMXFMa2NrV1VtWVJhTGwzUm54MkhJQdIBkgFBVV95cUxQcFV5bk9ZMDVCc005MHdrRjlvMHZQTzVSTXZHMDhXeVhYRlI2ZnhVbVpKY2hfd3B4aWN4Vms1Q0E1M3VLZTFBLXlpQ05DdUZEUnlYQ2F5Q0lIOVcyYWtLd3U2bEItTFZacExLdnNabDVQM0pWdmtKWmZhX1FhMXFMa2NrV1VtWVJhTGwzUm54MkhJQQ?oc=5",
-      "snippet": "Independent action not available after appeal on the issue &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1BHLWF4Y2RPYWFzdE5VZlhUZzJpTHN0c01NQjZsamN4ckJJS1I2NkFjbWs0UTExczNfRjlyR1pwM244UWYtbnRpeWNuUkxUN1lqMGxlcUJuVlhiZEZjVlFlb09Kd25VNVV4eFNTdVJ6REtYZ0UzdW9Ga0Rld2E4aGJHV3NFVERDMWRiMFFvaVgyR1gtdEZTSU9FUGdka1BjdUt5aWh6VlpUdFRscjFmVGVxU1ZSdVNfbERWY0VUcw?oc=5",
-      "type": "article",
-      "title": "Law Firm MSO Lenders Face Hidden Repayment Risk If Service-Fee Structures Are Left Unexamined - London Insider",
-      "date": "2026-11-27",
-      "source": "London Insider",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV1BHLWF4Y2RPYWFzdE5VZlhUZzJpTHN0c01NQjZsamN4ckJJS1I2NkFjbWs0UTExczNfRjlyR1pwM244UWYtbnRpeWNuUkxUN1lqMGxlcUJuVlhiZEZjVlFlb09Kd25VNVV4eFNTdVJ6REtYZ0UzdW9Ga0Rld2E4aGJHV3NFVERDMWRiMFFvaVgyR1gtdEZTSU9FUGdka1BjdUt5aWh6VlpUdFRscjFmVGVxU1ZSdVNfbERWY0VUcw?oc=5",
-      "snippet": "Law Firm MSO Lenders Face Hidden Repayment Risk If Service-Fee Structures Are Left Unexamined &nbsp;&nbsp; London Insider"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EZmZZc2pDU0RMUVBud3EycUJIM0hnOURyeTdfazhpU1U2cHZENktSZ2pINS1aSzRydWZhX2dlZU5EWXhCQkVjNVUzWGFNaFcwdGU4MGVVWDNpak9sQkxGcDBDWGE4SEpv?oc=5",
-      "type": "article",
-      "title": "Best LLC And Formation Services Of 2026 - Forbes",
-      "date": "2026-11-27",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EZmZZc2pDU0RMUVBud3EycUJIM0hnOURyeTdfazhpU1U2cHZENktSZ2pINS1aSzRydWZhX2dlZU5EWXhCQkVjNVUzWGFNaFcwdGU4MGVVWDNpak9sQkxGcDBDWGE4SEpv?oc=5",
-      "snippet": "Best LLC And Formation Services Of 2026 &nbsp;&nbsp; Forbes"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNDJsR1FuM0VXVm1SNDdsaWZkdEJfZUN3VXdWS09YWmh0V0J2cEdsRVg2RVdZa3VkT0RTNjhHc0pJZ2hQaXRUUW5kdTNKN3JaNGdQdnlSLUhXZ21zVGxTRHZEQTA2RHU2MGJuTThCbjJkR2lPTkhaZXZJbUFNZ3piTGxQZVotbUUyUE5TdjhRNDI4aGtJQmRnOWVSQlhXbGVpQWZWNFptSnd1VERUVWpIcEV5NnRsTy11blhwUTZneGtyZHRNeUlTQWpsTXVKMWdRdlRENzRhbkY2bWVUNWVxZmZHRHR3Mnp1NmFMVjQtbkU?oc=5",
-      "type": "article",
-      "title": "AMLA Amendments: Action Required By Advisors – Deadline For SRO Affiliation Approaching - Legal 500",
-      "date": "2026-11-27",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQNDJsR1FuM0VXVm1SNDdsaWZkdEJfZUN3VXdWS09YWmh0V0J2cEdsRVg2RVdZa3VkT0RTNjhHc0pJZ2hQaXRUUW5kdTNKN3JaNGdQdnlSLUhXZ21zVGxTRHZEQTA2RHU2MGJuTThCbjJkR2lPTkhaZXZJbUFNZ3piTGxQZVotbUUyUE5TdjhRNDI4aGtJQmRnOWVSQlhXbGVpQWZWNFptSnd1VERUVWpIcEV5NnRsTy11blhwUTZneGtyZHRNeUlTQWpsTXVKMWdRdlRENzRhbkY2bWVUNWVxZmZHRHR3Mnp1NmFMVjQtbkU?oc=5",
-      "snippet": "AMLA Amendments: Action Required By Advisors – Deadline For SRO Affiliation Approaching &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDI2d09LUXE2NlBIM1daT0F2ZkhIYnhrdE9QY2k2MDg1dW5oN1dFNTJ0eGxwMGVjNUUzYnJRUm45X3Q4aWhTZjVlMzlwM01rMHJWYUw3TlhkX3YyRG5EUFF1UlpEaXBtb0sxSkxELUxwU0JYRURIeXR5QjV5V2pZU0F5RUJ6cnpXcmprcHZQcEJRbDJCUmRfQmxwZFAwMmxC?oc=5",
-      "type": "article",
-      "title": "Scottish law firm managing partner flags London expansion and Tottenham Hotspur role - The Herald",
-      "date": "2026-11-27",
-      "source": "The Herald",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZDI2d09LUXE2NlBIM1daT0F2ZkhIYnhrdE9QY2k2MDg1dW5oN1dFNTJ0eGxwMGVjNUUzYnJRUm45X3Q4aWhTZjVlMzlwM01rMHJWYUw3TlhkX3YyRG5EUFF1UlpEaXBtb0sxSkxELUxwU0JYRURIeXR5QjV5V2pZU0F5RUJ6cnpXcmprcHZQcEJRbDJCUmRfQmxwZFAwMmxC?oc=5",
-      "snippet": "Scottish law firm managing partner flags London expansion and Tottenham Hotspur role &nbsp;&nbsp; The Herald"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxNa1A0OVJZc1BlSUtIMDFtSG5UUURnTjc0eHFna0lqMEpxYktmYXpmdk1WTGtJODIteldFWW5PM09MOU1PcEpiVGkzSGc5SzFMdnNRLVZoc2NLaVRWdVREYmZzc1VsVjZPcm9NZWI0bVpsdnVocDZNRWQ2WW5lQVI0ZXNYdGhvaURyYkNUR3RhUHhjbDQ?oc=5",
-      "type": "article",
-      "title": "Private equity investors push back on Kirkland & Ellis no-sue waivers - Martin Cid Magazine",
-      "date": "2026-11-27",
-      "source": "Martin Cid Magazine",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNa1A0OVJZc1BlSUtIMDFtSG5UUURnTjc0eHFna0lqMEpxYktmYXpmdk1WTGtJODIteldFWW5PM09MOU1PcEpiVGkzSGc5SzFMdnNRLVZoc2NLaVRWdVREYmZzc1VsVjZPcm9NZWI0bVpsdnVocDZNRWQ2WW5lQVI0ZXNYdGhvaURyYkNUR3RhUHhjbDQ?oc=5",
-      "snippet": "Private equity investors push back on Kirkland & Ellis no-sue waivers &nbsp;&nbsp; Martin Cid Magazine"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2ZzTlRUNERFVTl3ZGVMNlQ1UmFlaENvV1JVNkNoS2NYeHV5b3hBdGU4and3MU1VakFmc2JVWmhUdGthcWNNdDJWcWhYS3VNeFE3czlpWXJmT2ZCeVRjTzAyQ2pOc0w1R2t1eXd4azVxMXRXSVEwTVJHYXZWemlQV0FZRXRibDN0Nnc3a0tobU1rQmVqLXY5bWNOajVsR0hOcDFaUXMwMlV6SzjSAasBQVVfeXFMUDNmc05UVDRERVU5d2RlTDZUNVJhZWhDb1dSVTZDaEtjWHh1eW94QXRlOGp3dzFNVWpBZnNiVVpoVHRrYXFjTXQyVnFoWEt1TXhRN3M5aVlyZk9mQnlUY08wMkNqTnNMNUdrdXl3eGs1cTF0V0lRME1SR2F2VnppUFdBWUV0YmwzdDZ3N2tLaG1Na0Jlai12OW1jTmo1bEdITnAxWlFzMDJVeks4?oc=5",
-      "type": "article",
-      "title": "Prior art’s intended purpose doesn’t control motivation-to-combine analysis - The National Law Review",
-      "date": "2026-11-27",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM2ZzTlRUNERFVTl3ZGVMNlQ1UmFlaENvV1JVNkNoS2NYeHV5b3hBdGU4and3MU1VakFmc2JVWmhUdGthcWNNdDJWcWhYS3VNeFE3czlpWXJmT2ZCeVRjTzAyQ2pOc0w1R2t1eXd4azVxMXRXSVEwTVJHYXZWemlQV0FZRXRibDN0Nnc3a0tobU1rQmVqLXY5bWNOajVsR0hOcDFaUXMwMlV6SzjSAasBQVVfeXFMUDNmc05UVDRERVU5d2RlTDZUNVJhZWhDb1dSVTZDaEtjWHh1eW94QXRlOGp3dzFNVWpBZnNiVVpoVHRrYXFjTXQyVnFoWEt1TXhRN3M5aVlyZk9mQnlUY08wMkNqTnNMNUdrdXl3eGs1cTF0V0lRME1SR2F2VnppUFdBWUV0YmwzdDZ3N2tLaG1Na0Jlai12OW1jTmo1bEdITnAxWlFzMDJVeks4?oc=5",
-      "snippet": "Prior art’s intended purpose doesn’t control motivation-to-combine analysis &nbsp;&nbsp; The National Law Review"
     }
   ]
 }
