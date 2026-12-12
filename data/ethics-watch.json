@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-11T04:13:28.018701+00:00",
+  "lastRun": "2026-12-12T03:59:14.813181+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 17,
+  "addedThisRun": 13,
   "items": [
     {
       "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0l3X3FIMXhTaXhyczR2M0hoRlRQUzdIMjhPa256TFl6Q09EcU1uT0E0ekgxajhWdjhCMW44N21QX29vMlZTV1VBejVLNXUyUlBXTV9PZWpnSl83N1JaS2ZlNEFBaTBYUzRuWlhqQThrdm5MOVNMZzJtWHBxX3plOHBxVGpDNy1sb1ZfWDMtamlxNlNRWGVQSkxqUHJ4bXBCVDdoVUtDdnhtazFTdWJtREpn?oc=5",
@@ -47,6 +47,114 @@
       "source": "Legal Futures",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMFYydDltZzFMWDk3U0JETEwxNHluZUpaWXo2QlFEeE4xZTYtaFZuRm1MUVRXR1VWS3ZXR3RoSnR0VkpkNWN3U2tLQy1ic3hIc25RY2pUMnE5dkF1aVZQNzBYeUYtT05lRVlwWTJ5TjRNT3V2VjVyWHpZSFpFcExfNFVobEF3M0ZKbDJSc3lrYURJWnRKeFYtYVdHbUQwUThBdW90NWtwRng3NGdy?oc=5",
       "snippet": "Firm creates “technical\" career path for lawyers to focus on detail &nbsp;&nbsp; Legal Futures"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiggFBVV95cUxNem50NWxFeFI2dE5ISlpHQVpVTGNsTE91eUVKb2lGRU5PeXEwQ2kwZEQxMnRGLXVjcXZnb0ZQOWdEalJVMmxVLWdndzZZa21aMGpQX3JTYjhPTlREa1NnMEI2dUFtZDNRMWMwdGNNTWxSU1NfUlpXQlV2eUNZMkVHS3pB?oc=5",
+      "type": "article",
+      "title": "Capital Meets Counsel: Texas Rules Committee Weighs Changes Aimed At Law Firm MSOs - JD Supra",
+      "date": "2026-12-11",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNem50NWxFeFI2dE5ISlpHQVpVTGNsTE91eUVKb2lGRU5PeXEwQ2kwZEQxMnRGLXVjcXZnb0ZQOWdEalJVMmxVLWdndzZZa21aMGpQX3JTYjhPTlREa1NnMEI2dUFtZDNRMWMwdGNNTWxSU1NfUlpXQlV2eUNZMkVHS3pB?oc=5",
+      "snippet": "Capital Meets Counsel: Texas Rules Committee Weighs Changes Aimed At Law Firm MSOs &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiigFBVV95cUxPVnBnNW84MmFzZHpKZHpFZTJwXzZobDRTZEItNy1pQkhOc0VzUlJ1VWpMa1JNejdoVkNvUGNxQzJqc09MbldBbS1EMXBaYzVpRnpPdjFMTkFGUkxWam1xeGNVallWUmlXSWJBSXVMOW16aFNzUTFDZGdUYWlXUlEwMnJ5bVY1aFkzaXc?oc=5",
+      "type": "article",
+      "title": "Capital Meets Counsel: The NDA Is Signed. Can The Investor See The Client List? - JD Supra",
+      "date": "2026-12-11",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVnBnNW84MmFzZHpKZHpFZTJwXzZobDRTZEItNy1pQkhOc0VzUlJ1VWpMa1JNejdoVkNvUGNxQzJqc09MbldBbS1EMXBaYzVpRnpPdjFMTkFGUkxWam1xeGNVallWUmlXSWJBSXVMOW16aFNzUTFDZGdUYWlXUlEwMnJ5bVY1aFkzaXc?oc=5",
+      "snippet": "Capital Meets Counsel: The NDA Is Signed. Can The Investor See The Client List? &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFhEVmprRDZPN0J1Z1MwZV9kVHk0YThadGZac0hpN3JvS2h3RjlPdXpjWUVjZXZnSDZnbHlzNnNib2JxMXZXNmNxbWNzV09CWWlZX1BRLXMwbHo3LTVSWk5qVmthbXhkNEtzcFp1aTZWQWZFUGc4RWtYNG9TTHV6el9qTzRVcHhvNmxSVDEwZkliMXFqQ19SbTBtbU50dVAtMXFyeDNGRlNZc3ZjaGRNanhISQ?oc=5",
+      "type": "article",
+      "title": "Bronstein, Gewirtz & Grossman, LLC Announces an Investigation Aga - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFhEVmprRDZPN0J1Z1MwZV9kVHk0YThadGZac0hpN3JvS2h3RjlPdXpjWUVjZXZnSDZnbHlzNnNib2JxMXZXNmNxbWNzV09CWWlZX1BRLXMwbHo3LTVSWk5qVmthbXhkNEtzcFp1aTZWQWZFUGc4RWtYNG9TTHV6el9qTzRVcHhvNmxSVDEwZkliMXFqQ19SbTBtbU50dVAtMXFyeDNGRlNZc3ZjaGRNanhISQ?oc=5",
+      "snippet": "Bronstein, Gewirtz & Grossman, LLC Announces an Investigation Aga &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijAFBVV95cUxQV05BTzdSNGdkT1A0eW84UHlaY2RoVkJzSFV1dEZOLU9fdVVPa19LRFZSc1hnR2FyOWFkNzNaM1M5S1FlOXJFekxoMnNqa3c4c2FwWFRqS3cwRVhEQ25WMDIycEl6b3NnVmZIU3Z2NDBlVEduamhVZnhvT2ctYkpuU0Y2Y0dFZUlrR3dmcg?oc=5",
+      "type": "article",
+      "title": "Hai Robotics Marks 10 Years of Breaking Through - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV05BTzdSNGdkT1A0eW84UHlaY2RoVkJzSFV1dEZOLU9fdVVPa19LRFZSc1hnR2FyOWFkNzNaM1M5S1FlOXJFekxoMnNqa3c4c2FwWFRqS3cwRVhEQ25WMDIycEl6b3NnVmZIU3Z2NDBlVEduamhVZnhvT2ctYkpuU0Y2Y0dFZUlrR3dmcg?oc=5",
+      "snippet": "Hai Robotics Marks 10 Years of Breaking Through &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzZ0UU1uZjNtRURYYThIaE1Na1VxUjVNVG0wR0E0MzU0bUxVclI2a2hlTUlpeU9ET2pJcWlqRUJXRHdtaWJhLUs3dnZGWVU0X3lWTGNqLWFtTzRhUHhwdzRKR1dkeXIxMDBXc0RXUEZxeThrRW9PRE1nemROV0k0RUpzTzd6Qm9FM2tlNGpMeWwyWDlTRUVEYkxacE9LbkRrWW15LUJZY1ktcXlXR3BCNg?oc=5",
+      "type": "article",
+      "title": "Greenland Energy Company Securities Violation Investigation – Rob - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbzZ0UU1uZjNtRURYYThIaE1Na1VxUjVNVG0wR0E0MzU0bUxVclI2a2hlTUlpeU9ET2pJcWlqRUJXRHdtaWJhLUs3dnZGWVU0X3lWTGNqLWFtTzRhUHhwdzRKR1dkeXIxMDBXc0RXUEZxeThrRW9PRE1nemROV0k0RUpzTzd6Qm9FM2tlNGpMeWwyWDlTRUVEYkxacE9LbkRrWW15LUJZY1ktcXlXR3BCNg?oc=5",
+      "snippet": "Greenland Energy Company Securities Violation Investigation – Rob &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMXAwV3JieGM5cXpGdndNQlZZakp6WkVYODVrd2hkZHdxaGZxQ0UtcGRaTVlsNG90Q3NiSGJIelVzZkNuOVlMSWpyTUtSLXktckdobmplRDl6TzBtZEM2ZkRSWUJpQ05nQ3RLUC01Uk9laWFmdFlkVnIyM29FZEtBTlNMa2Q5WjlBWUNFS2g3c1FzOVdDUnlHRWVMTFNqM1NGcXNIajJFX3BUR1czV3kxX0Y5Q04xYS02VDZJRm9EWEp1bGo0aVh3TlAybjk1eTRVck1rRzVLNGNlQ1ZubVRz?oc=5",
+      "type": "article",
+      "title": "Australian AI-native legal services provider Sprintlaw secures regulatory approval for US expansion - The Global Legal Post",
+      "date": "2026-12-11",
+      "source": "The Global Legal Post",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMXAwV3JieGM5cXpGdndNQlZZakp6WkVYODVrd2hkZHdxaGZxQ0UtcGRaTVlsNG90Q3NiSGJIelVzZkNuOVlMSWpyTUtSLXktckdobmplRDl6TzBtZEM2ZkRSWUJpQ05nQ3RLUC01Uk9laWFmdFlkVnIyM29FZEtBTlNMa2Q5WjlBWUNFS2g3c1FzOVdDUnlHRWVMTFNqM1NGcXNIajJFX3BUR1czV3kxX0Y5Q04xYS02VDZJRm9EWEp1bGo0aVh3TlAybjk1eTRVck1rRzVLNGNlQ1ZubVRz?oc=5",
+      "snippet": "Australian AI-native legal services provider Sprintlaw secures regulatory approval for US expansion &nbsp;&nbsp; The Global Legal Post"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ2hGLVpoSWZPU2lzRmVvS0tnSFhPSWxiNXNBOHlvM1p1cTdseEw4cVJlTnpNM1dtSEpaSzFXdi1fOU1rT3NpSGlPb0pCNXdaS3FNQmtONnN0S0UzQWhtaWxfblhsTVpMZlJJWUZCX0U0dVJKMGFQbjlOUFhJZGpxT2lyc0FuZ2V6Z2NEQUZNekdNcEpLVUZ5YmEzNEhMYVUtS3EzeHdOeUdVbjRMclpSMDJRNkt1bXZmNFp0WEVwX2pRaE5HSGRQN2JkTdIBywFBVV95cUxQZ2hGLVpoSWZPU2lzRmVvS0tnSFhPSWxiNXNBOHlvM1p1cTdseEw4cVJlTnpNM1dtSEpaSzFXdi1fOU1rT3NpSGlPb0pCNXdaS3FNQmtONnN0S0UzQWhtaWxfblhsTVpMZlJJWUZCX0U0dVJKMGFQbjlOUFhJZGpxT2lyc0FuZ2V6Z2NEQUZNekdNcEpLVUZ5YmEzNEhMYVUtS3EzeHdOeUdVbjRMclpSMDJRNkt1bXZmNFp0WEVwX2pRaE5HSGRQN2JkTQ?oc=5",
+      "type": "article",
+      "title": "Sprintlaw secures Arizona licence to expand fast-growing AI-native law firm into US - Business News Australia",
+      "date": "2026-12-11",
+      "source": "Business News Australia",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ2hGLVpoSWZPU2lzRmVvS0tnSFhPSWxiNXNBOHlvM1p1cTdseEw4cVJlTnpNM1dtSEpaSzFXdi1fOU1rT3NpSGlPb0pCNXdaS3FNQmtONnN0S0UzQWhtaWxfblhsTVpMZlJJWUZCX0U0dVJKMGFQbjlOUFhJZGpxT2lyc0FuZ2V6Z2NEQUZNekdNcEpLVUZ5YmEzNEhMYVUtS3EzeHdOeUdVbjRMclpSMDJRNkt1bXZmNFp0WEVwX2pRaE5HSGRQN2JkTdIBywFBVV95cUxQZ2hGLVpoSWZPU2lzRmVvS0tnSFhPSWxiNXNBOHlvM1p1cTdseEw4cVJlTnpNM1dtSEpaSzFXdi1fOU1rT3NpSGlPb0pCNXdaS3FNQmtONnN0S0UzQWhtaWxfblhsTVpMZlJJWUZCX0U0dVJKMGFQbjlOUFhJZGpxT2lyc0FuZ2V6Z2NEQUZNekdNcEpLVUZ5YmEzNEhMYVUtS3EzeHdOeUdVbjRMclpSMDJRNkt1bXZmNFp0WEVwX2pRaE5HSGRQN2JkTQ?oc=5",
+      "snippet": "Sprintlaw secures Arizona licence to expand fast-growing AI-native law firm into US &nbsp;&nbsp; Business News Australia"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmxFMFREVXJucnRtX3pnd3NUcW1hT0g5OXU3UDJuRVEyUXZ3bzJjb2UySGZHdmVJM2VWaTVLSmlsZ2I4ekYtZWp5YjAtZW5waGJCSHJmd1FUSFk3UG8yRFZ2VEc0UEtaeGF1T1VZWnFSZGRsQ2NDdXVUUUZ1VWplWkROaTl6UnRXNUNaT0RJMzdvamFlc3p5MG5mbVhZbkxnam9XR0JlQUpBb3dPb0RkWTBYQUJtam43UWd5bm1Ib29FV3c?oc=5",
+      "type": "article",
+      "title": "Hogan Lovells Cadwalader And Cahill Gordon & Reindel Plan Combination To Create $4.5 Billion Global Law Firm - Pulse 2.0",
+      "date": "2026-12-11",
+      "source": "Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmxFMFREVXJucnRtX3pnd3NUcW1hT0g5OXU3UDJuRVEyUXZ3bzJjb2UySGZHdmVJM2VWaTVLSmlsZ2I4ekYtZWp5YjAtZW5waGJCSHJmd1FUSFk3UG8yRFZ2VEc0UEtaeGF1T1VZWnFSZGRsQ2NDdXVUUUZ1VWplWkROaTl6UnRXNUNaT0RJMzdvamFlc3p5MG5mbVhZbkxnam9XR0JlQUpBb3dPb0RkWTBYQUJtam43UWd5bm1Ib29FV3c?oc=5",
+      "snippet": "Hogan Lovells Cadwalader And Cahill Gordon & Reindel Plan Combination To Create $4.5 Billion Global Law Firm &nbsp;&nbsp; Pulse 2.0"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxPbU8wN1JaQ1pVUTVHOTRBRE1pM09mdmNaa2hfcEc1ZnRLOHVLOHA3VkJ0ZXNPWkxPWllRbGZkUHpZbW5hZ1QtbVZ5OW1CblgxTTViaTlJQXJzRjFwSlFDZ2RmWVlJX3AwNjRKWG5jWTNZRlU4bUxxeTd6SjlLVW9ZN0pqNWVnMTh6SnVvR2lkZW02MnRIazl5Z3NRQWFnd2hYQWo0ZGxQZm5QNm1wMDdBaWpIOA?oc=5",
+      "type": "article",
+      "title": "Frontline Managed Services Bets on a Dedicated CGO to Win Mid-Market Law Firms - The Futurum Group",
+      "date": "2026-12-11",
+      "source": "The Futurum Group",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbU8wN1JaQ1pVUTVHOTRBRE1pM09mdmNaa2hfcEc1ZnRLOHVLOHA3VkJ0ZXNPWkxPWllRbGZkUHpZbW5hZ1QtbVZ5OW1CblgxTTViaTlJQXJzRjFwSlFDZ2RmWVlJX3AwNjRKWG5jWTNZRlU4bUxxeTd6SjlLVW9ZN0pqNWVnMTh6SnVvR2lkZW02MnRIazl5Z3NRQWFnd2hYQWo0ZGxQZm5QNm1wMDdBaWpIOA?oc=5",
+      "snippet": "Frontline Managed Services Bets on a Dedicated CGO to Win Mid-Market Law Firms &nbsp;&nbsp; The Futurum Group"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxONEtHd3hXZTkyeGZ3c0xfUFJGS1pFb2JlMTRxY05aZ0hJeFdDd2dzZkZfSDVxeUtRME1yOU9rWlEwUU5fVklpZ1hpN2dPZUtLRFd1U1hUR2d5TFBwNWNDb2tRSVRCYXdQWndDYkdBQzNZRHVYeEhrUlNKT2o4UWFvVW5tcUl1b2JvdzB2ZFdrcnMwZDNnbkFZMEdkR1FoUmZmaHJaUFRiMlJDY0JBTGloVmd1R3F6QmRVUUwyVmJQbnlFX0RzMU42dUxDZUlYVXNnT1lr?oc=5",
+      "type": "article",
+      "title": "Liberty Justice Center Asks Federal Court to Block Montana’s Restrictions on Political Speech - Liberty Justice Center",
+      "date": "2026-12-11",
+      "source": "Liberty Justice Center",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONEtHd3hXZTkyeGZ3c0xfUFJGS1pFb2JlMTRxY05aZ0hJeFdDd2dzZkZfSDVxeUtRME1yOU9rWlEwUU5fVklpZ1hpN2dPZUtLRFd1U1hUR2d5TFBwNWNDb2tRSVRCYXdQWndDYkdBQzNZRHVYeEhrUlNKT2o4UWFvVW5tcUl1b2JvdzB2ZFdrcnMwZDNnbkFZMEdkR1FoUmZmaHJaUFRiMlJDY0JBTGloVmd1R3F6QmRVUUwyVmJQbnlFX0RzMU42dUxDZUlYVXNnT1lr?oc=5",
+      "snippet": "Liberty Justice Center Asks Federal Court to Block Montana’s Restrictions on Political Speech &nbsp;&nbsp; Liberty Justice Center"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMilAFBVV95cUxNNnhaYzQtb0lfcU55LVFGbFc5YkJ6NWV3SGRoQk1HYmVMeUVRcmJDWURrUlh6RGpwSTE0ampWRm5rcnR3ZC1kYnRfTGZDcUhkdllRRTFQTUdMM0xiQ09jQVRLUEs4VVpTUG1td0ZKRnpvQlFzUEhKaEtaMW5NdzJ4V3VCNE41VWdGdjAxaEFlREZDZWd4?oc=5",
+      "type": "article",
+      "title": "VestGen Expands Services For High Net Worth Clients - Wealth Solutions Report",
+      "date": "2026-12-11",
+      "source": "Wealth Solutions Report",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNnhaYzQtb0lfcU55LVFGbFc5YkJ6NWV3SGRoQk1HYmVMeUVRcmJDWURrUlh6RGpwSTE0ampWRm5rcnR3ZC1kYnRfTGZDcUhkdllRRTFQTUdMM0xiQ09jQVRLUEs4VVpTUG1td0ZKRnpvQlFzUEhKaEtaMW5NdzJ4V3VCNE41VWdGdjAxaEFlREZDZWd4?oc=5",
+      "snippet": "VestGen Expands Services For High Net Worth Clients &nbsp;&nbsp; Wealth Solutions Report"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxQWl9XaldvWHF4ay1DSDVUOXM1cDFYR0szWm9ZSEQ0OTNNUDBrYnJWX2htSlgtbEFnbHhUQUwxZlp1VmVUYnZSakFDMDJlSGFnWGhWRmV2bVIxemxReEdYWHZxa1Z3Y1pmdDY1TjIyS1BNYTlESGdGVGtGblFzZ19sX3dKTzJkTnRjclVRTTZobHRuYTh1azZvclNPUHpJWXFnc20zdTVPYzdES2Z5SVpMYg?oc=5",
+      "type": "article",
+      "title": "Vexatious Litigation and Abuse of the Right to Sue in Indonesian Civil and Business Law - Universitas Airlangga",
+      "date": "2026-12-11",
+      "source": "Universitas Airlangga",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWl9XaldvWHF4ay1DSDVUOXM1cDFYR0szWm9ZSEQ0OTNNUDBrYnJWX2htSlgtbEFnbHhUQUwxZlp1VmVUYnZSakFDMDJlSGFnWGhWRmV2bVIxemxReEdYWHZxa1Z3Y1pmdDY1TjIyS1BNYTlESGdGVGtGblFzZ19sX3dKTzJkTnRjclVRTTZobHRuYTh1azZvclNPUHpJWXFnc20zdTVPYzdES2Z5SVpMYg?oc=5",
+      "snippet": "Vexatious Litigation and Abuse of the Right to Sue in Indonesian Civil and Business Law &nbsp;&nbsp; Universitas Airlangga"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkpuTDhORkQwbng0Z2RTWnExTGtESElCTDQ4R2lSdnJpWUt2eTRPc0xzdWxCcUttMGVJWWZWLVBnNDVvMWgzakRRaGoxYlNsUFVPcVNXWldVRWNSelRBb3hnVVlNSEV5bzZRaUtkczJMdEIwb1hRZDdPWFpJM3F0S2RGLVU0QmZaSktVcGJkZzRiN0ZQM0N4OE9jVEpjOHJub1dkbExiRjktOHVj?oc=5",
@@ -290,6 +398,15 @@
       "source": "Law.com",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlhBUlZDcFR4WVNteFBPR0NTeGdQdzc3RnlOZ292V19STU9XdUtTcVM0Y2Z0X201MjBkNUhzeUd3SzNOWkV1djVGdlQ0Y2ttR2tlT2xQY0hzbngwRER1eFN2YnZma1VuYWNrd0tlWDlxdUY4NzNRTUNJOGM0enFKdDJqZWRBd2Y3ZGF0eW8zeFpseTFhOGFGYXk0dE5Od1Q1N0NpOUt4NkdjOWdwVlpsN2ljSjJjRmNSbGc?oc=5",
       "snippet": "Supreme Court Sides With Consumer Suing Paramount Over Data-Sharing &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzg3UHlyTHlCZ2hzNW9TYUdGNnFVVzZHcUpnbGIwZE1pWjBNbHA0S2d4VTZaVFpZZm5kcjFheXQtTWtSb0VGY0Z5UDl1VWZiNjdBWkZyb21UbXZkWnpQYmVwTDVJZlppNlZWV1RXcFdIMFVqQVhWWWFPOG1Xa0lqVTF0QUd0VUdubHZDVXdicEFQdm9Qc2MxSVJ4ZzBJMWFndTdB0gFWQVVfeXFMTkwtS0lnajNZN1pqZXJKbERQVzUxeE92RGVmS2d2QVFZQkNHWU1wZFduN2tfdFNGX1RKbC03dmJqSVhBRjVrMlllM0dtTkJDZWJmb1I4VVE?oc=5",
+      "type": "article",
+      "title": "Jury Awards Miss America CEO $249M In Ownership Dispute - Law360",
+      "date": "2026-12-09",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzg3UHlyTHlCZ2hzNW9TYUdGNnFVVzZHcUpnbGIwZE1pWjBNbHA0S2d4VTZaVFpZZm5kcjFheXQtTWtSb0VGY0Z5UDl1VWZiNjdBWkZyb21UbXZkWnpQYmVwTDVJZlppNlZWV1RXcFdIMFVqQVhWWWFPOG1Xa0lqVTF0QUd0VUdubHZDVXdicEFQdm9Qc2MxSVJ4ZzBJMWFndTdB0gFWQVVfeXFMTkwtS0lnajNZN1pqZXJKbERQVzUxeE92RGVmS2d2QVFZQkNHWU1wZFduN2tfdFNGX1RKbC03dmJqSVhBRjVrMlllM0dtTkJDZWJmb1I4VVE?oc=5",
+      "snippet": "Jury Awards Miss America CEO $249M In Ownership Dispute &nbsp;&nbsp; Law360"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUtOaGljZDBTRlNCdVRiTEZoVEl0WmNraURLdzJzeVpsSDUzbmFNM0Z1ZHdSUVJYWHVLZ0k0YlBXNlZNZk0zWGNJOThaZHUweDBYdkdNUlZYRll5bXIwa1R6MXlKaDZBX1dhMzdmZEdpbmljS0tlNWtfYTlLa042Ui1JeEo?oc=5",
@@ -1235,123 +1352,6 @@
       "source": "EisnerAmper",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGdCdWxqbFdSMjdROGF3dEhkdUN5OGEyMEhCZkFkbmVWM19ZT3J4c3g4WnlsbnFxWlN2T1dkNUJvd1hkbllBNmtJQWpSVFdETXU1QjY5WUNpX29sc3diVjRUM2N5N2UzbHllWFRGczFHeFg1V19qbnBJNC16Q2lNQ0l2UlRRczlsbm1R?oc=5",
       "snippet": "When Healthcare Systems Go Down, Fraud Controls Should Not &nbsp;&nbsp; EisnerAmper"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilwJBVV95cUxQYkJJdW5NbDdCRXJTOVpHNnhzejAyaENiRUVtODNaaXNCSFA4VGRjR3JhdUJIUFJfVUdwUzdYVnlWSmJKZExFRmxZS2prc01nUWRkUmlwbVJBVDJwNG1DcUsxNmw0eUtkQXM3NEw1U3VYcFF1cHRzTWpjYUotXzBPVGxBNGtlWHgtWHFjeDBWYXZOT3Y4cmtMbjVKY3F4UUJiMnZyMzlhV0NjZlNmWExLZ2R3N2pzUkNrZmI2Z05GMGVodzY5dGdlY3ZwbW1WcERsbkRucVlFLW9mVkJBVG5MdVpPNXFXNWdiVThmTTI1MmNfOWRDSG4zTHlHc3ZEcEFFbHN2MHBxUFlORDE5ckg1TUU5SHl4Ums?oc=5",
-      "type": "article",
-      "title": "Jason Adrian Hutzler, Esq. Achieves Recognition for Expertise and Contributions to the Field of Personal Injury Law and Insurance Claims - 24-7 Press Release",
-      "date": "2026-11-30",
-      "source": "24-7 Press Release",
-      "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQYkJJdW5NbDdCRXJTOVpHNnhzejAyaENiRUVtODNaaXNCSFA4VGRjR3JhdUJIUFJfVUdwUzdYVnlWSmJKZExFRmxZS2prc01nUWRkUmlwbVJBVDJwNG1DcUsxNmw0eUtkQXM3NEw1U3VYcFF1cHRzTWpjYUotXzBPVGxBNGtlWHgtWHFjeDBWYXZOT3Y4cmtMbjVKY3F4UUJiMnZyMzlhV0NjZlNmWExLZ2R3N2pzUkNrZmI2Z05GMGVodzY5dGdlY3ZwbW1WcERsbkRucVlFLW9mVkJBVG5MdVpPNXFXNWdiVThmTTI1MmNfOWRDSG4zTHlHc3ZEcEFFbHN2MHBxUFlORDE5ckg1TUU5SHl4Ums?oc=5",
-      "snippet": "Jason Adrian Hutzler, Esq. Achieves Recognition for Expertise and Contributions to the Field of Personal Injury Law and Insurance Claims &nbsp;&nbsp; 24-7 Press Release"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yaDZ5bG5EOGRvMm91Q3R0U1lZbW5UdWdTallSbTByM3RXQnFEaF9GNHYzS2Vad0hwYlFVR3hCcWRNRmpIRHB6NFJxVlg5LUVJUTQ5cjRVTQ?oc=5",
-      "type": "article",
-      "title": "Indiana Law Review: Submissions, Scope, and Editorial Guide - CASRAI",
-      "date": "2026-11-30",
-      "source": "CASRAI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0yaDZ5bG5EOGRvMm91Q3R0U1lZbW5UdWdTallSbTByM3RXQnFEaF9GNHYzS2Vad0hwYlFVR3hCcWRNRmpIRHB6NFJxVlg5LUVJUTQ5cjRVTQ?oc=5",
-      "snippet": "Indiana Law Review: Submissions, Scope, and Editorial Guide &nbsp;&nbsp; CASRAI"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZFhEbGtWb0tYNmNaUHJRM1kwNFFoZ2hOUHB0bkJibklvWFl6WW0yWllrdkVEcmNHWG1DN1RLUEx6aGdPdm1ZeGNLWDQtWXlSYUtnOUptbUdEbjNLNVE?oc=5",
-      "type": "article",
-      "title": "Can AI Give Legal Advice? ChatGPT, Chatbots and the Unauthorised Practice of Law - Legal Desire",
-      "date": "2026-11-30",
-      "source": "Legal Desire",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xZFhEbGtWb0tYNmNaUHJRM1kwNFFoZ2hOUHB0bkJibklvWFl6WW0yWllrdkVEcmNHWG1DN1RLUEx6aGdPdm1ZeGNLWDQtWXlSYUtnOUptbUdEbjNLNVE?oc=5",
-      "snippet": "Can AI Give Legal Advice? ChatGPT, Chatbots and the Unauthorised Practice of Law &nbsp;&nbsp; Legal Desire"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnZjSjR3TWNFRVpFaVl6R0x4RWdKS1dGTFZmSkVYeHc3TGkxQU9aMUh4Z1p4N3RXRW9fX2hGZ2FTRGctVXRGUWtGenUtRkE5ZVY3bUxyc3hJNGd1OFY5cGlGQUs4LXhzV2U0MzYwa0R3cGd2S0UtZENIeUNObHUzUkhuaXNKWUxTQ0dNR3F2bGhyVDd1aXB1WTlhTHJLR0k5WDlHSURMbFV2c2xTMVBQelZxaVJlUlI0cDFYU0lma3d4aEgybWlJTUJOOVkwVW5SZVN4WFJnM3VYbkVsVHk0UnRuRQ?oc=5",
-      "type": "article",
-      "title": "Featuring Ben Hunter on The Firm Report Podcast Discussing Capital, Scale, and Succession - The Des Moines Register",
-      "date": "2026-11-30",
-      "source": "The Des Moines Register",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbnZjSjR3TWNFRVpFaVl6R0x4RWdKS1dGTFZmSkVYeHc3TGkxQU9aMUh4Z1p4N3RXRW9fX2hGZ2FTRGctVXRGUWtGenUtRkE5ZVY3bUxyc3hJNGd1OFY5cGlGQUs4LXhzV2U0MzYwa0R3cGd2S0UtZENIeUNObHUzUkhuaXNKWUxTQ0dNR3F2bGhyVDd1aXB1WTlhTHJLR0k5WDlHSURMbFV2c2xTMVBQelZxaVJlUlI0cDFYU0lma3d4aEgybWlJTUJOOVkwVW5SZVN4WFJnM3VYbkVsVHk0UnRuRQ?oc=5",
-      "snippet": "Featuring Ben Hunter on The Firm Report Podcast Discussing Capital, Scale, and Succession &nbsp;&nbsp; The Des Moines Register"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxPMy1DOEExVXdyZmY4SFY2MGN6TUpqQ3gwRnFHdXFDNEZvd0dUeTQ5ckQ0MmpsV196MWZaeUx1LWFnQ0NNYWV4c2FoSE82bGI1UDJ4MnZrb0ozdHJnZnc4cUpEdmIzSm5hX2s0Sl9TVU5YbGJ5ZWxmN1pUUk45bUR2cnd2anduN0lyVmd3WXB1dkJHTW8ySUh3VjB0VFRpY0xyQ0wxNGQxQUJnd2FYdlpsUGJn?oc=5",
-      "type": "article",
-      "title": "PE-Backed Firms Have 2027 to Build an Exit-Ready India GCC, GrowGCC Report Says - The National Law Review",
-      "date": "2026-11-30",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMy1DOEExVXdyZmY4SFY2MGN6TUpqQ3gwRnFHdXFDNEZvd0dUeTQ5ckQ0MmpsV196MWZaeUx1LWFnQ0NNYWV4c2FoSE82bGI1UDJ4MnZrb0ozdHJnZnc4cUpEdmIzSm5hX2s0Sl9TVU5YbGJ5ZWxmN1pUUk45bUR2cnd2anduN0lyVmd3WXB1dkJHTW8ySUh3VjB0VFRpY0xyQ0wxNGQxQUJnd2FYdlpsUGJn?oc=5",
-      "snippet": "PE-Backed Firms Have 2027 to Build an Exit-Ready India GCC, GrowGCC Report Says &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVdZWWJSMDdHMTR2QXVTUXAyREtDUXdFUEd6TUpHS0QzWFByT19uS0lkSjl4cVV2TmFjeVc4WmVrbERCdWhXWkFkUmlyZHVmc1YwZVZLWnBqbWRPUzZMdUxieU9xc0JCV2syWG1MeTU1UU14S2hKbGZsM29DR3RrbWJYNUhBNXp1LVhXWlVGSmxRTWJhXzJkOEY1d3pDajZ4d1FPdENVRl9rR2hjOU5EUmhR0gFWQVVfeXFMUDE4S3RjZUV5cGphVGlfY2xUVjc5Z1pVRm5wTElLc0FXdWgyTnlWTEV6eHJMd0ptRkxNdnd0QkpNbmtkTUN2MG5sODYtNjdmLUJqQk5BWWc?oc=5",
-      "type": "article",
-      "title": "Alabama Agrees To Reforms In DOJ Prison Conditions Case - Law360",
-      "date": "2026-11-30",
-      "source": "Law360",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUVdZWWJSMDdHMTR2QXVTUXAyREtDUXdFUEd6TUpHS0QzWFByT19uS0lkSjl4cVV2TmFjeVc4WmVrbERCdWhXWkFkUmlyZHVmc1YwZVZLWnBqbWRPUzZMdUxieU9xc0JCV2syWG1MeTU1UU14S2hKbGZsM29DR3RrbWJYNUhBNXp1LVhXWlVGSmxRTWJhXzJkOEY1d3pDajZ4d1FPdENVRl9rR2hjOU5EUmhR0gFWQVVfeXFMUDE4S3RjZUV5cGphVGlfY2xUVjc5Z1pVRm5wTElLc0FXdWgyTnlWTEV6eHJMd0ptRkxNdnd0QkpNbmtkTUN2MG5sODYtNjdmLUJqQk5BWWc?oc=5",
-      "snippet": "Alabama Agrees To Reforms In DOJ Prison Conditions Case &nbsp;&nbsp; Law360"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2tNbE8tMEhucnRVMFB3NThaWWlqX09EV1I1aXRfNGFVb0kzTFJIbk1CNlkyNkk5ZnVGYjRjbnV0dGdfTHdSZFRTcWl4SmZGMGVMUmdHSHRFX3hnWndIVHJxSGpnaC1EdTZzRXpFd3VKcEFPT1M5b28wcGcyVnBSWmNLYzFCX2dCZEM0?oc=5",
-      "type": "article",
-      "title": "Capitalising on Germany’s Real Assets Recovery - Lexology",
-      "date": "2026-11-30",
-      "source": "Lexology",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2tNbE8tMEhucnRVMFB3NThaWWlqX09EV1I1aXRfNGFVb0kzTFJIbk1CNlkyNkk5ZnVGYjRjbnV0dGdfTHdSZFRTcWl4SmZGMGVMUmdHSHRFX3hnWndIVHJxSGpnaC1EdTZzRXpFd3VKcEFPT1M5b28wcGcyVnBSWmNLYzFCX2dCZEM0?oc=5",
-      "snippet": "Capitalising on Germany’s Real Assets Recovery &nbsp;&nbsp; Lexology"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFl1QVR0TzRHZjU4ZnZmdm52dlpmbGVsM0hRSWJJejRxMG1STkRqdGtUdlpwQm1qTENReFFvcVBuUUU2U3lMckdjME4yNUs0aWJLTFYwTW9wSG1Mc20tMGVYSHdENUxnRW1BcWJfa3FDc2R4Nm1SdDFXeWMwZUJqdkFFb3hJSF8zbTlLQjd2UkhqNlh6TnVTQnd0T2s1M1E?oc=5",
-      "type": "article",
-      "title": "Is your law firm next? Experts autopsy Weil Gotshal’s demise - Massachusetts Lawyers Weekly",
-      "date": "2026-11-30",
-      "source": "Massachusetts Lawyers Weekly",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFl1QVR0TzRHZjU4ZnZmdm52dlpmbGVsM0hRSWJJejRxMG1STkRqdGtUdlpwQm1qTENReFFvcVBuUUU2U3lMckdjME4yNUs0aWJLTFYwTW9wSG1Mc20tMGVYSHdENUxnRW1BcWJfa3FDc2R4Nm1SdDFXeWMwZUJqdkFFb3hJSF8zbTlLQjd2UkhqNlh6TnVTQnd0T2s1M1E?oc=5",
-      "snippet": "Is your law firm next? Experts autopsy Weil Gotshal’s demise &nbsp;&nbsp; Massachusetts Lawyers Weekly"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXhEd294RlhNMUJ3Vlpxa0Vsdmd6LUlBSHFTcTh5cXlHb2VxZnd4dGNVLVZncDJrU0ZZd2dEOU5SZ0oxQ2dpcHkyaUxHMTZ6aU10b3E4NVRfNXpBdl81SFB4MUx5a1FBazV3RXBYb2ZMT1FPWjNNSEFhTFJ3S0dRUDJOWEllSURia1h5XzdzbEJ5cGwteE8zY2FyX3NqZDJfS3lSdW1ERQ?oc=5",
-      "type": "article",
-      "title": "US law firms delay private equity deals as AI clouds future legal fees - Superpower Daily",
-      "date": "2026-11-29",
-      "source": "Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXhEd294RlhNMUJ3Vlpxa0Vsdmd6LUlBSHFTcTh5cXlHb2VxZnd4dGNVLVZncDJrU0ZZd2dEOU5SZ0oxQ2dpcHkyaUxHMTZ6aU10b3E4NVRfNXpBdl81SFB4MUx5a1FBazV3RXBYb2ZMT1FPWjNNSEFhTFJ3S0dRUDJOWEllSURia1h5XzdzbEJ5cGwteE8zY2FyX3NqZDJfS3lSdW1ERQ?oc=5",
-      "snippet": "US law firms delay private equity deals as AI clouds future legal fees &nbsp;&nbsp; Superpower Daily"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlBRS3hreHhsekJSVlRNaVRsdzZTc1ZIcjlRSU5rR2laaGZuTlcwaHdtdWRTdjE0Mk5zd040SHNoaGdXYV9BWC1aYXpMTzZremc4N0VpYTdwR2F3QndtLU1uMTRUQUNSSDB2bHBqLTZKM2gwR0RqcWNFNG9EMVM5a0hDSDJjV2Z6Qm5mUW03UzBmT25nZ2psOHJ5WmdRcHdv?oc=5",
-      "type": "article",
-      "title": "US Law Firms Delay Private Equity Deals as AI Muddies What They're Worth - Startup Fortune",
-      "date": "2026-11-29",
-      "source": "Startup Fortune",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTlBRS3hreHhsekJSVlRNaVRsdzZTc1ZIcjlRSU5rR2laaGZuTlcwaHdtdWRTdjE0Mk5zd040SHNoaGdXYV9BWC1aYXpMTzZremc4N0VpYTdwR2F3QndtLU1uMTRUQUNSSDB2bHBqLTZKM2gwR0RqcWNFNG9EMVM5a0hDSDJjV2Z6Qm5mUW03UzBmT25nZ2psOHJ5WmdRcHdv?oc=5",
-      "snippet": "US Law Firms Delay Private Equity Deals as AI Muddies What They're Worth &nbsp;&nbsp; Startup Fortune"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjJGUWVwLVRtdXh4al9Jcld3QzNYZHVCQWhiQlZ6dUZoajg3SGVGT3p6N2ZiZGNxV2JheHNob2UwU1AxenB4T0h6TDFjbm9lOWE3Rm1UX0Q0QVR6bWxDNUdEZGxoTEd6cFVDV3pMZ0I1X2hKSmhEbWJkLWh2V3RwWWloUG0?oc=5",
-      "type": "article",
-      "title": "AI disruption puts private equity’s law firm deals on hold - Crypto Briefing",
-      "date": "2026-11-29",
-      "source": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVjJGUWVwLVRtdXh4al9Jcld3QzNYZHVCQWhiQlZ6dUZoajg3SGVGT3p6N2ZiZGNxV2JheHNob2UwU1AxenB4T0h6TDFjbm9lOWE3Rm1UX0Q0QVR6bWxDNUdEZGxoTEd6cFVDV3pMZ0I1X2hKSmhEbWJkLWh2V3RwWWloUG0?oc=5",
-      "snippet": "AI disruption puts private equity’s law firm deals on hold &nbsp;&nbsp; Crypto Briefing"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFg2LTU3QTBtcmlQeE1iUkJIdmNWSjhMRnJKVnQxXzQ3enRSdUpZVDBqbzE5Q1J0RWMwR1FMSjBneWNIZnZMRkNDdUw5cEFNbHkzXzJZQkYwQmJwSTJqcHpQNW5RTzIzOVhrNUVXeVNzUmZSTHFmdnhKVGQxREVKVEx4b3ZwRDA?oc=5",
-      "type": "article",
-      "title": "AI disruption makes US law firms delay private equity sales - MLQ.ai",
-      "date": "2026-11-29",
-      "source": "MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeFg2LTU3QTBtcmlQeE1iUkJIdmNWSjhMRnJKVnQxXzQ3enRSdUpZVDBqbzE5Q1J0RWMwR1FMSjBneWNIZnZMRkNDdUw5cEFNbHkzXzJZQkYwQmJwSTJqcHpQNW5RTzIzOVhrNUVXeVNzUmZSTHFmdnhKVGQxREVKVEx4b3ZwRDA?oc=5",
-      "snippet": "AI disruption makes US law firms delay private equity sales &nbsp;&nbsp; MLQ.ai"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5",
-      "type": "article",
-      "title": "AI disruption prompts US law firms to delay private equity deals - Financial Times",
-      "date": "2026-11-29",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOUdfZWpEWkJxcG9WTm92cWY5MmdTX0ptbU5GWHBYcUZZYWtLNzJWZTFTSnU2RjQwN3QxM2o5aFZpZGZzRGhfV2RfTmNSYzA0Wk9GRGttLWItZ2hFZG5DR0d0SlBGNGdfX1NSLUJrUnhZaUd4eUZHT242dTk5bEoyOHRkTlA?oc=5",
-      "snippet": "AI disruption prompts US law firms to delay private equity deals &nbsp;&nbsp; Financial Times"
     }
   ]
 }
