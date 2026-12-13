@@ -1,8 +1,17 @@
 {
-  "lastRun": "2026-12-12T03:59:14.813181+00:00",
+  "lastRun": "2026-12-13T02:36:30.439818+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 13,
+  "addedThisRun": 8,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUNpZWRQY3hjLVhOUEQtMmdUT3dkbGJ6QWNGZHpvNzR6aXBDR1hsSExJVFA1MHByVnB0a3ZEVzJXeFo2bTVUTTFHUHJYclJ2TkdhYUgxRkxEd0QzeGhkV3lhNVRVeE82eXBnY2FZNWQ4WDNDU2JJRXFVREU1UkR1dU00eE9lMmFYeWd1bF9YSFdyM1FvZkpJR2h0UU5EWlNyNVRtTVJYN25WQdIBVkFVX3lxTFBfWkNKQUdBNmJubWtnaXhEbWlSV2ZTd2dxRDB3MzhneEc1RHIyS0lDSUpqTFpOcEZvUVQxazZPck5wTDRZQlgtMTQybmhyMjdTQ3diaHF3?oc=5",
+      "type": "article",
+      "title": "Judge Says Freeman Fee Bid Shouldn't End Ethics Inquiry - Law360",
+      "date": "2026-12-12",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUNpZWRQY3hjLVhOUEQtMmdUT3dkbGJ6QWNGZHpvNzR6aXBDR1hsSExJVFA1MHByVnB0a3ZEVzJXeFo2bTVUTTFHUHJYclJ2TkdhYUgxRkxEd0QzeGhkV3lhNVRVeE82eXBnY2FZNWQ4WDNDU2JJRXFVREU1UkR1dU00eE9lMmFYeWd1bF9YSFdyM1FvZkpJR2h0UU5EWlNyNVRtTVJYN25WQdIBVkFVX3lxTFBfWkNKQUdBNmJubWtnaXhEbWlSV2ZTd2dxRDB3MzhneEc1RHIyS0lDSUpqTFpOcEZvUVQxazZPck5wTDRZQlgtMTQybmhyMjdTQ3diaHF3?oc=5",
+      "snippet": "Judge Says Freeman Fee Bid Shouldn't End Ethics Inquiry &nbsp;&nbsp; Law360"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0l3X3FIMXhTaXhyczR2M0hoRlRQUzdIMjhPa256TFl6Q09EcU1uT0E0ekgxajhWdjhCMW44N21QX29vMlZTV1VBejVLNXUyUlBXTV9PZWpnSl83N1JaS2ZlNEFBaTBYUzRuWlhqQThrdm5MOVNMZzJtWHBxX3plOHBxVGpDNy1sb1ZfWDMtamlxNlNRWGVQSkxqUHJ4bXBCVDdoVUtDdnhtazFTdWJtREpn?oc=5",
       "type": "article",
@@ -157,6 +166,51 @@
       "snippet": "Vexatious Litigation and Abuse of the Right to Sue in Indonesian Civil and Business Law &nbsp;&nbsp; Universitas Airlangga"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUdZZk9rZlhjZ1RVUnNVZ2hmMUp4aWl1SjlhYkdtS29FcUxlbUlfT25Mc1dhN05vQldCdjhnbDNUdHc5c29RVVFnTzNTTzVmTFFxUFloWERkY2NyTFJ2UWRsRHFOU2laZkJRY1dsSGFaMktsVk9lVmVieU9UTkZzclJnVWdZOFJMcFBsU1pnYjByMFgyeWpZNmVmbHNUVVR0eWgzSTgzR0hfSTNhdXpEQ3NlZHJoUXM?oc=5",
+      "type": "article",
+      "title": "GOF INVESTOR ALERT: Bronstein, Gewirtz and Grossman, LLC Announce - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcUdZZk9rZlhjZ1RVUnNVZ2hmMUp4aWl1SjlhYkdtS29FcUxlbUlfT25Mc1dhN05vQldCdjhnbDNUdHc5c29RVVFnTzNTTzVmTFFxUFloWERkY2NyTFJ2UWRsRHFOU2laZkJRY1dsSGFaMktsVk9lVmVieU9UTkZzclJnVWdZOFJMcFBsU1pnYjByMFgyeWpZNmVmbHNUVVR0eWgzSTgzR0hfSTNhdXpEQ3NlZHJoUXM?oc=5",
+      "snippet": "GOF INVESTOR ALERT: Bronstein, Gewirtz and Grossman, LLC Announce &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVhVUE1YclJzR2wzYm82QUlCMEtxZS0zLTgwT0RCU1ZKVGk5R2wzcVhFcldUYXEyRk84YWF4WnI4WUVha1V1aktKVmdwcUt1UGpENjFZcWdNU3VKQ3VKMWhIcmFRMXdpTV9VbVVKRjdUQkMySDNqRlAwSWEyQkkzN2E4dUJQOFg1WEJTYy1qb2k5YTU0eUZMZW9hRmRUR1VTOHRTT0EyMkJ4dkNaeVZXcG9B0gG3AUFVX3lxTE5tdktRMlRsOGxHUldrY2toMWs4dFlnNlI0bTVsLXFPU0pfcU9pVTMtUG05SHlDMkxwcXRnS3ZzU0R6VFQyYlZNV2ZUeXVsSXFWd2E1MjlFaW5acHNQMDFfeHRJQ3ByNXI0S1BkUTdST0FqVHJZbEJLWFloU2hsSDhhTkFDMjNNOVJoa2JVSXA1enBfOFFYRFlVbjFjTFFGeVloNUlJTkJiUWtBcU1nbGxHNk1ma20taw?oc=5",
+      "type": "article",
+      "title": "The Bipartisan American Affordability and Jobs Act of 2026 Rewrites the Rules for Serving Data Centers: What Utilities Need to Know - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVhVUE1YclJzR2wzYm82QUlCMEtxZS0zLTgwT0RCU1ZKVGk5R2wzcVhFcldUYXEyRk84YWF4WnI4WUVha1V1aktKVmdwcUt1UGpENjFZcWdNU3VKQ3VKMWhIcmFRMXdpTV9VbVVKRjdUQkMySDNqRlAwSWEyQkkzN2E4dUJQOFg1WEJTYy1qb2k5YTU0eUZMZW9hRmRUR1VTOHRTT0EyMkJ4dkNaeVZXcG9B0gG3AUFVX3lxTE5tdktRMlRsOGxHUldrY2toMWs4dFlnNlI0bTVsLXFPU0pfcU9pVTMtUG05SHlDMkxwcXRnS3ZzU0R6VFQyYlZNV2ZUeXVsSXFWd2E1MjlFaW5acHNQMDFfeHRJQ3ByNXI0S1BkUTdST0FqVHJZbEJLWFloU2hsSDhhTkFDMjNNOVJoa2JVSXA1enBfOFFYRFlVbjFjTFFGeVloNUlJTkJiUWtBcU1nbGxHNk1ma20taw?oc=5",
+      "snippet": "The Bipartisan American Affordability and Jobs Act of 2026 Rewrites the Rules for Serving Data Centers: What Utilities Need to Know &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxOcV9lejhJY0dhTGV2eDBTeVlnY1RETzdRaV9XR1pkZlBxeVk0S0RkM0xyNWJzT1NxSG1jWndWUWpwa3hyaFVrZEFNX211ZTVIS19Md1Nfc0lZdWNXZEhvbjRWRzg0R0ZQM04wQjQyVWphLXVUNXNuZFdNZmg0LVpFTVRzRzFLZ0Vpc2EwVXNXTWN3eENDOS1fdkoyUzh2dw?oc=5",
+      "type": "article",
+      "title": "The AI Acceleration Problem And Law Firm Management: Herding Cats - Above the Law",
+      "date": "2026-12-11",
+      "source": "Above the Law",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcV9lejhJY0dhTGV2eDBTeVlnY1RETzdRaV9XR1pkZlBxeVk0S0RkM0xyNWJzT1NxSG1jWndWUWpwa3hyaFVrZEFNX211ZTVIS19Md1Nfc0lZdWNXZEhvbjRWRzg0R0ZQM04wQjQyVWphLXVUNXNuZFdNZmg0LVpFTVRzRzFLZ0Vpc2EwVXNXTWN3eENDOS1fdkoyUzh2dw?oc=5",
+      "snippet": "The AI Acceleration Problem And Law Firm Management: Herding Cats &nbsp;&nbsp; Above the Law"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMieEFVX3lxTE9EaDZFNllzaWkwdWxoVFViYU5zWTNnMnI1OVQ1cHJ4OVdwOFhXbXJfSTJYbFNsNVVUUDYtT05CTVhXcjkxdkJjQ1kyMzJKX2ZyeGE2ZVhKMnVYaDhXNl9NMkx1SWFfV29fQzBiSk44UTFnUUxnM19iTg?oc=5",
+      "type": "article",
+      "title": "Attorney General Phil Weiser receives national unity award - Colorado Attorney General (.gov)",
+      "date": "2026-12-11",
+      "source": "Colorado Attorney General (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9EaDZFNllzaWkwdWxoVFViYU5zWTNnMnI1OVQ1cHJ4OVdwOFhXbXJfSTJYbFNsNVVUUDYtT05CTVhXcjkxdkJjQ1kyMzJKX2ZyeGE2ZVhKMnVYaDhXNl9NMkx1SWFfV29fQzBiSk44UTFnUUxnM19iTg?oc=5",
+      "snippet": "Attorney General Phil Weiser receives national unity award &nbsp;&nbsp; Colorado Attorney General (.gov)"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcElmOGEtWUlYcmI0TEpfOHprWmdUMWFmUUk5RkNaSWFUbWFES0t6RzhHY1pkTWd0WWJZTm91UmVtbUt6MnJVa3dZQkR5OXE5OHRLamJxSlptYWg4UU9sM19tSzVkelJydVpTM2x2ejhIakM3eGdySHFEQU9TLW9lUFN1ZFhkWHcxcWgyNExPbG1YOVFXYnZ1NVFNRkU2M2NDRml0d3FOallYSGF2U0RYczFVVnhDV3ZzSjdHVXc5U0Y4dw?oc=5",
+      "type": "article",
+      "title": "Jared Kushner facing intensifying scrutiny as diplomat in business with foreign governments - njtoday.news",
+      "date": "2026-12-11",
+      "source": "njtoday.news",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcElmOGEtWUlYcmI0TEpfOHprWmdUMWFmUUk5RkNaSWFUbWFES0t6RzhHY1pkTWd0WWJZTm91UmVtbUt6MnJVa3dZQkR5OXE5OHRLamJxSlptYWg4UU9sM19tSzVkelJydVpTM2x2ejhIakM3eGdySHFEQU9TLW9lUFN1ZFhkWHcxcWgyNExPbG1YOVFXYnZ1NVFNRkU2M2NDRml0d3FOallYSGF2U0RYczFVVnhDV3ZzSjdHVXc5U0Y4dw?oc=5",
+      "snippet": "Jared Kushner facing intensifying scrutiny as diplomat in business with foreign governments &nbsp;&nbsp; njtoday.news"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkpuTDhORkQwbng0Z2RTWnExTGtESElCTDQ4R2lSdnJpWUt2eTRPc0xzdWxCcUttMGVJWWZWLVBnNDVvMWgzakRRaGoxYlNsUFVPcVNXWldVRWNSelRBb3hnVVlNSEV5bzZRaUtkczJMdEIwb1hRZDdPWFpJM3F0S2RGLVU0QmZaSktVcGJkZzRiN0ZQM0N4OE9jVEpjOHJub1dkbExiRjktOHVj?oc=5",
       "type": "article",
       "title": "VestGen adds tax, estate and benefits services for HNW clients - InvestmentNews",
@@ -254,6 +308,24 @@
       "source": "Wisevoter",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdENsLS1tZ0dFQjF1VWQ2SGdBSEN6UXU1dDBLT25rREJKSUZaZWptbjhIT3Nxc2RhTUg1d0hVMm8wb1FicjhTQ1NpWnltM1RYcERrSWxFbmtyNkpwcGpnc2RORUtLbk9iOEhwY3dISzZXWjRET3Zvbi1WVUtSWmI1ZjFtdWtJbE53Q1h6NW54TFlDTFAtSmE5cGd6RXh2NFhSNkZ5NF9IRE12clRmSHk0c2pB?oc=5",
       "snippet": "Miami-Dade Ethics Commission Dismisses Complaint Against Coral Gables Mayor Vince Lago Over UM Deal &nbsp;&nbsp; Wisevoter"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0pxcHdrci1HNU1ya2pCTlBRaGozNzFUa3k3ZUlfLUpyU0UxOWRNRU1jZnpFSUZ1S2NLaUROb1Q5NC1naE9uNEY3VFpJRjB1aVZjTERiRzFPTmlDSkJtYkRock5rOEp5SEhKS1RaVFFQVHpWZ1d1VkxaNlNmUUZhaXlYMHFvYXFPU2dtNVZ4MUdEbm9fc1RuaTNtT2hwNzc0dTdMMGJhS2pkbmJzRkdjOU1JS1gyZEtRaUc0Q253MEZVekxGb3F1TXJya0FCSUcwYkNF?oc=5",
+      "type": "article",
+      "title": "US Commissioner Quintenz Speaks On Smart Contract Regulation - Legal 500",
+      "date": "2026-12-10",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ0pxcHdrci1HNU1ya2pCTlBRaGozNzFUa3k3ZUlfLUpyU0UxOWRNRU1jZnpFSUZ1S2NLaUROb1Q5NC1naE9uNEY3VFpJRjB1aVZjTERiRzFPTmlDSkJtYkRock5rOEp5SEhKS1RaVFFQVHpWZ1d1VkxaNlNmUUZhaXlYMHFvYXFPU2dtNVZ4MUdEbm9fc1RuaTNtT2hwNzc0dTdMMGJhS2pkbmJzRkdjOU1JS1gyZEtRaUc0Q253MEZVekxGb3F1TXJya0FCSUcwYkNF?oc=5",
+      "snippet": "US Commissioner Quintenz Speaks On Smart Contract Regulation &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHVUSFBFOE9iQjQ3WWg1MnEtSWgzZXNWbldhRzlpMGJqRHU0Z3VaaFI1MFUwQVVNS1ZaTmtFZFhMTnlEQWNsbEtGdkpPZnAxaWJlcUs3bVRmdXlkTGhYbUFTWDNyeGM1cDdBNzQ1TVFGdkVNUHpHalJlNUp6N3M2Tl9RT3VhaWFLaloyazFrZFRQVFp1Wmc0WEN3?oc=5",
+      "type": "article",
+      "title": "Chad Klaus to lead unified Campus Services organization - Princeton University",
+      "date": "2026-12-10",
+      "source": "Princeton University",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHVUSFBFOE9iQjQ3WWg1MnEtSWgzZXNWbldhRzlpMGJqRHU0Z3VaaFI1MFUwQVVNS1ZaTmtFZFhMTnlEQWNsbEtGdkpPZnAxaWJlcUs3bVRmdXlkTGhYbUFTWDNyeGM1cDdBNzQ1TVFGdkVNUHpHalJlNUp6N3M2Tl9RT3VhaWFLaloyazFrZFRQVFp1Wmc0WEN3?oc=5",
+      "snippet": "Chad Klaus to lead unified Campus Services organization &nbsp;&nbsp; Princeton University"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWp2X1lSRHVlbm5ZQWxmT1d1Znlkd2pVa2xzdGU0cDlxYk54UWFybjZmem5jWHY1RFg5NlMwUGYtcy1IUHU3R202X2pTRU5kOEc3MEttOWN5LVNlbDJXN0Q2S3JOREtRckpabWtrWnViaUVFcTcwQVplcFRnc3JMY3lDUDk4QkpsaG9CUnJRX0JBLWJyem5nZUptWHlvdHFyc0lVc3pzYXNPLUJWMjJONU16ZFJxSlFfcHZxZlB1MVRRRnJ3QlpjMVV2cE5MSlVMOXNOSEJmNjVuZURX?oc=5",
@@ -1280,78 +1352,6 @@
       "source": "Legal 500",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjdwUkpKd3ZBb3A1Y2FKY1JsSWN0eEx0dFdTSzIwZHpsanRrVVgtUHZKQXZQYWE1X2cxaWlhRzBFQU80ZDh0Rm51NmF6Z0wzS1JTQllIR0t0V3l5c3ZwUm9PbGViWWlmV0NrYm1wUkxFUzlPNk1jUTk4eE51MjRMWHRweDhvOEl2dE96ZHpPNVVJbVFrUm5zS2pidGFnQ0UxcWpGYlZsZm9sbWpBcDFwQ1E1dEd1Qzh4am1OZ25jVHhldm12R2lqTUltNFMtY3BGWXRxamNrRFVqMHNTN3dHSHZGSzF3THdRdGh2Q1VnZDk0TGtyazE0MlFnMFhjRWM?oc=5",
       "snippet": "Legal MSOs Are Here: What Outside Capital Means For Independent Law Firms In The United States &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1va2tsbWI2NXRfY3VaNWRfUFFYeXJnWGtLYVlhd3V5VjgtQ1I1bE1obUtfd3A5b2k1OUpPTm5jSnNpSjUyeFhZOTNPMXpnX2IwbWtfSDBxRmtmWlBHQ1pSdXAxOGY?oc=5",
-      "type": "article",
-      "title": "U.S. Law Firms' Push for Private Equity Investment \"Stalls\" Amid AI-Driven Profitability Uncertainty - 아시아경제",
-      "date": "2026-11-30",
-      "source": "아시아경제",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1va2tsbWI2NXRfY3VaNWRfUFFYeXJnWGtLYVlhd3V5VjgtQ1I1bE1obUtfd3A5b2k1OUpPTm5jSnNpSjUyeFhZOTNPMXpnX2IwbWtfSDBxRmtmWlBHQ1pSdXAxOGY?oc=5",
-      "snippet": "U.S. Law Firms' Push for Private Equity Investment \"Stalls\" Amid AI-Driven Profitability Uncertainty &nbsp;&nbsp; 아시아경제"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxQVk0zRVdjaDdVeWo4Y0x2OVZUa05aT2lLUExvbjVoOHRxRlV2b09OQmV4VTN0bFNlV01GUWpmUEZYVHdWNjdCdFIxRDhDVjMzWGdoalY4YklVRVo5ZHluVnkzeklySTZOUjRiT0hKY29OYVVpZ2RzYkVPeDVWOEcxVVVka2xlejBfT0R6QTVFbldESVJ3TEZYUEFYeWd3S0pEUW5tcw?oc=5",
-      "type": "article",
-      "title": "SP Group seeks $2.7 billion Tata Sons buyback ahead of board meeting - PRESS Insider",
-      "date": "2026-11-30",
-      "source": "PRESS Insider",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVk0zRVdjaDdVeWo4Y0x2OVZUa05aT2lLUExvbjVoOHRxRlV2b09OQmV4VTN0bFNlV01GUWpmUEZYVHdWNjdCdFIxRDhDVjMzWGdoalY4YklVRVo5ZHluVnkzeklySTZOUjRiT0hKY29OYVVpZ2RzYkVPeDVWOEcxVVVka2xlejBfT0R6QTVFbldESVJ3TEZYUEFYeWd3S0pEUW5tcw?oc=5",
-      "snippet": "SP Group seeks $2.7 billion Tata Sons buyback ahead of board meeting &nbsp;&nbsp; PRESS Insider"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirwFBVV95cUxPa1NlTXc5TFNUa0U1dl9helR2V1M1TlRsUWliWFh3Y0pEWE5JbmU2QkQxb2tuQXJQMU9aRExfT3YzQ2pUUTNrMmpCUVdTallyOFVpUHJGcmxadzJKT1Q2ZEtwbXlCdkhzMENjU2ZrU0lkY0xIQmxERk9kckoyZ2tGV3hfT21saC1yamJxMXZQNW54enIzc1pWR0tYbWhQbkI0ZW5fZF96U0o3Ni1Dam9R?oc=5",
-      "type": "article",
-      "title": "Tata Sons Board Approves Listing Despite Noel Tata's Dissent, Rejects Restructuring Plan - PGurus",
-      "date": "2026-11-30",
-      "source": "PGurus",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa1NlTXc5TFNUa0U1dl9helR2V1M1TlRsUWliWFh3Y0pEWE5JbmU2QkQxb2tuQXJQMU9aRExfT3YzQ2pUUTNrMmpCUVdTallyOFVpUHJGcmxadzJKT1Q2ZEtwbXlCdkhzMENjU2ZrU0lkY0xIQmxERk9kckoyZ2tGV3hfT21saC1yamJxMXZQNW54enIzc1pWR0tYbWhQbkI0ZW5fZF96U0o3Ni1Dam9R?oc=5",
-      "snippet": "Tata Sons Board Approves Listing Despite Noel Tata's Dissent, Rejects Restructuring Plan &nbsp;&nbsp; PGurus"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNU51cUNKdlNsUVpyLVBHb19DOUpCU3EwU1hNdkpBRTlONXBRcmpxSVUtWTdmSEtLcHFENmQxa1EtX2dHdURSeGxWa2FSZXNsUWNDSDhFQTBveEdybEtFbG9tX0haR3l4ZExUSWdsVW5OaEtYZjlpQUg2ckJOVkF5RlVZOEJsYmozMVhlUHk3NWM0cEZqWGU1VjFZcjdMV2pzUkFqRzBuZmFxdzZ2NXJneDViQ3dvcExOVmhHcFR4QlNMaDNscDRmRUNoY2taMGhKeVFnUktjbVQ1SEd6eXFwMmN4NVBaa1B3LWUtMlhxczMwWm_SAfgBQVVfeXFMUHBjYXBWM25fUDA3SXlEaUlKcDZRRTFndGVEZlRYYVJSOHlfeVFNdWpZd3BIUkhGS09ILUs2bWJvTnRXWjAzdThqVmNuTldMd1NxXzB4NGJyRW81d2ZTcXJxSE1famI5bVVpMkJwR243N3VObk1Cb0phc1RuUEhleWEzWXJnVlUzMnZYeTdkd1BUUjgyRElPcUc5SFc5bGJ5TXBsNlpncGZtOERjeXRIMVM1b0c0ZHlMZVFLVTd2SjN0QWt2RDhMelVRNmFlMGJXYndSR0o3Z25tN0ZjcGw5SXl3TXdSMTNaVU0wX0JVSlBlS0J4UFJ4NHQ?oc=5",
-      "type": "article",
-      "title": "SP Group asks Tata Sons for ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter - Livemint",
-      "date": "2026-11-30",
-      "source": "Livemint",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNU51cUNKdlNsUVpyLVBHb19DOUpCU3EwU1hNdkpBRTlONXBRcmpxSVUtWTdmSEtLcHFENmQxa1EtX2dHdURSeGxWa2FSZXNsUWNDSDhFQTBveEdybEtFbG9tX0haR3l4ZExUSWdsVW5OaEtYZjlpQUg2ckJOVkF5RlVZOEJsYmozMVhlUHk3NWM0cEZqWGU1VjFZcjdMV2pzUkFqRzBuZmFxdzZ2NXJneDViQ3dvcExOVmhHcFR4QlNMaDNscDRmRUNoY2taMGhKeVFnUktjbVQ1SEd6eXFwMmN4NVBaa1B3LWUtMlhxczMwWm_SAfgBQVVfeXFMUHBjYXBWM25fUDA3SXlEaUlKcDZRRTFndGVEZlRYYVJSOHlfeVFNdWpZd3BIUkhGS09ILUs2bWJvTnRXWjAzdThqVmNuTldMd1NxXzB4NGJyRW81d2ZTcXJxSE1famI5bVVpMkJwR243N3VObk1Cb0phc1RuUEhleWEzWXJnVlUzMnZYeTdkd1BUUjgyRElPcUc5SFc5bGJ5TXBsNlpncGZtOERjeXRIMVM1b0c0ZHlMZVFLVTd2SjN0QWt2RDhMelVRNmFlMGJXYndSR0o3Z25tN0ZjcGw5SXl3TXdSMTNaVU0wX0JVSlBlS0J4UFJ4NHQ?oc=5",
-      "snippet": "SP Group asks Tata Sons for ₹25,000-crore buyback to allow stake sale | Inside Shapoor Mistry’s Nov 23 letter &nbsp;&nbsp; Livemint"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0ZHSU1tVzVUYW1XRlNlUVBwcnhaNVlnSlB2UzZkeFhDMU5GdHdqOWpDNXV6VFBLRjczd2E2dzdiY0NzMER0TWJIQ3FfaGl2QlJIY1Q5dVlFU0Zha2dSU2xGWTI4OWF4VTVRMGtsRHp1aE9sNnB5SlhNcC11WHAxblJudXZjT2QzeWVoQ0Z2djBIN0d2dHZsODJKcGZTZF9f?oc=5",
-      "type": "article",
-      "title": "Law Firms Flirting With Private Equity Aren’t Ready To Say ‘I Do’ Yet - Above the Law",
-      "date": "2026-11-30",
-      "source": "Above the Law",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ0ZHSU1tVzVUYW1XRlNlUVBwcnhaNVlnSlB2UzZkeFhDMU5GdHdqOWpDNXV6VFBLRjczd2E2dzdiY0NzMER0TWJIQ3FfaGl2QlJIY1Q5dVlFU0Zha2dSU2xGWTI4OWF4VTVRMGtsRHp1aE9sNnB5SlhNcC11WHAxblJudXZjT2QzeWVoQ0Z2djBIN0d2dHZsODJKcGZTZF9f?oc=5",
-      "snippet": "Law Firms Flirting With Private Equity Aren’t Ready To Say ‘I Do’ Yet &nbsp;&nbsp; Above the Law"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSTEyTVhubDB6MERibmktSVExRDNoSVRJLTJWcGtLMzhZUldLbXhGUmdTS3dJS2puZHdqZmFaTHpkWGo2QnY2d1RrNEJ5eC1oazJlcWlMRG1YTDJuMVA0Z3dwb19tNUlRNk8xU0VfUnIyamc2dnotMzNWb2w5ZGtucEZxM01UYTlPb1ozTEV0NHRVNzBfOWtpcGZFUUtpSk0yQ1ZubkNTZDgtaUVINmRia0Fha0dxWHM1elRjM3ZrV2NaczZ1WktTak4zS01zOHdXSE1oelFMSQ?oc=5",
-      "type": "article",
-      "title": "Featuring Ben Hunter on The Firm Report Podcast Discussing Capital, Scale, and Succession - The Columbus Dispatch",
-      "date": "2026-11-30",
-      "source": "The Columbus Dispatch",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSTEyTVhubDB6MERibmktSVExRDNoSVRJLTJWcGtLMzhZUldLbXhGUmdTS3dJS2puZHdqZmFaTHpkWGo2QnY2d1RrNEJ5eC1oazJlcWlMRG1YTDJuMVA0Z3dwb19tNUlRNk8xU0VfUnIyamc2dnotMzNWb2w5ZGtucEZxM01UYTlPb1ozTEV0NHRVNzBfOWtpcGZFUUtpSk0yQ1ZubkNTZDgtaUVINmRia0Fha0dxWHM1elRjM3ZrV2NaczZ1WktTak4zS01zOHdXSE1oelFMSQ?oc=5",
-      "snippet": "Featuring Ben Hunter on The Firm Report Podcast Discussing Capital, Scale, and Succession &nbsp;&nbsp; The Columbus Dispatch"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMickFVX3lxTE5menc5QU9rV2JKSElOVThpT0FnQUtGazVKbmtpeWpuSVd4WjVySEpLVUFnekFuaFJfbDM3ZlBwLUtCMk5zWm5TaEhTbmt4bzRGVEdybEt6Vkl0RjZZbFpmazM1OTBFNHJQQmlVOU1tc1lfZw?oc=5",
-      "type": "article",
-      "title": "OPN Healthcare, Inc. Data Breach - Federman & Sherwood",
-      "date": "2026-11-30",
-      "source": "Federman & Sherwood",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5menc5QU9rV2JKSElOVThpT0FnQUtGazVKbmtpeWpuSVd4WjVySEpLVUFnekFuaFJfbDM3ZlBwLUtCMk5zWm5TaEhTbmt4bzRGVEdybEt6Vkl0RjZZbFpmazM1OTBFNHJQQmlVOU1tc1lfZw?oc=5",
-      "snippet": "OPN Healthcare, Inc. Data Breach &nbsp;&nbsp; Federman & Sherwood"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGdCdWxqbFdSMjdROGF3dEhkdUN5OGEyMEhCZkFkbmVWM19ZT3J4c3g4WnlsbnFxWlN2T1dkNUJvd1hkbllBNmtJQWpSVFdETXU1QjY5WUNpX29sc3diVjRUM2N5N2UzbHllWFRGczFHeFg1V19qbnBJNC16Q2lNQ0l2UlRRczlsbm1R?oc=5",
-      "type": "article",
-      "title": "When Healthcare Systems Go Down, Fraud Controls Should Not - EisnerAmper",
-      "date": "2026-11-30",
-      "source": "EisnerAmper",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGdCdWxqbFdSMjdROGF3dEhkdUN5OGEyMEhCZkFkbmVWM19ZT3J4c3g4WnlsbnFxWlN2T1dkNUJvd1hkbllBNmtJQWpSVFdETXU1QjY5WUNpX29sc3diVjRUM2N5N2UzbHllWFRGczFHeFg1V19qbnBJNC16Q2lNQ0l2UlRRczlsbm1R?oc=5",
-      "snippet": "When Healthcare Systems Go Down, Fraud Controls Should Not &nbsp;&nbsp; EisnerAmper"
     }
   ]
 }
