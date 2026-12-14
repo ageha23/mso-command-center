@@ -1,8 +1,26 @@
 {
-  "lastRun": "2026-12-13T02:36:30.439818+00:00",
+  "lastRun": "2026-12-14T02:22:12.237053+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 8,
+  "addedThisRun": 6,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
+      "type": "article",
+      "title": "Horizontal integration: Farewill targets funeral homes - Legal Futures",
+      "date": "2026-12-14",
+      "source": "Legal Futures",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
+      "snippet": "Horizontal integration: Farewill targets funeral homes &nbsp;&nbsp; Legal Futures"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnVzRl9LTGJfcVhBTUZ4cTdVOEQwVDFNakNmMUt6YzhWMWk4Yks1X2JvUzhIRWl6bEtPNGhkeGV5Z2VXbmJRUDg5YTNsdDVBNFBZT3U5QVVLTFdLZDJUbFprR09yRjhRRmE1c0RiYWhHSURJMmtmT283MVpxWTQ1T3ZKU0dhNEVYZkZ2ZVJwT01nNlZKaUlmMlI1Wkd2dkRvWGNKQ1lBU0RkcEdoa3FEeA?oc=5",
+      "type": "article",
+      "title": "OIL PRICE WATCH: P4/L diesel rollback seen on December 15 - ABS-CBN",
+      "date": "2026-12-14",
+      "source": "ABS-CBN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnVzRl9LTGJfcVhBTUZ4cTdVOEQwVDFNakNmMUt6YzhWMWk4Yks1X2JvUzhIRWl6bEtPNGhkeGV5Z2VXbmJRUDg5YTNsdDVBNFBZT3U5QVVLTFdLZDJUbFprR09yRjhRRmE1c0RiYWhHSURJMmtmT283MVpxWTQ1T3ZKU0dhNEVYZkZ2ZVJwT01nNlZKaUlmMlI1Wkd2dkRvWGNKQ1lBU0RkcEdoa3FEeA?oc=5",
+      "snippet": "OIL PRICE WATCH: P4/L diesel rollback seen on December 15 &nbsp;&nbsp; ABS-CBN"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUNpZWRQY3hjLVhOUEQtMmdUT3dkbGJ6QWNGZHpvNzR6aXBDR1hsSExJVFA1MHByVnB0a3ZEVzJXeFo2bTVUTTFHUHJYclJ2TkdhYUgxRkxEd0QzeGhkV3lhNVRVeE82eXBnY2FZNWQ4WDNDU2JJRXFVREU1UkR1dU00eE9lMmFYeWd1bF9YSFdyM1FvZkpJR2h0UU5EWlNyNVRtTVJYN25WQdIBVkFVX3lxTFBfWkNKQUdBNmJubWtnaXhEbWlSV2ZTd2dxRDB3MzhneEc1RHIyS0lDSUpqTFpOcEZvUVQxazZPck5wTDRZQlgtMTQybmhyMjdTQ3diaHF3?oc=5",
       "type": "article",
@@ -211,6 +229,33 @@
       "snippet": "Jared Kushner facing intensifying scrutiny as diplomat in business with foreign governments &nbsp;&nbsp; njtoday.news"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSERpdVFSQk1PQ1NYRG9OVjN0UnRkRGhIajFSQzAxUGhaNnVweExCUGVDSnZNeXRvQ1pvYUExNm5ON3RsTGRGRVNaaWtjaWZEbjE4LXhKZFlEbzlPWXZIVWZwem10QXJyX1ZCbWpfN0ktaGxsN1JxdkY5RThjRGlYN0VlcVVXWlNsNUlTRktpVFZGbGJFV1NCNHlqekxDcFN1S0pTX3U2cy1xLU0?oc=5",
+      "type": "article",
+      "title": "The Global Healthcare Payment Processing Market Is Projected to G - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSERpdVFSQk1PQ1NYRG9OVjN0UnRkRGhIajFSQzAxUGhaNnVweExCUGVDSnZNeXRvQ1pvYUExNm5ON3RsTGRGRVNaaWtjaWZEbjE4LXhKZFlEbzlPWXZIVWZwem10QXJyX1ZCbWpfN0ktaGxsN1JxdkY5RThjRGlYN0VlcVVXWlNsNUlTRktpVFZGbGJFV1NCNHlqekxDcFN1S0pTX3U2cy1xLU0?oc=5",
+      "snippet": "The Global Healthcare Payment Processing Market Is Projected to G &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinwFBVV95cUxQTy1McWpuQ01hRi0xZDcxYlJ5bDM3NnBkN2VfcDE4ZWlNOENydEUwaWlDcFJNdm9GLWVNM1F6empIMWkyUHhlNFdld3VBSWVHMm5Qd2kySmtCZFVFRTFHU0NoRU0yc1hvZzZsc3EwQVlWX2tvUnZld1ZVRlRRMHVOSDRTcnFxbS03QjJHQk9NSHJRWUxveS1FOGNEZk5id0k?oc=5",
+      "type": "article",
+      "title": "Women for the Culture Surpasses 2.2 Million Instagram Views in 90 Days - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTy1McWpuQ01hRi0xZDcxYlJ5bDM3NnBkN2VfcDE4ZWlNOENydEUwaWlDcFJNdm9GLWVNM1F6empIMWkyUHhlNFdld3VBSWVHMm5Qd2kySmtCZFVFRTFHU0NoRU0yc1hvZzZsc3EwQVlWX2tvUnZld1ZVRlRRMHVOSDRTcnFxbS03QjJHQk9NSHJRWUxveS1FOGNEZk5id0k?oc=5",
+      "snippet": "Women for the Culture Surpasses 2.2 Million Instagram Views in 90 Days &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHRCREpqY21uOXAwQUNJdTVJQ0ZNRTgxdzVTNXgzdG94S2xKeXhhSmN3RURkeDFMU2s0Zk94Y2hzeDdpMzJfend4LThMQmFxZmR1M0c4UlVPMnJ6N3FlTEFOTDRZVlg4N08xSTk0N2ZKeUxtXzVSSHZpSkUxWmxsTlRZRktFMVZWYnF5SHFsUnNBdGNxWkFhbWt5SnRTN0NMQ3R4VmtGd1NLQ09MSVR2UW44UQ?oc=5",
+      "type": "article",
+      "title": "Healthcare Robotics Market Industry Perspective Strengthens as Global Demand Increases - The National Law Review",
+      "date": "2026-12-11",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRHRCREpqY21uOXAwQUNJdTVJQ0ZNRTgxdzVTNXgzdG94S2xKeXhhSmN3RURkeDFMU2s0Zk94Y2hzeDdpMzJfend4LThMQmFxZmR1M0c4UlVPMnJ6N3FlTEFOTDRZVlg4N08xSTk0N2ZKeUxtXzVSSHZpSkUxWmxsTlRZRktFMVZWYnF5SHFsUnNBdGNxWkFhbWt5SnRTN0NMQ3R4VmtGd1NLQ09MSVR2UW44UQ?oc=5",
+      "snippet": "Healthcare Robotics Market Industry Perspective Strengthens as Global Demand Increases &nbsp;&nbsp; The National Law Review"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMirAFBVV95cUxNbkpuTDhORkQwbng0Z2RTWnExTGtESElCTDQ4R2lSdnJpWUt2eTRPc0xzdWxCcUttMGVJWWZWLVBnNDVvMWgzakRRaGoxYlNsUFVPcVNXWldVRWNSelRBb3hnVVlNSEV5bzZRaUtkczJMdEIwb1hRZDdPWFpJM3F0S2RGLVU0QmZaSktVcGJkZzRiN0ZQM0N4OE9jVEpjOHJub1dkbExiRjktOHVj?oc=5",
       "type": "article",
       "title": "VestGen adds tax, estate and benefits services for HNW clients - InvestmentNews",
@@ -326,6 +371,15 @@
       "source": "Princeton University",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeHVUSFBFOE9iQjQ3WWg1MnEtSWgzZXNWbldhRzlpMGJqRHU0Z3VaaFI1MFUwQVVNS1ZaTmtFZFhMTnlEQWNsbEtGdkpPZnAxaWJlcUs3bVRmdXlkTGhYbUFTWDNyeGM1cDdBNzQ1TVFGdkVNUHpHalJlNUp6N3M2Tl9RT3VhaWFLaloyazFrZFRQVFp1Wmc0WEN3?oc=5",
       "snippet": "Chad Klaus to lead unified Campus Services organization &nbsp;&nbsp; Princeton University"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiywJBVV95cUxOczl3QjYtZFJ3WFhqV2ZZdnNacTBWdk9RbnRtLWJfNDBwUXdDU2wzZ1dxNl82YTljNV9BS3pocHF6cUJ1ZTN3OTN6M21WVHN0LWtja1JOOW5DVGh0aFpIRDkwaEFoT2t0RGdtWWZuWHRpYlBiVHdBbkRLMzdaM0VRamppazlMMHJVWkZsSmxfZktvV3hOSzQzUVZ5VFk4VWdBc1REaW9rempnb2Q1WmE4X2NYdV9qb0NWT0xEOWdqdlFUVVNhdHNmUWc1cDFQSUZlZkZVQ0w0YS1xM2JDOF9VY2tqcFFrbmNuTUVzZU1DS0xRT2d3MjZmdU12MVdCcVo1ZDVGWS1Jckk1UEJEaGJaVlhqblpIbGN3OUptS25jc042WXNKY2xJVld5TWo4NUtkMF9Qclh3OFBYTHZHMzFTTzFLOHRyZDNjMW40?oc=5",
+      "type": "article",
+      "title": "D.C. Court of Appeals Clarifies the Obvious Risk Doctrine in Product Failure-to-Warn Claims - An Obvious Condition Does Not Necessarily Mean an Obvious Harm - NewsBreak: Local News & Alerts",
+      "date": "2026-12-10",
+      "source": "NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOczl3QjYtZFJ3WFhqV2ZZdnNacTBWdk9RbnRtLWJfNDBwUXdDU2wzZ1dxNl82YTljNV9BS3pocHF6cUJ1ZTN3OTN6M21WVHN0LWtja1JOOW5DVGh0aFpIRDkwaEFoT2t0RGdtWWZuWHRpYlBiVHdBbkRLMzdaM0VRamppazlMMHJVWkZsSmxfZktvV3hOSzQzUVZ5VFk4VWdBc1REaW9rempnb2Q1WmE4X2NYdV9qb0NWT0xEOWdqdlFUVVNhdHNmUWc1cDFQSUZlZkZVQ0w0YS1xM2JDOF9VY2tqcFFrbmNuTUVzZU1DS0xRT2d3MjZmdU12MVdCcVo1ZDVGWS1Jckk1UEJEaGJaVlhqblpIbGN3OUptS25jc042WXNKY2xJVld5TWo4NUtkMF9Qclh3OFBYTHZHMzFTTzFLOHRyZDNjMW40?oc=5",
+      "snippet": "D.C. Court of Appeals Clarifies the Obvious Risk Doctrine in Product Failure-to-Warn Claims - An Obvious Condition Does Not Necessarily Mean an Obvious Harm &nbsp;&nbsp; NewsBreak: Local News & Alerts"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNWp2X1lSRHVlbm5ZQWxmT1d1Znlkd2pVa2xzdGU0cDlxYk54UWFybjZmem5jWHY1RFg5NlMwUGYtcy1IUHU3R202X2pTRU5kOEc3MEttOWN5LVNlbDJXN0Q2S3JOREtRckpabWtrWnViaUVFcTcwQVplcFRnc3JMY3lDUDk4QkpsaG9CUnJRX0JBLWJyem5nZUptWHlvdHFyc0lVc3pzYXNPLUJWMjJONU16ZFJxSlFfcHZxZlB1MVRRRnJ3QlpjMVV2cE5MSlVMOXNOSEJmNjVuZURX?oc=5",
@@ -1298,60 +1352,6 @@
       "source": "TaxGuru",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGs0MEhva2JBNEw5MzF0ZEZUa1oxaHh6QTB2RTN1dXVNU0JzZDVNeE1SQ1RzbVRQTGdjME9WM1RqOTdYcEFhWjhfaDdIa0FtcWV1U1g5T2d1cmFtSHBvaXBDY1ZGaV9NMzd0UC1JTENrVVlrQnNyS1E4dG56eFhHSWU4eFFlTWlERm5WQkxQQy1xZUZqOV80b1hLZ2JXcjZlcHFfS250TlRHOURFQVNXSmp3eFp3MGc?oc=5",
       "snippet": "Foreign Arbitration Venue Does Not Exclude Indian Courts’ Jurisdiction: Supreme Court &nbsp;&nbsp; TaxGuru"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlF3UEUyY010MmVwQXAtLURPZGphdmtPMzZuNHlmUW0wc1U5V3I5UUZKckJWQ01JVXo0aW84dGhyUnJGdEl5ZklVQ0I0NDB1QWRsQXVHNGRNd3pPV29DS3VkTGJUNm45aHRUV3VWYm5mbnNzRUpqVEhSY0I5dmo1bks4LUlGSDUzOW1XNnZFemoyUlVLVFF1N0t6UTBPX2toMDM3dy1ULXM4TGlBcG9ySnZGRjI0b3NybWdCY21CRno0YXJkLVpnYk1qMFVZZw?oc=5",
-      "type": "article",
-      "title": "Henderson Loggie’s Shona Campbell on private equity and the next generation of partners - Scottish Financial News",
-      "date": "2026-12-01",
-      "source": "Scottish Financial News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSlF3UEUyY010MmVwQXAtLURPZGphdmtPMzZuNHlmUW0wc1U5V3I5UUZKckJWQ01JVXo0aW84dGhyUnJGdEl5ZklVQ0I0NDB1QWRsQXVHNGRNd3pPV29DS3VkTGJUNm45aHRUV3VWYm5mbnNzRUpqVEhSY0I5dmo1bks4LUlGSDUzOW1XNnZFemoyUlVLVFF1N0t6UTBPX2toMDM3dy1ULXM4TGlBcG9ySnZGRjI0b3NybWdCY21CRno0YXJkLVpnYk1qMFVZZw?oc=5",
-      "snippet": "Henderson Loggie’s Shona Campbell on private equity and the next generation of partners &nbsp;&nbsp; Scottish Financial News"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbWRBYk81MFpqQkNNLXpBem1uZF93a1hVZzlhMGRuYktMNkg5UGRCSDdEX2FFWFdLdS1za1lwQkhCeHBPZzRGcm85M0RROGc3akJ4RnBaMEJGT0N6WW1zNU5RYzgwdjVUN1k0LUo5dUwtRGVVSnJhbDF3VVZIVEVySmlfNE1wbHJxOU1oanE1LTdjaEN0SklWOFBGanc1b0ZCRDYzY09KaXRvUDk3bHlLRWFET0NuMW5BUTNJTXdyOEVBT2Z3TzBfZllXNUV4YUdrVmJpY2NiQXlwbC1KbXJ5eUZDc2NDaFJER0ZQMEpULURYSTB0aS1xZElR?oc=5",
-      "type": "article",
-      "title": "U.S. News & World Report wades into wealth management rankings, adds advisor summit for 2027, eyeing the void left by the Forbes/Shook scandal - RIABiz",
-      "date": "2026-12-01",
-      "source": "RIABiz",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQbWRBYk81MFpqQkNNLXpBem1uZF93a1hVZzlhMGRuYktMNkg5UGRCSDdEX2FFWFdLdS1za1lwQkhCeHBPZzRGcm85M0RROGc3akJ4RnBaMEJGT0N6WW1zNU5RYzgwdjVUN1k0LUo5dUwtRGVVSnJhbDF3VVZIVEVySmlfNE1wbHJxOU1oanE1LTdjaEN0SklWOFBGanc1b0ZCRDYzY09KaXRvUDk3bHlLRWFET0NuMW5BUTNJTXdyOEVBT2Z3TzBfZllXNUV4YUdrVmJpY2NiQXlwbC1KbXJ5eUZDc2NDaFJER0ZQMEpULURYSTB0aS1xZElR?oc=5",
-      "snippet": "U.S. News & World Report wades into wealth management rankings, adds advisor summit for 2027, eyeing the void left by the Forbes/Shook scandal &nbsp;&nbsp; RIABiz"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGIxSHlCUHRHMHpDMU5rT2d0dVlQNUtWaW84X1BIWUtyckhMODRWUm1UWEV6WnZfbzV3dFJqUmY3bEdtaXFMalhIcXM3b3dHWlQxNDZsbXhnSHVzQzRZTjRRUGhzaU14T1FsY0FJQWhYeTNFMTE4Yjk0S29XdXI4YVQxamxzdw?oc=5",
-      "type": "article",
-      "title": "Chad Doellinger Joins Deere & Company as Senior Vice President and Chief Legal Officer - John Deere",
-      "date": "2026-12-01",
-      "source": "John Deere",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZGIxSHlCUHRHMHpDMU5rT2d0dVlQNUtWaW84X1BIWUtyckhMODRWUm1UWEV6WnZfbzV3dFJqUmY3bEdtaXFMalhIcXM3b3dHWlQxNDZsbXhnSHVzQzRZTjRRUGhzaU14T1FsY0FJQWhYeTNFMTE4Yjk0S29XdXI4YVQxamxzdw?oc=5",
-      "snippet": "Chad Doellinger Joins Deere & Company as Senior Vice President and Chief Legal Officer &nbsp;&nbsp; John Deere"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXdlT2d2WGt6YU91UkVQMmJ5RVhPUmk2YWxEUGJPZHF2WU8zbmU1OGZUWjJJZk1IWjVXOXF4aG5XMTVTREdPRTFOTm13NnNIUnhYb29sTUdyN0R0Wi1kRG1xeDNTQWczZ3VralFZSVNrbFctaWNpbVJteXByVzhibV9ra2JVNF96NXpv?oc=5",
-      "type": "article",
-      "title": "In wake of ‘Anaplan’ ruling, bar says fix simple but other fights looming - Massachusetts Lawyers Weekly",
-      "date": "2026-12-01",
-      "source": "Massachusetts Lawyers Weekly",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYXdlT2d2WGt6YU91UkVQMmJ5RVhPUmk2YWxEUGJPZHF2WU8zbmU1OGZUWjJJZk1IWjVXOXF4aG5XMTVTREdPRTFOTm13NnNIUnhYb29sTUdyN0R0Wi1kRG1xeDNTQWczZ3VralFZSVNrbFctaWNpbVJteXByVzhibV9ra2JVNF96NXpv?oc=5",
-      "snippet": "In wake of ‘Anaplan’ ruling, bar says fix simple but other fights looming &nbsp;&nbsp; Massachusetts Lawyers Weekly"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW1mQlF1enZUSmV4cWdCTU1wbEVwTXlBeUFNVUxuWGdUREx3M2dTMTcyWkxfeURXTmJ1bTFrOS1oaXphRHVRMVlyOG9KX1RDU3BaTk9IOVA4VWVDZmhQekhxM3VBcjJ4Rm5rV0VjSUNXemJXTThtZGRacEtsbFRkS2QxVGdyNlBxQ0NEdWxtT2hEelZ6eXpNTGF3SXg4WGM0ak5ZYW5Rd216UXBvNUswMEZnUzJHZ2JN?oc=5",
-      "type": "article",
-      "title": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law. - WSJ",
-      "date": "2026-11-30",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRW1mQlF1enZUSmV4cWdCTU1wbEVwTXlBeUFNVUxuWGdUREx3M2dTMTcyWkxfeURXTmJ1bTFrOS1oaXphRHVRMVlyOG9KX1RDU3BaTk9IOVA4VWVDZmhQekhxM3VBcjJ4Rm5rV0VjSUNXemJXTThtZGRacEtsbFRkS2QxVGdyNlBxQ0NEdWxtT2hEelZ6eXpNTGF3SXg4WGM0ak5ZYW5Rd216UXBvNUswMEZnUzJHZ2JN?oc=5",
-      "snippet": "Private Equity Ate Up the Accounting Industry. Now It’s Circling Big Law. &nbsp;&nbsp; WSJ"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjdwUkpKd3ZBb3A1Y2FKY1JsSWN0eEx0dFdTSzIwZHpsanRrVVgtUHZKQXZQYWE1X2cxaWlhRzBFQU80ZDh0Rm51NmF6Z0wzS1JTQllIR0t0V3l5c3ZwUm9PbGViWWlmV0NrYm1wUkxFUzlPNk1jUTk4eE51MjRMWHRweDhvOEl2dE96ZHpPNVVJbVFrUm5zS2pidGFnQ0UxcWpGYlZsZm9sbWpBcDFwQ1E1dEd1Qzh4am1OZ25jVHhldm12R2lqTUltNFMtY3BGWXRxamNrRFVqMHNTN3dHSHZGSzF3THdRdGh2Q1VnZDk0TGtyazE0MlFnMFhjRWM?oc=5",
-      "type": "article",
-      "title": "Legal MSOs Are Here: What Outside Capital Means For Independent Law Firms In The United States - Legal 500",
-      "date": "2026-11-30",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNYjdwUkpKd3ZBb3A1Y2FKY1JsSWN0eEx0dFdTSzIwZHpsanRrVVgtUHZKQXZQYWE1X2cxaWlhRzBFQU80ZDh0Rm51NmF6Z0wzS1JTQllIR0t0V3l5c3ZwUm9PbGViWWlmV0NrYm1wUkxFUzlPNk1jUTk4eE51MjRMWHRweDhvOEl2dE96ZHpPNVVJbVFrUm5zS2pidGFnQ0UxcWpGYlZsZm9sbWpBcDFwQ1E1dEd1Qzh4am1OZ25jVHhldm12R2lqTUltNFMtY3BGWXRxamNrRFVqMHNTN3dHSHZGSzF3THdRdGh2Q1VnZDk0TGtyazE0MlFnMFhjRWM?oc=5",
-      "snippet": "Legal MSOs Are Here: What Outside Capital Means For Independent Law Firms In The United States &nbsp;&nbsp; Legal 500"
     }
   ]
 }
