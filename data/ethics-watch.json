@@ -1,8 +1,17 @@
 {
-  "lastRun": "2026-12-14T02:22:12.237053+00:00",
+  "lastRun": "2026-12-15T08:21:52.917033+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 6,
+  "addedThisRun": 16,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmY5V1dJdllJaEQtLUM3bEg4NTgwamtVSU0tVDJBbHFKSlRwd1dqaGN2bTJ4OGRPaFBkRmd3bGEwN3F0NlZTc3ZWTl80SWNnR094ZmI1RTZuU1I4RHBfTTV4bUN1YnF2QlpBWWVoRVZJb0lBQ0QxakFuTzMxWFdyU2dMVHF5YzdVS2NWNmNkOXMtbGZBcTk5WVgxN1haNldNYl9CNUV2MmJ3OVNnSnJITVRSeGw4MXRuRUdia2J5Y212OU5WV0xPWFVLWVZJZGhOaG5iUGJucFl6Q05ZZkpxUzU0TDZDSVYtQ3RxZ21tN1RlVXhh?oc=5",
+      "type": "article",
+      "title": "Immigration law and the healthcare workforce: A specialized lawyer looks back at 2026 and ahead to 2027 - HealthExec",
+      "date": "2026-12-15",
+      "source": "HealthExec",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmY5V1dJdllJaEQtLUM3bEg4NTgwamtVSU0tVDJBbHFKSlRwd1dqaGN2bTJ4OGRPaFBkRmd3bGEwN3F0NlZTc3ZWTl80SWNnR094ZmI1RTZuU1I4RHBfTTV4bUN1YnF2QlpBWWVoRVZJb0lBQ0QxakFuTzMxWFdyU2dMVHF5YzdVS2NWNmNkOXMtbGZBcTk5WVgxN1haNldNYl9CNUV2MmJ3OVNnSnJITVRSeGw4MXRuRUdia2J5Y212OU5WV0xPWFVLWVZJZGhOaG5iUGJucFl6Q05ZZkpxUzU0TDZDSVYtQ3RxZ21tN1RlVXhh?oc=5",
+      "snippet": "Immigration law and the healthcare workforce: A specialized lawyer looks back at 2026 and ahead to 2027 &nbsp;&nbsp; HealthExec"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
       "type": "article",
@@ -22,6 +31,132 @@
       "snippet": "OIL PRICE WATCH: P4/L diesel rollback seen on December 15 &nbsp;&nbsp; ABS-CBN"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMilgFBVV95cUxQNm41UFZoeTRXUXVnUmE1a203SmM3VzJYUDRzLThqSUp0YVM0ZTlweUNBUzQ3VnByUnlmV0Y1NjFMVVdmaGswcERHVjJ1UGlZRE9zOTVuYmhnUGNRZmRzcHJaRG5vc0FjSDIwTkdqNUQzQmFBZVdFNzJCYXl4aklBSEJSanU2Zkd3NERjQVZrcFY0czdZZnc?oc=5",
+      "type": "article",
+      "title": "Banking & Finance Quarterly: PE’S Legal Maneuver - Los Angeles Business Journal",
+      "date": "2026-12-14",
+      "source": "Los Angeles Business Journal",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNm41UFZoeTRXUXVnUmE1a203SmM3VzJYUDRzLThqSUp0YVM0ZTlweUNBUzQ3VnByUnlmV0Y1NjFMVVdmaGswcERHVjJ1UGlZRE9zOTVuYmhnUGNRZmRzcHJaRG5vc0FjSDIwTkdqNUQzQmFBZVdFNzJCYXl4aklBSEJSanU2Zkd3NERjQVZrcFY0czdZZnc?oc=5",
+      "snippet": "Banking & Finance Quarterly: PE’S Legal Maneuver &nbsp;&nbsp; Los Angeles Business Journal"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFluX2x5RVFFNmZYcHJVdDFvSHhUNjZjWl9lTEpaZzhWOXJ4YjlCWDNoUFhnNXJPdXNGTDNxM2ZGUW9iT2h6czNUN1lyX0QzN3BmSXhJYXh1NVFiaWNZUEVORlZRYmhhZzFpNjZYX3c2UTk0ZGFGMHNYSldkQUI3emg2Z3hTbFhHSFl4TFR3WDJVVkg1Y3gzclNIbTFaWUVPeHpKcVl0aVQ1M29WWXc?oc=5",
+      "type": "article",
+      "title": "Wood Smith Henning & Berman $700M PE Deal Explained - Hoodline",
+      "date": "2026-12-14",
+      "source": "Hoodline",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFluX2x5RVFFNmZYcHJVdDFvSHhUNjZjWl9lTEpaZzhWOXJ4YjlCWDNoUFhnNXJPdXNGTDNxM2ZGUW9iT2h6czNUN1lyX0QzN3BmSXhJYXh1NVFiaWNZUEVORlZRYmhhZzFpNjZYX3c2UTk0ZGFGMHNYSldkQUI3emg2Z3hTbFhHSFl4TFR3WDJVVkg1Y3gzclNIbTFaWUVPeHpKcVl0aVQ1M29WWXc?oc=5",
+      "snippet": "Wood Smith Henning & Berman $700M PE Deal Explained &nbsp;&nbsp; Hoodline"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTNsTTdFV1hsR2JNSkk0UTlOYml0Q3B5VVJoNHh5UXNWb0VBaGlpOVNXYXgyMlNzc0pOanRCdHlyVFdPOUJFT0ZId3NmQ2c1MDZ3bVNjbldNRDFPZHRCTVdiSFVQUDBaVVpLSHlLYk1ZWUR0ZkdzLXZrOXhfMGVHaTdhZWVhVHM?oc=5",
+      "type": "article",
+      "title": "Southwest Trial Lawyers launches in Phoenix - AZ Big Media",
+      "date": "2026-12-14",
+      "source": "AZ Big Media",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTNsTTdFV1hsR2JNSkk0UTlOYml0Q3B5VVJoNHh5UXNWb0VBaGlpOVNXYXgyMlNzc0pOanRCdHlyVFdPOUJFT0ZId3NmQ2c1MDZ3bVNjbldNRDFPZHRCTVdiSFVQUDBaVVpLSHlLYk1ZWUR0ZkdzLXZrOXhfMGVHaTdhZWVhVHM?oc=5",
+      "snippet": "Southwest Trial Lawyers launches in Phoenix &nbsp;&nbsp; AZ Big Media"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZi1LMUFXYURQMnctanVybFZLZEJUb1dZVmkzdVhWemdQaXhvQnd1MW5BYUtFRkphMDlFcENCZ1NnVC1CTWZ3S3pMODJLRDY1Q2wtejQ0dUZER2pLQzZ1WEdhNFZKUmhMRFgxdF91WmRDNnZzdFBidHZYQklNcTdXbXhZWDFoTzZxUWtLdDd3SnhPNEpHRnFxbGNlQndPTTBIdWJGTnU4VElYSWt1Z2xYMGdpY1p1OTJ3MmdnMlJoYl9aWnJfdHNZM1QyQ2VlZkxwN0JKZ0k3c1Fmc1NiUkt1VWpUZkR4aUNJd2FwVFVxaGcxUGdKU29NMdIB_gFBVV95cUxQZ3dtMzlWeFR6d3lkcWtFSi1rbDN2OVp0d29zd0x1Vl84cWZSQUhQTDdvWmZGWnZsVktRczJ2QnpuVUxMQTNvOUxLcUpxQWJSODhPcUFKM2N4bVBLMDBaRkxoejMtU1c5Y1ZYR3FzS2JnRUp6bmoyMVhJWUtPRTR3VXFScUl1Rnp6ZjgtLVhnRlFZRVpFOWdEN3VHdWRVc0YzTXBXUkNwNTAtakxRZnRXS0o4ei1TTDV6ZG9OS2FoU01VdUN1enduTTRZZjlmWEh1U3ZkdUZuNWFPT3VnVTUtRnZTdnFkYzRoYk1OYlR4ZlZtSWlBYkxLOEplTXotdw?oc=5",
+      "type": "article",
+      "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing - ETLegalWorld",
+      "date": "2026-12-14",
+      "source": "ETLegalWorld",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZi1LMUFXYURQMnctanVybFZLZEJUb1dZVmkzdVhWemdQaXhvQnd1MW5BYUtFRkphMDlFcENCZ1NnVC1CTWZ3S3pMODJLRDY1Q2wtejQ0dUZER2pLQzZ1WEdhNFZKUmhMRFgxdF91WmRDNnZzdFBidHZYQklNcTdXbXhZWDFoTzZxUWtLdDd3SnhPNEpHRnFxbGNlQndPTTBIdWJGTnU4VElYSWt1Z2xYMGdpY1p1OTJ3MmdnMlJoYl9aWnJfdHNZM1QyQ2VlZkxwN0JKZ0k3c1Fmc1NiUkt1VWpUZkR4aUNJd2FwVFVxaGcxUGdKU29NMdIB_gFBVV95cUxQZ3dtMzlWeFR6d3lkcWtFSi1rbDN2OVp0d29zd0x1Vl84cWZSQUhQTDdvWmZGWnZsVktRczJ2QnpuVUxMQTNvOUxLcUpxQWJSODhPcUFKM2N4bVBLMDBaRkxoejMtU1c5Y1ZYR3FzS2JnRUp6bmoyMVhJWUtPRTR3VXFScUl1Rnp6ZjgtLVhnRlFZRVpFOWdEN3VHdWRVc0YzTXBXUkNwNTAtakxRZnRXS0o4ei1TTDV6ZG9OS2FoU01VdUN1enduTTRZZjlmWEh1U3ZkdUZuNWFPT3VnVTUtRnZTdnFkYzRoYk1OYlR4ZlZtSWlBYkxLOEplTXotdw?oc=5",
+      "snippet": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing &nbsp;&nbsp; ETLegalWorld"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMie0FVX3lxTE1EdWNBdXY0R0FPdzR6ZmFNb0F6d2FwcDZqOGgxR1lOR1hKUzdzNGJOZi1qR2J1cXBSYUJiNk4wVUVwMGRrVjNkVU85a2c4MzQ1Z0d3anVDQlBmM1hzd1lram1NMVFGc3RVUVlsUEZIb0ROU0h4WFlVODY3MA?oc=5",
+      "type": "article",
+      "title": "MD task force proposes letting vetted nonlawyers, AI provide legal help - Maryland Daily Record",
+      "date": "2026-12-14",
+      "source": "Maryland Daily Record",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EdWNBdXY0R0FPdzR6ZmFNb0F6d2FwcDZqOGgxR1lOR1hKUzdzNGJOZi1qR2J1cXBSYUJiNk4wVUVwMGRrVjNkVU85a2c4MzQ1Z0d3anVDQlBmM1hzd1lram1NMVFGc3RVUVlsUEZIb0ROU0h4WFlVODY3MA?oc=5",
+      "snippet": "MD task force proposes letting vetted nonlawyers, AI provide legal help &nbsp;&nbsp; Maryland Daily Record"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmpscTNpMjhCN25Kd1V1X1AxX050WXQxNlN1OWtndVh5eEJkUDJUcERyVmE5LXYyZFJKVUVKNHY4dEdJZEFWdDFJTnRxemRjUnN2QVA0bm1uY3AwRERsaGFsbThsMmdQb01PY1JMVFBCXzFVSFBEcEx0WHo5TEY0aVV1QQ?oc=5",
+      "type": "article",
+      "title": "Category Definitions for Simply the Best 2027 - Harrisburg Magazine",
+      "date": "2026-12-14",
+      "source": "Harrisburg Magazine",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmpscTNpMjhCN25Kd1V1X1AxX050WXQxNlN1OWtndVh5eEJkUDJUcERyVmE5LXYyZFJKVUVKNHY4dEdJZEFWdDFJTnRxemRjUnN2QVA0bm1uY3AwRERsaGFsbThsMmdQb01PY1JMVFBCXzFVSFBEcEx0WHo5TEY0aVV1QQ?oc=5",
+      "snippet": "Category Definitions for Simply the Best 2027 &nbsp;&nbsp; Harrisburg Magazine"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMilwFBVV95cUxNS25jMGRNRmY3X1g2SDFodTFGYUlaZWtKdDBNMXpBcDcwX24zbTgzbGRPTGlZMXV4WElha3NSYzVlOGcxTHNjLXVYd3ZtZXhaRS1lWFk3ODBmX0dhc09NaDBLOVlOUHZ0TC0xQ2pCNmZlNDlHbUNLQzZmMnFGcU4xUlZkVUtSYUxhOFowR3VUSWg0cXlRazEw?oc=5",
+      "type": "article",
+      "title": "Aquiline joins PE legal land grab with Tyson & Mendes deal - PitchBook",
+      "date": "2026-12-14",
+      "source": "PitchBook",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS25jMGRNRmY3X1g2SDFodTFGYUlaZWtKdDBNMXpBcDcwX24zbTgzbGRPTGlZMXV4WElha3NSYzVlOGcxTHNjLXVYd3ZtZXhaRS1lWFk3ODBmX0dhc09NaDBLOVlOUHZ0TC0xQ2pCNmZlNDlHbUNLQzZmMnFGcU4xUlZkVUtSYUxhOFowR3VUSWg0cXlRazEw?oc=5",
+      "snippet": "Aquiline joins PE legal land grab with Tyson & Mendes deal &nbsp;&nbsp; PitchBook"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMilwFBVV95cUxNWU9zVXQ4eWg4ZlZZX0hERENBRmF0dkh4aXhybUVaWGFkY3k4UGFxUW5mS2VaaHM3S2NXa19pYWNLbG1oLWFLaTBhcjFoY3l6MHg2Y1lCOHZxcDNaN1Q3YnI5YnBMQWZ6VGhWUXFhOGpyd1RYZ1d4SVVfbXhnY19wRWhzZEtNNnRNWmpZZkhLMEV0RnBOcHZr?oc=5",
+      "type": "article",
+      "title": "Trump Administration Moves to Decertify 10 Organ Procurement Organizations - Law Commentary",
+      "date": "2026-12-14",
+      "source": "Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWU9zVXQ4eWg4ZlZZX0hERENBRmF0dkh4aXhybUVaWGFkY3k4UGFxUW5mS2VaaHM3S2NXa19pYWNLbG1oLWFLaTBhcjFoY3l6MHg2Y1lCOHZxcDNaN1Q3YnI5YnBMQWZ6VGhWUXFhOGpyd1RYZ1d4SVVfbXhnY19wRWhzZEtNNnRNWmpZZkhLMEV0RnBOcHZr?oc=5",
+      "snippet": "Trump Administration Moves to Decertify 10 Organ Procurement Organizations &nbsp;&nbsp; Law Commentary"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkQteEh5ejFhVi1kRmVhNDNfek1saXlqeHJkckxad2pEb0tvLVZxeFdqU0R5eVUybk5aZXJvOHY5RklKWVFmcFYwcHVRSm9WNG5WcC1kcGVRRUx0bzNLZHdwc1hyQ3Iza0hWNkk4QWQzbXc1OU5ONFNyZjhZT1pvMTRtUXU3VnBPUjU4LW43cTBmbHhtcEpZQWJTODBGdE5xWlRWTHRKRk9qMjdOdTFKT1pybHNzSE9p?oc=5",
+      "type": "article",
+      "title": "Columbia Association’s ousted board members dropped lawsuit because of attorney fees - The Baltimore Banner",
+      "date": "2026-12-14",
+      "source": "The Baltimore Banner",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkQteEh5ejFhVi1kRmVhNDNfek1saXlqeHJkckxad2pEb0tvLVZxeFdqU0R5eVUybk5aZXJvOHY5RklKWVFmcFYwcHVRSm9WNG5WcC1kcGVRRUx0bzNLZHdwc1hyQ3Iza0hWNkk4QWQzbXc1OU5ONFNyZjhZT1pvMTRtUXU3VnBPUjU4LW43cTBmbHhtcEpZQWJTODBGdE5xWlRWTHRKRk9qMjdOdTFKT1pybHNzSE9p?oc=5",
+      "snippet": "Columbia Association’s ousted board members dropped lawsuit because of attorney fees &nbsp;&nbsp; The Baltimore Banner"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMimgJBVV95cUxOUEFlX083VlVDMDkwOXJVay1abmJ0MmR1U2QtRE1WdFMtRDBENWZSbGQ3T2dLNkFBbF90UG5pa21aYWJyVXE0QWJ4aWIwZW4wOEx0WU5tMUo1NGNJMTBPcmZaRGlnSlhwSzFZdEpmai0wN0s1R09WYVZpS0NudVV3eThmUGpHNGdERmZ3ell6U1JGVmxBY3N2MTVjR24ySFJNMnlsSFQ1UFBNM0N5YS1JX2w1QlIwN3BKWEpGZnF4VFNLZThyOE81R21aV19SU3R6eW9PTW1lcDVWbkxLWXk2LU5rbGZDLXBNdVlhZE9qY0tpTUEtaWdEZ0tkUW1XR2d2a1ptdkJ1OU8wOTJmTDRjMi1aWmpQcUxtX1E?oc=5",
+      "type": "article",
+      "title": "US Securities And Exchange Commission Provides Additional Analysis Related To Proposed Pay Ratio Disclosure Rules - Legal 500",
+      "date": "2026-12-14",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOUEFlX083VlVDMDkwOXJVay1abmJ0MmR1U2QtRE1WdFMtRDBENWZSbGQ3T2dLNkFBbF90UG5pa21aYWJyVXE0QWJ4aWIwZW4wOEx0WU5tMUo1NGNJMTBPcmZaRGlnSlhwSzFZdEpmai0wN0s1R09WYVZpS0NudVV3eThmUGpHNGdERmZ3ell6U1JGVmxBY3N2MTVjR24ySFJNMnlsSFQ1UFBNM0N5YS1JX2w1QlIwN3BKWEpGZnF4VFNLZThyOE81R21aV19SU3R6eW9PTW1lcDVWbkxLWXk2LU5rbGZDLXBNdVlhZE9qY0tpTUEtaWdEZ0tkUW1XR2d2a1ptdkJ1OU8wOTJmTDRjMi1aWmpQcUxtX1E?oc=5",
+      "snippet": "US Securities And Exchange Commission Provides Additional Analysis Related To Proposed Pay Ratio Disclosure Rules &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkMxY21hRlpIXzVJTjJLeTl4YjNjVG4tWDJUajFSY2tERG1NZzBDcnVRaUdkdTZ0X21NS29wR1M1dkl3UFhUZTU3Uk5CZ29ZNlhqSXpmY3prVFlmTHZHZnlacnRzQktpd19Jc2Q4Q0tYU21uRlgtMXpaeDV4VHNMcHlFa0xySkFJMmt2cmlPdkxYVjVScWxrbHBjUExfUkF4MWhFU0JycW5fWXpWSTNhcGp3Zw?oc=5",
+      "type": "article",
+      "title": "IOSCO calls for safeguards on private equity investment in audit firms - The Accountant Online",
+      "date": "2026-12-14",
+      "source": "The Accountant Online",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSkMxY21hRlpIXzVJTjJLeTl4YjNjVG4tWDJUajFSY2tERG1NZzBDcnVRaUdkdTZ0X21NS29wR1M1dkl3UFhUZTU3Uk5CZ29ZNlhqSXpmY3prVFlmTHZHZnlacnRzQktpd19Jc2Q4Q0tYU21uRlgtMXpaeDV4VHNMcHlFa0xySkFJMmt2cmlPdkxYVjVScWxrbHBjUExfUkF4MWhFU0JycW5fWXpWSTNhcGp3Zw?oc=5",
+      "snippet": "IOSCO calls for safeguards on private equity investment in audit firms &nbsp;&nbsp; The Accountant Online"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1lYcmQyVnBjQjRQa19kUV91bEFRRG9OdWowRzVGMGFJaW9renJuVm1Ebm5uQnRhVnA5MVlFU1pfQVh6bU56WFRzNTdselpaX3lBZ0s2aVFjMzdEajNERks1bkdFSUZxOFlBY0RFNFp5MG5BODdZc2VsNWlXbGphTjcyWENUUEM2aERzM2daVF9JcGcyMXlqTC1IZXdVZDAxanVHZ1R1WXV1b0hwYldpa0t30gFWQVVfeXFMUEYwVEpfbS1VZnFndnBGNTBsMkhpMXlhVHoweTRqY3Z4elI1QjBoWE82XzdWZS1Ndjc5RVRuZ1N1bFFvYzlvSldxd3JDMTJ1blMyNDhaOVE?oc=5",
+      "type": "article",
+      "title": "Private Prison Co. Sued Over Green Card Owner's Death - Law360",
+      "date": "2026-12-14",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd1lYcmQyVnBjQjRQa19kUV91bEFRRG9OdWowRzVGMGFJaW9renJuVm1Ebm5uQnRhVnA5MVlFU1pfQVh6bU56WFRzNTdselpaX3lBZ0s2aVFjMzdEajNERks1bkdFSUZxOFlBY0RFNFp5MG5BODdZc2VsNWlXbGphTjcyWENUUEM2aERzM2daVF9JcGcyMXlqTC1IZXdVZDAxanVHZ1R1WXV1b0hwYldpa0t30gFWQVVfeXFMUEYwVEpfbS1VZnFndnBGNTBsMkhpMXlhVHoweTRqY3Z4elI1QjBoWE82XzdWZS1Ndjc5RVRuZ1N1bFFvYzlvSldxd3JDMTJ1blMyNDhaOVE?oc=5",
+      "snippet": "Private Prison Co. Sued Over Green Card Owner's Death &nbsp;&nbsp; Law360"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWXFQbHprbzk5aGM5Tnc3NVk2MjZWV3RFN0ZyVnlCNU9XZXZjbGFFUW41VlQtNGZkNnBJS0RKQ1B1NWFGTlN5MENoOFFJZ3hMQ29hV0lyZDZnd1F2d2VfaFJBaVB4S2tMdWxQbnZYc1FyemNkd08yRVdBS0lpeGc3Z1ZfRWZzZmNyeElNbjBteDA4MlV3TTZ3akk2eXRuN2Y5VVQ3OV80RmVLUDg3V1VkY0JCOHJuOFdqMk1qZVRpYm1ST2RYc0ZtekFFeHkzdUtX?oc=5",
+      "type": "article",
+      "title": "National companies buy up mobile home parks across SW Pennsylvania - Beaver County Times",
+      "date": "2026-12-14",
+      "source": "Beaver County Times",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWXFQbHprbzk5aGM5Tnc3NVk2MjZWV3RFN0ZyVnlCNU9XZXZjbGFFUW41VlQtNGZkNnBJS0RKQ1B1NWFGTlN5MENoOFFJZ3hMQ29hV0lyZDZnd1F2d2VfaFJBaVB4S2tMdWxQbnZYc1FyemNkd08yRVdBS0lpeGc3Z1ZfRWZzZmNyeElNbjBteDA4MlV3TTZ3akk2eXRuN2Y5VVQ3OV80RmVLUDg3V1VkY0JCOHJuOFdqMk1qZVRpYm1ST2RYc0ZtekFFeHkzdUtX?oc=5",
+      "snippet": "National companies buy up mobile home parks across SW Pennsylvania &nbsp;&nbsp; Beaver County Times"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUw0eEUwR0p2c1RXQndoTXhKekdiSE9nRTZlcWtyNFNaUmpDbkRVWFRjcEFJUGxndU96V1lqTksyOEtQODNkaXZaNFJXRDNXU0wtVFNObzNSNVV2TjZIM2pJaG5YNVEyTzBoQ3RYQXJnWUJVdG5aMERtck5zV2NNeDkyNTR0UUJhNjV0Q1pNYmhNQXBvQkl1SHVuOW5fSU1PdU5EWG12TWNtdE42YjVrSjNRMFczY1dsSVBxZmFGMUVpdnBzLXZrZnl1Nkl6MlpmbGNnVWRQNTM?oc=5",
+      "type": "article",
+      "title": "“Please Let This Pass Because Nobody Can Afford Pets Anymore”: Warren’s Vet Bill Targets Private Equity — Will It Survive? - www.mcgoo.com.au",
+      "date": "2026-12-14",
+      "source": "www.mcgoo.com.au",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNUw0eEUwR0p2c1RXQndoTXhKekdiSE9nRTZlcWtyNFNaUmpDbkRVWFRjcEFJUGxndU96V1lqTksyOEtQODNkaXZaNFJXRDNXU0wtVFNObzNSNVV2TjZIM2pJaG5YNVEyTzBoQ3RYQXJnWUJVdG5aMERtck5zV2NNeDkyNTR0UUJhNjV0Q1pNYmhNQXBvQkl1SHVuOW5fSU1PdU5EWG12TWNtdE42YjVrSjNRMFczY1dsSVBxZmFGMUVpdnBzLXZrZnl1Nkl6MlpmbGNnVWRQNTM?oc=5",
+      "snippet": "“Please Let This Pass Because Nobody Can Afford Pets Anymore”: Warren’s Vet Bill Targets Private Equity — Will It Survive? &nbsp;&nbsp; www.mcgoo.com.au"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUNpZWRQY3hjLVhOUEQtMmdUT3dkbGJ6QWNGZHpvNzR6aXBDR1hsSExJVFA1MHByVnB0a3ZEVzJXeFo2bTVUTTFHUHJYclJ2TkdhYUgxRkxEd0QzeGhkV3lhNVRVeE82eXBnY2FZNWQ4WDNDU2JJRXFVREU1UkR1dU00eE9lMmFYeWd1bF9YSFdyM1FvZkpJR2h0UU5EWlNyNVRtTVJYN25WQdIBVkFVX3lxTFBfWkNKQUdBNmJubWtnaXhEbWlSV2ZTd2dxRDB3MzhneEc1RHIyS0lDSUpqTFpOcEZvUVQxazZPck5wTDRZQlgtMTQybmhyMjdTQ3diaHF3?oc=5",
       "type": "article",
       "title": "Judge Says Freeman Fee Bid Shouldn't End Ethics Inquiry - Law360",
@@ -29,6 +164,15 @@
       "source": "Law360",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdUNpZWRQY3hjLVhOUEQtMmdUT3dkbGJ6QWNGZHpvNzR6aXBDR1hsSExJVFA1MHByVnB0a3ZEVzJXeFo2bTVUTTFHUHJYclJ2TkdhYUgxRkxEd0QzeGhkV3lhNVRVeE82eXBnY2FZNWQ4WDNDU2JJRXFVREU1UkR1dU00eE9lMmFYeWd1bF9YSFdyM1FvZkpJR2h0UU5EWlNyNVRtTVJYN25WQdIBVkFVX3lxTFBfWkNKQUdBNmJubWtnaXhEbWlSV2ZTd2dxRDB3MzhneEc1RHIyS0lDSUpqTFpOcEZvUVQxazZPck5wTDRZQlgtMTQybmhyMjdTQ3diaHF3?oc=5",
       "snippet": "Judge Says Freeman Fee Bid Shouldn't End Ethics Inquiry &nbsp;&nbsp; Law360"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMigAFBVV95cUxPcG5RWEJtNWFuQktqT2Npdm5IcnZCTjhJVWlqLXZqS0tMNUtUTFZzMndqTHhuLWZZMHFSdmcxeEpvT2g4UXFiZEp5dDZhaWh6X1lsSFctVm5RX0pFenNnMldJQjVqanJnSGlxdHh6UHllWW5rakFkTTA5ZV9xN1p5b9IBhgFBVV95cUxNS004a0tNLXpPV0NwUGtTM1ZrNUhsS1JKR3gzUlhUSjR3cV9ubzFqYUUxUEtpVF90dXpyLWpyeG80eEM2bEJoaGJiTFhKTGMzeERGbXp6eFVMbThsUjJfNkJRazBsbzA3V2djRURCaV9CamJJTGpYQ3VHNERlUEJVU2Mtd0NiZw?oc=5",
+      "type": "article",
+      "title": "2027 Cost-of-Living Adjustments for Benefit Plans - The National Law Review",
+      "date": "2026-12-12",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcG5RWEJtNWFuQktqT2Npdm5IcnZCTjhJVWlqLXZqS0tMNUtUTFZzMndqTHhuLWZZMHFSdmcxeEpvT2g4UXFiZEp5dDZhaWh6X1lsSFctVm5RX0pFenNnMldJQjVqanJnSGlxdHh6UHllWW5rakFkTTA5ZV9xN1p5b9IBhgFBVV95cUxNS004a0tNLXpPV0NwUGtTM1ZrNUhsS1JKR3gzUlhUSjR3cV9ubzFqYUUxUEtpVF90dXpyLWpyeG80eEM2bEJoaGJiTFhKTGMzeERGbXp6eFVMbThsUjJfNkJRazBsbzA3V2djRURCaV9CamJJTGpYQ3VHNERlUEJVU2Mtd0NiZw?oc=5",
+      "snippet": "2027 Cost-of-Living Adjustments for Benefit Plans &nbsp;&nbsp; The National Law Review"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0l3X3FIMXhTaXhyczR2M0hoRlRQUzdIMjhPa256TFl6Q09EcU1uT0E0ekgxajhWdjhCMW44N21QX29vMlZTV1VBejVLNXUyUlBXTV9PZWpnSl83N1JaS2ZlNEFBaTBYUzRuWlhqQThrdm5MOVNMZzJtWHBxX3plOHBxVGpDNy1sb1ZfWDMtamlxNlNRWGVQSkxqUHJ4bXBCVDdoVUtDdnhtazFTdWJtREpn?oc=5",
@@ -1208,150 +1352,6 @@
       "source": "MONEY",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90VWJjN3RnVGdYcVVEVlR1SzVqeGxWeVVDZC1WNlhYZnJlRmRoMWROMzFQNXNheXM0UG5TQmFfTmR4NFFiaElERlhlSkhGVXRJNGFsV3lNdDJ0bFU?oc=5",
       "snippet": "5 Best Credit Repair Companies of December 2026 &nbsp;&nbsp; MONEY"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiggFBVV95cUxONWtSRU50QTlXbjB5OTBodlk2U2VHM2JxN2MyVnZPTjQtdUtRdzJuWDNQRGdCdFFKejVIOFN2STZIdE9XbU5oWk9WNUxCNC1nbEZYU0szWjRvVXc4am1ZWjJ3Sjl0enB2Ums3MjRROFlicVJ0RDB0Vmk1N2xabXQzRGhR?oc=5",
-      "type": "article",
-      "title": "AI Pricing Questions Slow Private Equity Talks With U.S. Law Firms - JD Supra",
-      "date": "2026-12-02",
-      "source": "JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONWtSRU50QTlXbjB5OTBodlk2U2VHM2JxN2MyVnZPTjQtdUtRdzJuWDNQRGdCdFFKejVIOFN2STZIdE9XbU5oWk9WNUxCNC1nbEZYU0szWjRvVXc4am1ZWjJ3Sjl0enB2Ums3MjRROFlicVJ0RDB0Vmk1N2xabXQzRGhR?oc=5",
-      "snippet": "AI Pricing Questions Slow Private Equity Talks With U.S. Law Firms &nbsp;&nbsp; JD Supra"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN1lhcl84aDl0dXhXbmFGRzlzdDRHRzRsbmdZd0ZublotMWRfdGtjNHRZekIza0hyQmRjMHNmWnRES0N6aUhUdXAtNDNKLUM2b2dRbnFYRUQ1YTdvWVdRWnRJSVZZOFVBc3lKVHNLQ0N1bm5hb1hhYkxjUEJKcjRTU3ZXc1JmQVVfd1pHVHZ4ZEIxZmRJZnhMaU9GQ0NEZDc0dnJSVkJoQmx4NFIxNG1IS2lFbUptNU9QLWhkUWpaa3g5T3EyT3dfcUlKNTBoa1ljUnlJTkN0Y3hPZWt0bjRKRlEyYjFmUkZPRFBraGMzX0ZRWHZveDZpNzhvOGFxdUpkcmNjaWNmNU8?oc=5",
-      "type": "article",
-      "title": "Luminary Integrates with Hargrove MSO to Connect Advisors and Their Clients to Estate Planning Attorneys in All 50 States - PR Newswire",
-      "date": "2026-12-02",
-      "source": "PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQN1lhcl84aDl0dXhXbmFGRzlzdDRHRzRsbmdZd0ZublotMWRfdGtjNHRZekIza0hyQmRjMHNmWnRES0N6aUhUdXAtNDNKLUM2b2dRbnFYRUQ1YTdvWVdRWnRJSVZZOFVBc3lKVHNLQ0N1bm5hb1hhYkxjUEJKcjRTU3ZXc1JmQVVfd1pHVHZ4ZEIxZmRJZnhMaU9GQ0NEZDc0dnJSVkJoQmx4NFIxNG1IS2lFbUptNU9QLWhkUWpaa3g5T3EyT3dfcUlKNTBoa1ljUnlJTkN0Y3hPZWt0bjRKRlEyYjFmUkZPRFBraGMzX0ZRWHZveDZpNzhvOGFxdUpkcmNjaWNmNU8?oc=5",
-      "snippet": "Luminary Integrates with Hargrove MSO to Connect Advisors and Their Clients to Estate Planning Attorneys in All 50 States &nbsp;&nbsp; PR Newswire"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMie0FVX3lxTE1RQk5mbUJ1YlNvZ2JuNFBZamNBbFNCRUZtMFFuMkZWdW94aGo4Q0s2MElyb2N2dkZHMzVsdkRXVmxqNUdEdEZBVEJLZ1lxTU42Zmd5MWFlZ0VjenFvRmxMcWxxR2pBY1I2ZHdPU2k4ZzhSZnVSRW1fUXotTQ?oc=5",
-      "type": "article",
-      "title": "Litigation Funding Investment Market Growth, Trends and Forecast - SNS Insider",
-      "date": "2026-12-02",
-      "source": "SNS Insider",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RQk5mbUJ1YlNvZ2JuNFBZamNBbFNCRUZtMFFuMkZWdW94aGo4Q0s2MElyb2N2dkZHMzVsdkRXVmxqNUdEdEZBVEJLZ1lxTU42Zmd5MWFlZ0VjenFvRmxMcWxxR2pBY1I2ZHdPU2k4ZzhSZnVSRW1fUXotTQ?oc=5",
-      "snippet": "Litigation Funding Investment Market Growth, Trends and Forecast &nbsp;&nbsp; SNS Insider"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHYxM2dPa05seEJBZjV1M1RJTDktaUZBaGF2WlpLMjR1Z0E3VHhsMDdTY2VEQXc3X2JZaVpJaUl0bTBsYk9Cb1lhTTV2c0MzT3hDWkpQcTg3RkZMYXhrU2U0ZVl2dWROaGI0Q2RlN0hKNVlvajNUemQ3SmtKZmdmZ0ZxUTFQYzljY0tVTXk0LU51RmFmcjVHZDJBVEdhVjFiWDV2RlFvNEdGQWxQZURSQ3JwUU96T3hONWdfQVJMeC1LLUNrSWJiLTBR?oc=5",
-      "type": "article",
-      "title": "What HHS’ HIPAA Privacy Rule Changes Mean for Health Systems - HCI Innovation Group",
-      "date": "2026-12-02",
-      "source": "HCI Innovation Group",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeHYxM2dPa05seEJBZjV1M1RJTDktaUZBaGF2WlpLMjR1Z0E3VHhsMDdTY2VEQXc3X2JZaVpJaUl0bTBsYk9Cb1lhTTV2c0MzT3hDWkpQcTg3RkZMYXhrU2U0ZVl2dWROaGI0Q2RlN0hKNVlvajNUemQ3SmtKZmdmZ0ZxUTFQYzljY0tVTXk0LU51RmFmcjVHZDJBVEdhVjFiWDV2RlFvNEdGQWxQZURSQ3JwUU96T3hONWdfQVJMeC1LLUNrSWJiLTBR?oc=5",
-      "snippet": "What HHS’ HIPAA Privacy Rule Changes Mean for Health Systems &nbsp;&nbsp; HCI Innovation Group"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFRPemw1ZjdaLUtkQ2dUa2xrRVY0QllpTXNGNV92SzJjX25ubk5PTmxmbVdLSjRKRmwtSGJhV0l5a0pySWpSdDJySEEtOGZFNlFZVkV1dVVnLXg2eGVWY050Q2FQUmozeVF1elJzMW5hQVkzOXI0bUxXcFVwU3dRVXRwNUcwVkVrMEZRNHpmMEVFNXdv?oc=5",
-      "type": "article",
-      "title": "Immigration – SIJ classification – Remand request - Rhode Island Lawyers Weekly",
-      "date": "2026-12-02",
-      "source": "Rhode Island Lawyers Weekly",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTFRPemw1ZjdaLUtkQ2dUa2xrRVY0QllpTXNGNV92SzJjX25ubk5PTmxmbVdLSjRKRmwtSGJhV0l5a0pySWpSdDJySEEtOGZFNlFZVkV1dVVnLXg2eGVWY050Q2FQUmozeVF1elJzMW5hQVkzOXI0bUxXcFVwU3dRVXRwNUcwVkVrMEZRNHpmMEVFNXdv?oc=5",
-      "snippet": "Immigration – SIJ classification – Remand request &nbsp;&nbsp; Rhode Island Lawyers Weekly"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVNBZmk3MmlEODdZblVRUU1MUldpeFVDekIzQ3ZFU0I3VU4zdzZJN2k3ZkkxVURyTGtncXZOVmVRenZHX3NycWJ2T2JOa2NzcEFydl9tdV8wMnFuRHB5S2tpNlZham1YUUVGY1NybnJJZDA3dUhlSHBubUNRbS0zTEU0QQ?oc=5",
-      "type": "article",
-      "title": "No 93A liability for law firm’s bad-faith breach of fee-sharing pact - Massachusetts Lawyers Weekly",
-      "date": "2026-12-02",
-      "source": "Massachusetts Lawyers Weekly",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNVNBZmk3MmlEODdZblVRUU1MUldpeFVDekIzQ3ZFU0I3VU4zdzZJN2k3ZkkxVURyTGtncXZOVmVRenZHX3NycWJ2T2JOa2NzcEFydl9tdV8wMnFuRHB5S2tpNlZham1YUUVGY1NybnJJZDA3dUhlSHBubUNRbS0zTEU0QQ?oc=5",
-      "snippet": "No 93A liability for law firm’s bad-faith breach of fee-sharing pact &nbsp;&nbsp; Massachusetts Lawyers Weekly"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3B0S1FUaE9jajVDMmp5RnZnb1RCeEtwb0h5b29EeFFYZGhOQ2JrbXpyWXd1VVV4cktOSGlBWElpQWFTZTd6Y1V2QnRiQ2dDRlZORkROZ251LXZMWWdIUmwwSU1LWW5iVEhrRFJVbURfMnZPUWRQeFE5SU5DbHVFZ1djTHdJdmJNNFF4UnRNdUc4MXQzc3lOVDFjN21Lc214cFluNk1xZWxYaVHSAVZBVV95cUxPb2JUZUR3R3drVWpQUW5PYmEwNGJKWXpPdjR0Y1A3UlFmT1J3dmVPelZUYkxoN0JaMEZiZXhmSWV6eC1ueEswX05keTNWWUNDbzl4ZmxCQQ?oc=5",
-      "type": "article",
-      "title": "Ex-Duane Morris Client's Atty Communications Privileged - Law360",
-      "date": "2026-12-02",
-      "source": "Law360",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPb3B0S1FUaE9jajVDMmp5RnZnb1RCeEtwb0h5b29EeFFYZGhOQ2JrbXpyWXd1VVV4cktOSGlBWElpQWFTZTd6Y1V2QnRiQ2dDRlZORkROZ251LXZMWWdIUmwwSU1LWW5iVEhrRFJVbURfMnZPUWRQeFE5SU5DbHVFZ1djTHdJdmJNNFF4UnRNdUc4MXQzc3lOVDFjN21Lc214cFluNk1xZWxYaVHSAVZBVV95cUxPb2JUZUR3R3drVWpQUW5PYmEwNGJKWXpPdjR0Y1A3UlFmT1J3dmVPelZUYkxoN0JaMEZiZXhmSWV6eC1ueEswX05keTNWWUNDbzl4ZmxCQQ?oc=5",
-      "snippet": "Ex-Duane Morris Client's Atty Communications Privileged &nbsp;&nbsp; Law360"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMijwJBVV95cUxOaEt5engxTU54SnQzb3d3Njk5UzFjRFpRQ0NfYjhtT2xVRVNUMzhDa3ZDZHB1blVKZHcxN0FaUzl1aHUyNDl1NnhtZFo5V2MxV1dtdms0NTdDUVVHM1k0Nmw2SzlmQ1FQTWl2ajNLcllZbkdqd01aRG1pdkk0ZDVFU0RpRHF3OV9YWnZPcDlZcWVNN3lRczBoVW16SlQ3TW1TUWxuZ0FjZXdRdFFwMUhGSThseW95b0c3Z1BMejFVWVF4c2U1UlNFZHBUNmVlZ293MG1Md2kxN1JaX3VoQlluaVJac1VwS0xQcnFLcU1NUGQycVI3a0p0ankyZlNBeHZuNU0wbmM4VGIzem9LU3Rr?oc=5",
-      "type": "article",
-      "title": "Luminary Integrates with Hargrove MSO to Connect Advisors and Their Clients to Estate Planning Attorneys in All 50 States - Morningstar",
-      "date": "2026-12-02",
-      "source": "Morningstar",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOaEt5engxTU54SnQzb3d3Njk5UzFjRFpRQ0NfYjhtT2xVRVNUMzhDa3ZDZHB1blVKZHcxN0FaUzl1aHUyNDl1NnhtZFo5V2MxV1dtdms0NTdDUVVHM1k0Nmw2SzlmQ1FQTWl2ajNLcllZbkdqd01aRG1pdkk0ZDVFU0RpRHF3OV9YWnZPcDlZcWVNN3lRczBoVW16SlQ3TW1TUWxuZ0FjZXdRdFFwMUhGSThseW95b0c3Z1BMejFVWVF4c2U1UlNFZHBUNmVlZ293MG1Md2kxN1JaX3VoQlluaVJac1VwS0xQcnFLcU1NUGQycVI3a0p0ankyZlNBeHZuNU0wbmM4VGIzem9LU3Rr?oc=5",
-      "snippet": "Luminary Integrates with Hargrove MSO to Connect Advisors and Their Clients to Estate Planning Attorneys in All 50 States &nbsp;&nbsp; Morningstar"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWMtRWt3ajdDZVQxd3pUYUptU3hlU2Zqc2hITGdBTEd0aVV4NmtyeTlNLThWWjN1ZWJaX1RVczB1cWIwMnY1bGs3bGpoazZHcDBReDlRWDN6OHZiU1dWSGd1RWRwN0luU3ZyYUVoWDRfOG1zNHB5RTJWemlfSjM0UzVqNE81UQ?oc=5",
-      "type": "article",
-      "title": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It - JD Supra",
-      "date": "2026-12-01",
-      "source": "JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRWMtRWt3ajdDZVQxd3pUYUptU3hlU2Zqc2hITGdBTEd0aVV4NmtyeTlNLThWWjN1ZWJaX1RVczB1cWIwMnY1bGs3bGpoazZHcDBReDlRWDN6OHZiU1dWSGd1RWRwN0luU3ZyYUVoWDRfOG1zNHB5RTJWemlfSjM0UzVqNE81UQ?oc=5",
-      "snippet": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It &nbsp;&nbsp; JD Supra"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0pnbmxuNFQwbDc5RnVRYmtmVnNTTDdvVkU4eEtfNElEd01jamlnTUlpUDY2SUFScXlOMTYzMXM5UllyWld6ZXliamJXSTVNUUtVb3ptcUFBR24zVlNlYlN5VlV2dWcya01hcUNmU2d3THdEendCYlB4el9wVFdaUkozdExTTElGUy1RMzhRUXZzdkxwMlAwV3ZabkVXWU5oM0xubk1xZkRtaktZdEVpT2FMcHBUbE5MNFZUenptVQ?oc=5",
-      "type": "article",
-      "title": "6 Arizona Republic projects honored in national journalism competition - azcentral.com and The Arizona Republic",
-      "date": "2026-12-01",
-      "source": "azcentral.com and The Arizona Republic",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc0pnbmxuNFQwbDc5RnVRYmtmVnNTTDdvVkU4eEtfNElEd01jamlnTUlpUDY2SUFScXlOMTYzMXM5UllyWld6ZXliamJXSTVNUUtVb3ptcUFBR24zVlNlYlN5VlV2dWcya01hcUNmU2d3THdEendCYlB4el9wVFdaUkozdExTTElGUy1RMzhRUXZzdkxwMlAwV3ZabkVXWU5oM0xubk1xZkRtaktZdEVpT2FMcHBUbE5MNFZUenptVQ?oc=5",
-      "snippet": "6 Arizona Republic projects honored in national journalism competition &nbsp;&nbsp; azcentral.com and The Arizona Republic"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0J2amJ6VWhSaExCbGtYOHlNNUt2LWE4WlVoRkprYWNtVWlLNUdRb3lNT2NpSW82U2hqaFhoOHBDVUNBV2FCTVFwM3hMWG5SSEFnRHctRlFuVy1KbUhBclpfQVZITkd6bC1mNWtBdE1fWXVqcThXSUhpVS1yNkFoNGY3dVBhMDhadE1FdmY1dEY0Z2NHMkxCcWJNZ1NiYWt0VzhNbVlfcmhJYzZxWkQyMmlkZE83Y0EzUVhKSjNzUEswQQ?oc=5",
-      "type": "article",
-      "title": "SRA launches Corporate Strategy consultation as it plans ‘regulatory and professional reset’ - Today's Family Lawyer",
-      "date": "2026-12-01",
-      "source": "Today's Family Lawyer",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd0J2amJ6VWhSaExCbGtYOHlNNUt2LWE4WlVoRkprYWNtVWlLNUdRb3lNT2NpSW82U2hqaFhoOHBDVUNBV2FCTVFwM3hMWG5SSEFnRHctRlFuVy1KbUhBclpfQVZITkd6bC1mNWtBdE1fWXVqcThXSUhpVS1yNkFoNGY3dVBhMDhadE1FdmY1dEY0Z2NHMkxCcWJNZ1NiYWt0VzhNbVlfcmhJYzZxWkQyMmlkZE83Y0EzUVhKSjNzUEswQQ?oc=5",
-      "snippet": "SRA launches Corporate Strategy consultation as it plans ‘regulatory and professional reset’ &nbsp;&nbsp; Today's Family Lawyer"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimAJBVV95cUxQd200bUJuVmFIekxfQUUzb2RFcTJnREE2dVVxVlY5cFVwZFE5WkFIMG04SkV6a0t2c3A0SU5rZ25UUnl3YWhvUkZidDY4MV81RUk3bXotVkxTMGNhSlR1VTRydjR2ZktsQWJDWG9menlzSTh5MEc4NWl4Y2N6Nm0xSDhYSGVPVkV0dnRTelp4QkhzdDNRV2toTUIySXRvSmxGemQyUlVBV2ZTTGgyMkZWS2lvcU9vSVhUVHp1eWxqWkdIMUVQS1MyakN0SkYxT0VrWFAxRzhpOVVHaDJFRmZiZnZxbC1lRXR3aGpnbEpOTzVHdjEwcFlidk5LWllYSFpWRUVJZkR4NDhuWURERWo1VHJ2LXJMTWxo?oc=5",
-      "type": "article",
-      "title": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy - TradingView",
-      "date": "2026-12-01",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQd200bUJuVmFIekxfQUUzb2RFcTJnREE2dVVxVlY5cFVwZFE5WkFIMG04SkV6a0t2c3A0SU5rZ25UUnl3YWhvUkZidDY4MV81RUk3bXotVkxTMGNhSlR1VTRydjR2ZktsQWJDWG9menlzSTh5MEc4NWl4Y2N6Nm0xSDhYSGVPVkV0dnRTelp4QkhzdDNRV2toTUIySXRvSmxGemQyUlVBV2ZTTGgyMkZWS2lvcU9vSVhUVHp1eWxqWkdIMUVQS1MyakN0SkYxT0VrWFAxRzhpOVVHaDJFRmZiZnZxbC1lRXR3aGpnbEpOTzVHdjEwcFlidk5LWllYSFpWRUVJZkR4NDhuWURERWo1VHJ2LXJMTWxo?oc=5",
-      "snippet": "American Bitcoin Announces up to ~$460M Transaction to Monetize Site Interests, Retain Its Mining Fleet and Gain Operating Autonomy &nbsp;&nbsp; TradingView"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd21ONEcwRk12eXBtMW5UeEVSeWJYb25WRVR5RFI5c2RtOUhrN0gxaGpvYlF0QkVudWdxYl9Wc0g4SFJmUlVFNGZvQjRKUG40SUtoSEZ5NUpHS0syNS1Pd3VVUW41U01XdnJzVjlJblJxdDFJem5MMXRBU3BhZk50cnp3NjdHUlJLZWtVV2owYUVRb0xneS1yeXRJaHZsSV9ieUh5VUs0dmRRUno0emdiaUFIZkM5ZXFyOGcwSXpOVkU5SEVEUkxwbEM3ejNPSnZ4SjBNSFYtbTU?oc=5",
-      "type": "article",
-      "title": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It - Legal 500",
-      "date": "2026-12-01",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNd21ONEcwRk12eXBtMW5UeEVSeWJYb25WRVR5RFI5c2RtOUhrN0gxaGpvYlF0QkVudWdxYl9Wc0g4SFJmUlVFNGZvQjRKUG40SUtoSEZ5NUpHS0syNS1Pd3VVUW41U01XdnJzVjlJblJxdDFJem5MMXRBU3BhZk50cnp3NjdHUlJLZWtVV2owYUVRb0xneS1yeXRJaHZsSV9ieUh5VUs0dmRRUno0emdiaUFIZkM5ZXFyOGcwSXpOVkU5SEVEUkxwbEM3ejNPSnZ4SjBNSFYtbTU?oc=5",
-      "snippet": "AI Can Draft The Demand Letter, But A Lawyer Still Has To Sign It &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHl0cWRnY3BPaE9YXzlCbG1YWVkzdXQ2UU40NDMwTkprTkl3VjJCME43bEFhMlZyU245WWs1TS1yZzk4NVluS1VFdmluNmk0dHBzT3pPaXpSUW1iTTVUUF9oci1QcG9IZU9hV1VoZU5WMHZpLVBvbFB3T09FY2dtT2p0MmtnSGQ4dmJWaUpSaHhIeHJlcHREQ0FjdlRYSlp5MzRMVFZtZ2pfNmwtNGNySXJBOWcxVHBRbmc?oc=5",
-      "type": "article",
-      "title": "How Law Firms Can Use Alumni Relations to Drive Business Development - The Social Media Butterfly",
-      "date": "2026-12-01",
-      "source": "The Social Media Butterfly",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWHl0cWRnY3BPaE9YXzlCbG1YWVkzdXQ2UU40NDMwTkprTkl3VjJCME43bEFhMlZyU245WWs1TS1yZzk4NVluS1VFdmluNmk0dHBzT3pPaXpSUW1iTTVUUF9oci1QcG9IZU9hV1VoZU5WMHZpLVBvbFB3T09FY2dtT2p0MmtnSGQ4dmJWaUpSaHhIeHJlcHREQ0FjdlRYSlp5MzRMVFZtZ2pfNmwtNGNySXJBOWcxVHBRbmc?oc=5",
-      "snippet": "How Law Firms Can Use Alumni Relations to Drive Business Development &nbsp;&nbsp; The Social Media Butterfly"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTBHTGhyMUNlR0dQMjdtQTNNZHpsV1kwZDZUX19Xenh3NGIybUZUc0YzT3R1MEJVdk0tQld6am1TOENpTUZxOTE3Y2JsV0JvRjYzYkp4Mkd1dW9mejZZTE41N2w4SzRKdjFPdmpaME41YVFtTFNfT0ZJbm1qUE5kaDJXbXVrX0U4ODVzN3QxR2lJeUxhQVVTaw?oc=5",
-      "type": "article",
-      "title": "Oklahoma and Tulsa Counties had 908 eviction cases Thanksgiving week - The Journal Record",
-      "date": "2026-12-01",
-      "source": "The Journal Record",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWTBHTGhyMUNlR0dQMjdtQTNNZHpsV1kwZDZUX19Xenh3NGIybUZUc0YzT3R1MEJVdk0tQld6am1TOENpTUZxOTE3Y2JsV0JvRjYzYkp4Mkd1dW9mejZZTE41N2w4SzRKdjFPdmpaME41YVFtTFNfT0ZJbm1qUE5kaDJXbXVrX0U4ODVzN3QxR2lJeUxhQVVTaw?oc=5",
-      "snippet": "Oklahoma and Tulsa Counties had 908 eviction cases Thanksgiving week &nbsp;&nbsp; The Journal Record"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGs0MEhva2JBNEw5MzF0ZEZUa1oxaHh6QTB2RTN1dXVNU0JzZDVNeE1SQ1RzbVRQTGdjME9WM1RqOTdYcEFhWjhfaDdIa0FtcWV1U1g5T2d1cmFtSHBvaXBDY1ZGaV9NMzd0UC1JTENrVVlrQnNyS1E4dG56eFhHSWU4eFFlTWlERm5WQkxQQy1xZUZqOV80b1hLZ2JXcjZlcHFfS250TlRHOURFQVNXSmp3eFp3MGc?oc=5",
-      "type": "article",
-      "title": "Foreign Arbitration Venue Does Not Exclude Indian Courts’ Jurisdiction: Supreme Court - TaxGuru",
-      "date": "2026-12-01",
-      "source": "TaxGuru",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWGs0MEhva2JBNEw5MzF0ZEZUa1oxaHh6QTB2RTN1dXVNU0JzZDVNeE1SQ1RzbVRQTGdjME9WM1RqOTdYcEFhWjhfaDdIa0FtcWV1U1g5T2d1cmFtSHBvaXBDY1ZGaV9NMzd0UC1JTENrVVlrQnNyS1E4dG56eFhHSWU4eFFlTWlERm5WQkxQQy1xZUZqOV80b1hLZ2JXcjZlcHFfS250TlRHOURFQVNXSmp3eFp3MGc?oc=5",
-      "snippet": "Foreign Arbitration Venue Does Not Exclude Indian Courts’ Jurisdiction: Supreme Court &nbsp;&nbsp; TaxGuru"
     }
   ]
 }
