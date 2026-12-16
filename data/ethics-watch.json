@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-16T04:57:46.157513+00:00",
+  "lastRun": "2026-12-16T20:11:09.810625+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 18,
+  "addedThisRun": 8,
   "items": [
     {
       "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0ZoemVWSGFWY0VoLUxwSXZiZGxpRmFKVUpoeThHVlpLM3NTR19CVUQ3N2dTMXlPTzNhcEZMcnVGMDBMUkR1d2p2cGxaWWtMZWkxRFRfV3AzUWxITWV6VTJqQXBfM3BOcWR0MmtPWklaUXNjYnNRNzd2RVBzcXlRRUxIWWNUMmxBakxTZDl0R0haVVFmNjEwc3hiUWd2NkxfeVRJOURRVkthQQ?oc=5",
@@ -11,6 +11,60 @@
       "source": "The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0ZoemVWSGFWY0VoLUxwSXZiZGxpRmFKVUpoeThHVlpLM3NTR19CVUQ3N2dTMXlPTzNhcEZMcnVGMDBMUkR1d2p2cGxaWWtMZWkxRFRfV3AzUWxITWV6VTJqQXBfM3BOcWR0MmtPWklaUXNjYnNRNzd2RVBzcXlRRUxIWWNUMmxBakxTZDl0R0haVVFmNjEwc3hiUWd2NkxfeVRJOURRVkthQQ?oc=5",
       "snippet": "HILL FARRER & BURRILL ELEVATES TONY TOOTELL AND CHASE BAKALY TO PARTNER &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVnVZR25GZmkwaTVKaU9NZU9rV09kaWF0WXhkUWtXVXhSRTgwdTZ5aDJfeEt4SElfMlZoMTZ3d0ZoclNSU08xWmFWWE9Eay1qRkMyV1dfT055STZjOWE2TEp5ZllRU2ZjNi1VTHNBQmJ4V1ZWRHF5cmhlZHp0M3dCd1ZHWC1kekdWUkd2VkJNejN1eVNib2hpc19yamx5MkVCSDREWDRFWTJoMFhYSjVhSE14ZXoxbEhIVEJ1QU5Wc1ZuMm1Td3A2NVNqcEJlbVBfalMtVnNLY2s4QU9PRVFfVjB3?oc=5",
+      "type": "article",
+      "title": "DealFlow Events Announces \"Investing in Law Firms: A Discussion of MSOs, Equity and Debt\" - TradingView",
+      "date": "2026-12-16",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVnVZR25GZmkwaTVKaU9NZU9rV09kaWF0WXhkUWtXVXhSRTgwdTZ5aDJfeEt4SElfMlZoMTZ3d0ZoclNSU08xWmFWWE9Eay1qRkMyV1dfT055STZjOWE2TEp5ZllRU2ZjNi1VTHNBQmJ4V1ZWRHF5cmhlZHp0M3dCd1ZHWC1kekdWUkd2VkJNejN1eVNib2hpc19yamx5MkVCSDREWDRFWTJoMFhYSjVhSE14ZXoxbEhIVEJ1QU5Wc1ZuMm1Td3A2NVNqcEJlbVBfalMtVnNLY2s4QU9PRVFfVjB3?oc=5",
+      "snippet": "DealFlow Events Announces \"Investing in Law Firms: A Discussion of MSOs, Equity and Debt\" &nbsp;&nbsp; TradingView"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1dNbzV0WDJLaFUxbjVRM0VVWjRmSEFHUmVWeVhrdXFDb3RRc2MxMzhJeGFEWElBM290amVyV3A0a2FjcElOSFZNMm5tYnUzMU1ZT1Y1RU1CeUtscHlNU0hJellzZmM2OGJhS2puazlWdU9LTlNweWdNaDNmdUEtaDhDT1pDR1RMdzAyRUZRV2EyQTdyenFTVF9fcS02TEc1TXM2NjRiTHFROG1jTjVOWHVsMUtTVU1ka0NCdjhfc0pUNWJs?oc=5",
+      "type": "article",
+      "title": "People moves: Focus chairman Michael Nathanson takes Vialto Private advisory role - InvestmentNews",
+      "date": "2026-12-16",
+      "source": "InvestmentNews",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1dNbzV0WDJLaFUxbjVRM0VVWjRmSEFHUmVWeVhrdXFDb3RRc2MxMzhJeGFEWElBM290amVyV3A0a2FjcElOSFZNMm5tYnUzMU1ZT1Y1RU1CeUtscHlNU0hJellzZmM2OGJhS2puazlWdU9LTlNweWdNaDNmdUEtaDhDT1pDR1RMdzAyRUZRV2EyQTdyenFTVF9fcS02TEc1TXM2NjRiTHFROG1jTjVOWHVsMUtTVU1ka0NCdjhfc0pUNWJs?oc=5",
+      "snippet": "People moves: Focus chairman Michael Nathanson takes Vialto Private advisory role &nbsp;&nbsp; InvestmentNews"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMigwJBVV95cUxQLWo5Z08zdWl0ZC1Uem9aYXk1b1VmVHBiNHM5OWxtYXpmQUlFNFFGUVVuUG5fbF9tb2NKNVpnQXVMeUE4NVpmNEt3d21XOUFBRmxoQWZ6YmFpSXpSN0hoLWNOLTlJcHB4eWZ2TFYwMXNycXNINF9YNmVwVklJY2pESVo5Mzl0WXZlcnpuZmxucmpFVFJsbTRqeUllSTNCWmM3QjhJSjhiYUhhTF8xYXdGUDM2Yld2dzlEWDQ1djhxU0JpRDJRUWdkNXVaSnFmdURTTl9KMTJXZG5iRE1hMW5vSkJBOGdnY3JfdThPbTlBX251NDMxczJEVXVfQU9ZakVyT2dr?oc=5",
+      "type": "article",
+      "title": "SEC Chief Accountant: Guiding Principles Still Hold For Super Intelligence In Financial Reporting - Legal 500",
+      "date": "2026-12-16",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLWo5Z08zdWl0ZC1Uem9aYXk1b1VmVHBiNHM5OWxtYXpmQUlFNFFGUVVuUG5fbF9tb2NKNVpnQXVMeUE4NVpmNEt3d21XOUFBRmxoQWZ6YmFpSXpSN0hoLWNOLTlJcHB4eWZ2TFYwMXNycXNINF9YNmVwVklJY2pESVo5Mzl0WXZlcnpuZmxucmpFVFJsbTRqeUllSTNCWmM3QjhJSjhiYUhhTF8xYXdGUDM2Yld2dzlEWDQ1djhxU0JpRDJRUWdkNXVaSnFmdURTTl9KMTJXZG5iRE1hMW5vSkJBOGdnY3JfdThPbTlBX251NDMxczJEVXVfQU9ZakVyT2dr?oc=5",
+      "snippet": "SEC Chief Accountant: Guiding Principles Still Hold For Super Intelligence In Financial Reporting &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNmtKUUlnV0VqcjdPZ2pRNjhjUnlWemRqcWwtVjBTV0FfaXE3QzJWSW9lSWdibXNKTHhqZ2J2VDVrVlIweTRncWF3NnlOQXlLazJEOTlBNDVodGN3RlphUkZaYWF5bVpZQk5JUm9SOUxsbWV6ekFGNDVtQlBVTnY1UTN1RDhVdEZjbUVPS0o5ZDdncW15Zk5IRUtpRXlVOTgyZlhmTUJzSzltU3hsRm4zVTlQY0gtVDM0RzBIaXR4di1Pc1oybVhJd2FUeUk0SDN4UlBPM1pxbV9IOW15dVF6WFBZcGhnSkJRZG9oZFlndWpEVUdmMEE?oc=5",
+      "type": "article",
+      "title": "Massachusetts Court Rejects Chapter 93A Claim Despite Finding Bad-Faith Breach - Legal 500",
+      "date": "2026-12-16",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNmtKUUlnV0VqcjdPZ2pRNjhjUnlWemRqcWwtVjBTV0FfaXE3QzJWSW9lSWdibXNKTHhqZ2J2VDVrVlIweTRncWF3NnlOQXlLazJEOTlBNDVodGN3RlphUkZaYWF5bVpZQk5JUm9SOUxsbWV6ekFGNDVtQlBVTnY1UTN1RDhVdEZjbUVPS0o5ZDdncW15Zk5IRUtpRXlVOTgyZlhmTUJzSzltU3hsRm4zVTlQY0gtVDM0RzBIaXR4di1Pc1oybVhJd2FUeUk0SDN4UlBPM1pxbV9IOW15dVF6WFBZcGhnSkJRZG9oZFlndWpEVUdmMEE?oc=5",
+      "snippet": "Massachusetts Court Rejects Chapter 93A Claim Despite Finding Bad-Faith Breach &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijgJBVV95cUxQYlVOb0lmcnY0LW94cG1fdUVlN3ZQTlVRS1NSOEZQME1zdTNHZG1tNXVJRFI4ZHVFQk5LVkRSTUtMQnZLVWNaNFFuVWQ5NTlxVnNSTGpaQkg1TS16VS1rUHVzMXpFbE54aWpERTY1NXFrTHcwNEhFQzZqQ1Z5TTJQanhEcEdqVldTN1FrR0RGZHJnRXNUVTFJc21iMk03MDFlQ041a0tSdzdITGRrSkR1b1dmMzl3Z2ZKUUd6OHliUkZFSnZZcGk1WHdoQ3FGZ25aeHd0ZVdHQk92SFNjMUpSZnMyZFM5LUVqMlhZMi1BNTIxMEVZXy11OU5TWm1HbmdfMFJiX3NIQThaUHd3X3c?oc=5",
+      "type": "article",
+      "title": "Non-Compete Clauses In Shareholders’ Agreements: Why Turkish Ancillary Restraints Rules Cannot Be An Afterthought - Legal 500",
+      "date": "2026-12-16",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYlVOb0lmcnY0LW94cG1fdUVlN3ZQTlVRS1NSOEZQME1zdTNHZG1tNXVJRFI4ZHVFQk5LVkRSTUtMQnZLVWNaNFFuVWQ5NTlxVnNSTGpaQkg1TS16VS1rUHVzMXpFbE54aWpERTY1NXFrTHcwNEhFQzZqQ1Z5TTJQanhEcEdqVldTN1FrR0RGZHJnRXNUVTFJc21iMk03MDFlQ041a0tSdzdITGRrSkR1b1dmMzl3Z2ZKUUd6OHliUkZFSnZZcGk1WHdoQ3FGZ25aeHd0ZVdHQk92SFNjMUpSZnMyZFM5LUVqMlhZMi1BNTIxMEVZXy11OU5TWm1HbmdfMFJiX3NIQThaUHd3X3c?oc=5",
+      "snippet": "Non-Compete Clauses In Shareholders’ Agreements: Why Turkish Ancillary Restraints Rules Cannot Be An Afterthought &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX3p1eFY2dXl3WHY2b1hmSUItTlNaWFBIeVJfanBoZHdoTUFzQ2laSVFhazY0Rmd5cXJRVEtnbGtqd19uS1Y0NWVwMnh2cm9BVXl6T3FObmt0T2dyU2NFU1pySjFLUjFHakFsNDFTa0JqRVdTVUhJd2JMby1WNE4yUHMwdUREcDM5bW9Jei1qNTRqWGlWMVBOSGc0MVplV0VMeTZrQ3M1bWhiTGRNWUc2UFhfbV9MVWRzYkFpNE5iZnk3Q1hkVEtvdU4zcUFEUFJhcHVFcm5XWVJ2MHA0aWVMSnJ6SG03QQ?oc=5",
+      "type": "article",
+      "title": "Pre-Emption Group Publish Monitoring Report And Appendix Of Best Practice - Legal 500",
+      "date": "2026-12-16",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX3p1eFY2dXl3WHY2b1hmSUItTlNaWFBIeVJfanBoZHdoTUFzQ2laSVFhazY0Rmd5cXJRVEtnbGtqd19uS1Y0NWVwMnh2cm9BVXl6T3FObmt0T2dyU2NFU1pySjFLUjFHakFsNDFTa0JqRVdTVUhJd2JMby1WNE4yUHMwdUREcDM5bW9Jei1qNTRqWGlWMVBOSGc0MVplV0VMeTZrQ3M1bWhiTGRNWUc2UFhfbV9MVWRzYkFpNE5iZnk3Q1hkVEtvdU4zcUFEUFJhcHVFcm5XWVJ2MHA0aWVMSnJ6SG03QQ?oc=5",
+      "snippet": "Pre-Emption Group Publish Monitoring Report And Appendix Of Best Practice &nbsp;&nbsp; Legal 500"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmY5V1dJdllJaEQtLUM3bEg4NTgwamtVSU0tVDJBbHFKSlRwd1dqaGN2bTJ4OGRPaFBkRmd3bGEwN3F0NlZTc3ZWTl80SWNnR094ZmI1RTZuU1I4RHBfTTV4bUN1YnF2QlpBWWVoRVZJb0lBQ0QxakFuTzMxWFdyU2dMVHF5YzdVS2NWNmNkOXMtbGZBcTk5WVgxN1haNldNYl9CNUV2MmJ3OVNnSnJITVRSeGw4MXRuRUdia2J5Y212OU5WV0xPWFVLWVZJZGhOaG5iUGJucFl6Q05ZZkpxUzU0TDZDSVYtQ3RxZ21tN1RlVXhh?oc=5",
@@ -164,6 +218,24 @@
       "source": "Michigan Advance",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmpWTlNLMkxtd3VoTHRCeW91RWVUbS04R3VxRERKY1JOOTE3dzZlc1A4dzA1NU1vajBYQjdUQUl5Wm16VDFfWGtHTjl4elFDcV8wNVJ6ZHA5RHZhcDFwRHN4MkVzZy1RQklwVjZlSlhyVWJUam4wTVlETXBVRS1fYTFZQWZjVU1SR2Z5VDU3NjRqeDdnbWNqRWtxQXlLYzR4cDdZbFB3NkwxU2huanpzS3dJbzA1VVd1cExySDlFeEJQTlpTVmZJcnRXalduMDdRSnc?oc=5",
       "snippet": "Commentary: As private equity eyes Michigan electricity customers, the industry’s track record raises concerns &nbsp;&nbsp; Michigan Advance"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMimwFBVV95cUxOdldDd0hxdVkzdzJ5SE5GLXAxaTBJemQ2M3R4U2hIeWg1RU00NlJpcWN3Q1gtbWs5UEZvam5MVlNuMlNwSFRNSEhFeHZMcnRYS2lvWUFsa2ZTT2JNT0xnd0RhZU1sOGxHa2Q1RHl5RUtUMVI0OHRxNXhKN09iVHVwcDQteHJMTHhHUGZENEx6emFVV3FkRkRkQU5xbw?oc=5",
+      "type": "article",
+      "title": "Boutique law firm merges into Meyer Unkovic & Scott, adding 10 lawyers - Yahoo Finance",
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdldDd0hxdVkzdzJ5SE5GLXAxaTBJemQ2M3R4U2hIeWg1RU00NlJpcWN3Q1gtbWs5UEZvam5MVlNuMlNwSFRNSEhFeHZMcnRYS2lvWUFsa2ZTT2JNT0xnd0RhZU1sOGxHa2Q1RHl5RUtUMVI0OHRxNXhKN09iVHVwcDQteHJMTHhHUGZENEx6emFVV3FkRkRkQU5xbw?oc=5",
+      "snippet": "Boutique law firm merges into Meyer Unkovic & Scott, adding 10 lawyers &nbsp;&nbsp; Yahoo Finance"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXduekNzWGYwMXF1d0NWVGsxUFpmb0huTGhjZUtRUGcyZk1ma3I2NGpweHJMbW1MTVNfcDdRQlVHZEZHa041aXZNOEhqYnBWMzZzUHE5YXhBWlRtamRDTlJFSU5KTFFhUG5Ta3hJQVNETnJ0MkVMODZSN042d1ptU0VqU2VtSmJqeGhtV0JfWXdhd2JXMTV5d3BSWlV0WXhpVmpnTUV2cXBDZjNiczZ2cE1uVVdOZmM?oc=5",
+      "type": "article",
+      "title": "NY High Court Scraps Law Penalizing Judges for Custody Decisions - Bloomberg Law News",
+      "date": "2026-12-15",
+      "source": "Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXduekNzWGYwMXF1d0NWVGsxUFpmb0huTGhjZUtRUGcyZk1ma3I2NGpweHJMbW1MTVNfcDdRQlVHZEZHa041aXZNOEhqYnBWMzZzUHE5YXhBWlRtamRDTlJFSU5KTFFhUG5Ta3hJQVNETnJ0MkVMODZSN042d1ptU0VqU2VtSmJqeGhtV0JfWXdhd2JXMTV5d3BSWlV0WXhpVmpnTUV2cXBDZjNiczZ2cE1uVVdOZmM?oc=5",
+      "snippet": "NY High Court Scraps Law Penalizing Judges for Custody Decisions &nbsp;&nbsp; Bloomberg Law News"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
@@ -1280,78 +1352,6 @@
       "source": "GOV.UK",
       "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQNTVfY1lBb1doTVZ5TE9fMXZvTmUybEswckw2dzF4MExxOWxfa19XZ2xuRTZ1SXhGUl9Xb0pYbDRCS2RFdWExRUtjSUpfeHp1VUpieHhmR0RIMlZCckdsUGRhcVkwNEdYb3RJYjRfa3czN0NRejY5S0FJal9WeHdReTVJeHFmc3EzeHFDdmgzeUt6d2NGb3hmd1RjRFI2VXU5OXU5TUZQcU5nZEhTTG9JUVFMbGVvYkdPem82VXdTYmMwUjhBRkQtblBMNkVGcnIwcC1kelFCb1pSbGRhaUxVS3FOSTZwVlFvam5sX3FxcjNwTG1VWml2b0xESWhCOUdVdlFjRW9hcHVfMkdJV1ZQNUFmX2xLOVdGRVF1bEFvSUlWLUtFRXoybUszSVRaRXMyT1E?oc=5",
       "snippet": "CMA response to Lord President of the Court of Session’s Draft Regulatory Statement &nbsp;&nbsp; GOV.UK"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlVwb1lGNkN0dG95STJZbGU1TXFWV0hKa2pleWxnSXVMaktLeFhXdDNsTy1Hb0tjZjVjN0c1VHVnaUNNNEpWdFR3Ul9PamhhRGlEdTRCWFFSUDEySUZrSnhiVXJTY3RLUU84dS1PWEdGU2pOQ0VudDRtRDZuR2FSMDNXcFlQcGp3dUVsVw?oc=5",
-      "type": "article",
-      "title": "When partners walk: lessons from the fall of Weil - Legal Futures",
-      "date": "2026-12-04",
-      "source": "Legal Futures",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlVwb1lGNkN0dG95STJZbGU1TXFWV0hKa2pleWxnSXVMaktLeFhXdDNsTy1Hb0tjZjVjN0c1VHVnaUNNNEpWdFR3Ul9PamhhRGlEdTRCWFFSUDEySUZrSnhiVXJTY3RLUU84dS1PWEdGU2pOQ0VudDRtRDZuR2FSMDNXcFlQcGp3dUVsVw?oc=5",
-      "snippet": "When partners walk: lessons from the fall of Weil &nbsp;&nbsp; Legal Futures"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihwFBVV95cUxONXc3TmpGQXpjTTN2SmxCcmdsMmNlZnBJeGRUeFJPR3Q0MzlxX0JveWp5YnZmVXNTZER1dm4wVzBna05fSlg4TDgyZlFXaHVYNzF4SllnLTN5RFVHN0ZLVlBxMnZhNFVDdVJ6eEhsSkhyYWRtb1Q4RTdYdnBtQThNMDZSY3Jibm8?oc=5",
-      "type": "article",
-      "title": "DTMB - Michigan Infrastructure Office - State of Michigan (.gov)",
-      "date": "2026-12-04",
-      "source": "State of Michigan (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONXc3TmpGQXpjTTN2SmxCcmdsMmNlZnBJeGRUeFJPR3Q0MzlxX0JveWp5YnZmVXNTZER1dm4wVzBna05fSlg4TDgyZlFXaHVYNzF4SllnLTN5RFVHN0ZLVlBxMnZhNFVDdVJ6eEhsSkhyYWRtb1Q4RTdYdnBtQThNMDZSY3Jibm8?oc=5",
-      "snippet": "DTMB - Michigan Infrastructure Office &nbsp;&nbsp; State of Michigan (.gov)"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZEJ6blh0Z0xPR2hjY05uVmh3QU9iR00zYkFyenM4Yjl0dVd1cVBta3N2cU81dzA3Mno0eUtTTGR5T3d2S1NxLVpvQkVaaGozSE14WUxHMnExTGxSd194UndHZmhWSW0xLVE4dFZuZVNPd2JkbE5XRF95VGZLc1k4WkhvTVhlWWQ5dkhGRUNXT1dmaEo1b3NlVjFuSF9nOVNWaW1lWm1BQnY5Vk9WSWZVQTd2NjVqUlJleS1kdjhCeld3amRQOFdmb0xUWFNuNHhmUVUxbU1TRVVONnhCOGpUVzlhUDNBNXhnVnNwU3NR?oc=5",
-      "type": "article",
-      "title": "Programs of All-Inclusive Care for the Elderly: How to Comply With the False Claims Act After InnovAge - Hinshaw & Culbertson LLP",
-      "date": "2026-12-04",
-      "source": "Hinshaw & Culbertson LLP",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZEJ6blh0Z0xPR2hjY05uVmh3QU9iR00zYkFyenM4Yjl0dVd1cVBta3N2cU81dzA3Mno0eUtTTGR5T3d2S1NxLVpvQkVaaGozSE14WUxHMnExTGxSd194UndHZmhWSW0xLVE4dFZuZVNPd2JkbE5XRF95VGZLc1k4WkhvTVhlWWQ5dkhGRUNXT1dmaEo1b3NlVjFuSF9nOVNWaW1lWm1BQnY5Vk9WSWZVQTd2NjVqUlJleS1kdjhCeld3amRQOFdmb0xUWFNuNHhmUVUxbU1TRVVONnhCOGpUVzlhUDNBNXhnVnNwU3NR?oc=5",
-      "snippet": "Programs of All-Inclusive Care for the Elderly: How to Comply With the False Claims Act After InnovAge &nbsp;&nbsp; Hinshaw & Culbertson LLP"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZlEwVHJLRDdWWnpWY1VvUndCN1Zfb2cwUmVPNUQtS0I5dFdYOGRiZjA0LW91NkRZbDU4SHJ5bXBaS0NUOVNRSHZfT0RJQi1WZVI4TW1vWElZWF9iMWdzNXA0WEQ?oc=5",
-      "type": "article",
-      "title": "Can AI Give Medical or Legal Advice? The Grok Lawsuit - Sherafy.com",
-      "date": "2026-12-04",
-      "source": "Sherafy.com",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9RZlEwVHJLRDdWWnpWY1VvUndCN1Zfb2cwUmVPNUQtS0I5dFdYOGRiZjA0LW91NkRZbDU4SHJ5bXBaS0NUOVNRSHZfT0RJQi1WZVI4TW1vWElZWF9iMWdzNXA0WEQ?oc=5",
-      "snippet": "Can AI Give Medical or Legal Advice? The Grok Lawsuit &nbsp;&nbsp; Sherafy.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMia0FVX3lxTE5UTDlsc1ZxeURMS2wzdUtaLXBxb2lfNlU4SUVTWmg0M3paV3hpaWV2cHpNa011WTRlU25ZME9XZXVwUXAxMnlraEx0X1dudmRkYmxQZlBCVEFkSEMwX2pBMmR5d216UGw2cTFR?oc=5",
-      "type": "article",
-      "title": "Brean builds up steam with debut ABS for The Fundworks - 9fin",
-      "date": "2026-12-04",
-      "source": "9fin",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5UTDlsc1ZxeURMS2wzdUtaLXBxb2lfNlU4SUVTWmg0M3paV3hpaWV2cHpNa011WTRlU25ZME9XZXVwUXAxMnlraEx0X1dudmRkYmxQZlBCVEFkSEMwX2pBMmR5d216UGw2cTFR?oc=5",
-      "snippet": "Brean builds up steam with debut ABS for The Fundworks &nbsp;&nbsp; 9fin"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkY5OXhvX1p1QUVqdjJGbVBtNUJLMVVnOWFEeWtvLW9hcTl3aUc3Wk93X1JxS25sVmZLc0tpdzZLSmU4Nk9oa25kaWRhcWpPTXNnQjRCd2l4U1MwM0JuMzkwcUhsN1F4elpsdkptMzZFbFhOeDF4NzBpQm8xWk5weVBFYlgxV1c0bzFabHBvQklhYnQ3cEtXZmxB?oc=5",
-      "type": "article",
-      "title": "Law firm models: Firm follows function - The Law Society Gazette",
-      "date": "2026-12-04",
-      "source": "The Law Society Gazette",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkY5OXhvX1p1QUVqdjJGbVBtNUJLMVVnOWFEeWtvLW9hcTl3aUc3Wk93X1JxS25sVmZLc0tpdzZLSmU4Nk9oa25kaWRhcWpPTXNnQjRCd2l4U1MwM0JuMzkwcUhsN1F4elpsdkptMzZFbFhOeDF4NzBpQm8xWk5weVBFYlgxV1c0bzFabHBvQklhYnQ3cEtXZmxB?oc=5",
-      "snippet": "Law firm models: Firm follows function &nbsp;&nbsp; The Law Society Gazette"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGF4d0xhSmYxTHZFYTY1MGxFVGxTOVdqeG80QWVnTjZQX0VJWkRfWG9ySmE5ZFlZVWRYM1V1aER4RDd1SXJKUXFwbFk0R1RYZTktQzg0WWl3Z2Vxdm91Vm9PNWdFa3lzcWQ0a0xnTnBRbDlYUkFFUHFEdFp6aTM4dkVTMGh4RHFZUDhTMU9YNllFcVAwVFdEUVh3?oc=5",
-      "type": "article",
-      "title": "Can private equity own a law firm? - Maryland Daily Record",
-      "date": "2026-12-03",
-      "source": "Maryland Daily Record",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVGF4d0xhSmYxTHZFYTY1MGxFVGxTOVdqeG80QWVnTjZQX0VJWkRfWG9ySmE5ZFlZVWRYM1V1aER4RDd1SXJKUXFwbFk0R1RYZTktQzg0WWl3Z2Vxdm91Vm9PNWdFa3lzcWQ0a0xnTnBRbDlYUkFFUHFEdFp6aTM4dkVTMGh4RHFZUDhTMU9YNllFcVAwVFdEUVh3?oc=5",
-      "snippet": "Can private equity own a law firm? &nbsp;&nbsp; Maryland Daily Record"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2x2cWdBS2ZLN3pmOVJHQXdwVFFkLWZDTEdfODRaX2F5cFRINXJkdGNZX2Q5RFE3QUZvSTFuU1FOVmJMOGg4LTYtbzlaRUNnd19EcHVCamNqdlFJa3RjR1E2N2UxMjU0alJPbEZWRFF0cjdOWjhrX2FTeEo4VlFPNkVLUWJsM2RzQTdsNUxRSDVoNzZ2bE83NkNBamVpSTNWcWRId2x2ZWxaQzNhVkxyVGZ4cnc1dEFZMkd6MU5NTTZuRnpPZmxpMk1YdjV6Vmdr?oc=5",
-      "type": "article",
-      "title": "Alternative risk is creating more sophisticated casualty buyers - Insurance Business",
-      "date": "2026-12-03",
-      "source": "Insurance Business",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZ2x2cWdBS2ZLN3pmOVJHQXdwVFFkLWZDTEdfODRaX2F5cFRINXJkdGNZX2Q5RFE3QUZvSTFuU1FOVmJMOGg4LTYtbzlaRUNnd19EcHVCamNqdlFJa3RjR1E2N2UxMjU0alJPbEZWRFF0cjdOWjhrX2FTeEo4VlFPNkVLUWJsM2RzQTdsNUxRSDVoNzZ2bE83NkNBamVpSTNWcWRId2x2ZWxaQzNhVkxyVGZ4cnc1dEFZMkd6MU5NTTZuRnpPZmxpMk1YdjV6Vmdr?oc=5",
-      "snippet": "Alternative risk is creating more sophisticated casualty buyers &nbsp;&nbsp; Insurance Business"
     }
   ]
 }
