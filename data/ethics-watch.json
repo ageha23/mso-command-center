@@ -1,8 +1,71 @@
 {
-  "lastRun": "2026-12-17T17:07:32.940773+00:00",
+  "lastRun": "2026-12-18T16:38:53.207897+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 20,
+  "addedThisRun": 10,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTNsalF1THJKMHVUYXp4Q2pPYWVEc0RCODVLR0ZhMU9Xa1RDS1dnd1V3VU82Y0NablNrdEJ3b2hrYjVJcGhTZGs5UlI0WEF1SGRHamFyMTA2ZEhoSkU0MXhXYXIySDI3LU1MUkRaN2xGdkZyUG82ZnVhdU5GNG5IXzFJaHQtZW50ZEdmWkk0RVBzTXg0enZ2cFpTb3ZWMnBPMnhPQkJrMVplOGQtTGhETW9CTkNIYTNuWTU2VDUwYUc0dw?oc=5",
+      "type": "article",
+      "title": "2026 Was a Year of Talk About Law Firm/MSO Deals. Will 2027 Be a Year of Action? - Law.com",
+      "date": "2026-12-18",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTNsalF1THJKMHVUYXp4Q2pPYWVEc0RCODVLR0ZhMU9Xa1RDS1dnd1V3VU82Y0NablNrdEJ3b2hrYjVJcGhTZGs5UlI0WEF1SGRHamFyMTA2ZEhoSkU0MXhXYXIySDI3LU1MUkRaN2xGdkZyUG82ZnVhdU5GNG5IXzFJaHQtZW50ZEdmWkk0RVBzTXg0enZ2cFpTb3ZWMnBPMnhPQkJrMVplOGQtTGhETW9CTkNIYTNuWTU2VDUwYUc0dw?oc=5",
+      "snippet": "2026 Was a Year of Talk About Law Firm/MSO Deals. Will 2027 Be a Year of Action? &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSTZyZW5URmpkVUVqWnBvbGxQci1udF9ZMHBDVUZjNUdsNmJ0Wk91T2kySG5KTW9tX3N2TzdENUxiMlVNSU9qWGNRcXUtTWNWQzRPZE41dmZnSjBsM3BQQ0FwYUxFLVZ1X3dja00tc0htRlJBb2ZBTFhfMHpPcU1SWTMxY0J3dWpCVE1NNC1xVjZPeHFBTXpMN0ZCcDJibkpLYng2ME82ZU9PQVFwbE82ZUJTSVJYMXZFOUZCSTJjNlZrV29sYVpZMlJxbklmRlFwdVZJWHBRUXZhU3B1UllrT2NIdFZKUQ?oc=5",
+      "type": "article",
+      "title": "Georgia Advisor Fires Salvo Against SEC In-House Judges Financial Planning - Legal 500",
+      "date": "2026-12-18",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSTZyZW5URmpkVUVqWnBvbGxQci1udF9ZMHBDVUZjNUdsNmJ0Wk91T2kySG5KTW9tX3N2TzdENUxiMlVNSU9qWGNRcXUtTWNWQzRPZE41dmZnSjBsM3BQQ0FwYUxFLVZ1X3dja00tc0htRlJBb2ZBTFhfMHpPcU1SWTMxY0J3dWpCVE1NNC1xVjZPeHFBTXpMN0ZCcDJibkpLYng2ME82ZU9PQVFwbE82ZUJTSVJYMXZFOUZCSTJjNlZrV29sYVpZMlJxbklmRlFwdVZJWHBRUXZhU3B1UllrT2NIdFZKUQ?oc=5",
+      "snippet": "Georgia Advisor Fires Salvo Against SEC In-House Judges Financial Planning &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMirAFBVV95cUxOWktfVTNja1JENHZ4VzJvaXgteTg2S0lRX3hZX0p6cDV2eU9PNnRaREhxQ3pkaXpCSzZJTFJRMm5hWnBtRHhHQTlGZlEzZzRpanh3Mm5CVHFCOWlVNEprOWx0YkV1WDV5SjQ2TzhsNktmLW5RdzBxS29uUzktc21lRW9wanNxakVNQjcwdTl4bnBEZnFjdDZSWU5vQ3hhQ3ZLMlZlWHZGVG5IeFhP?oc=5",
+      "type": "article",
+      "title": "US legal services platform valued at $2.6bn as it prepares to list - Legal Futures",
+      "date": "2026-12-18",
+      "source": "Legal Futures",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWktfVTNja1JENHZ4VzJvaXgteTg2S0lRX3hZX0p6cDV2eU9PNnRaREhxQ3pkaXpCSzZJTFJRMm5hWnBtRHhHQTlGZlEzZzRpanh3Mm5CVHFCOWlVNEprOWx0YkV1WDV5SjQ2TzhsNktmLW5RdzBxS29uUzktc21lRW9wanNxakVNQjcwdTl4bnBEZnFjdDZSWU5vQ3hhQ3ZLMlZlWHZGVG5IeFhP?oc=5",
+      "snippet": "US legal services platform valued at $2.6bn as it prepares to list &nbsp;&nbsp; Legal Futures"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiXkFVX3lxTFBST2pNTmNxWVh2MlJxQ25WeHFwajM4X1hsamoyTzY5Vk9heFBxdmVEMVBKcWhIanN5U2tIbnJncnNvUkRrS3hmYmlfZFN2bHFnQ1JMamdKWm9SX3UtTEE?oc=5",
+      "type": "article",
+      "title": "The Pyramid Cracks - Hubbis",
+      "date": "2026-12-18",
+      "source": "Hubbis",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBST2pNTmNxWVh2MlJxQ25WeHFwajM4X1hsamoyTzY5Vk9heFBxdmVEMVBKcWhIanN5U2tIbnJncnNvUkRrS3hmYmlfZFN2bHFnQ1JMamdKWm9SX3UtTEE?oc=5",
+      "snippet": "The Pyramid Cracks &nbsp;&nbsp; Hubbis"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHpINFBqclNTdDh2VTNRZjVuQU5ZTzdBbWhnM0RESzk2b3IxaU90NUphTHJVRjhobHhod1cxcGpoeEpMeVA4S2R6TFlHdjJqYS11U3R1T3o0Tk14NTd6Tl9CQmVsNm16MnBoV3I0NUpqa21hU2EtNWRQak1oTmRYNnRLMUI5UE9mV2FZdzFxOA?oc=5",
+      "type": "article",
+      "title": "Law Firms Have Evolved. Financial Management Must Too | Opinion - Newsweek",
+      "date": "2026-12-18",
+      "source": "Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHpINFBqclNTdDh2VTNRZjVuQU5ZTzdBbWhnM0RESzk2b3IxaU90NUphTHJVRjhobHhod1cxcGpoeEpMeVA4S2R6TFlHdjJqYS11U3R1T3o0Tk14NTd6Tl9CQmVsNm16MnBoV3I0NUpqa21hU2EtNWRQak1oTmRYNnRLMUI5UE9mV2FZdzFxOA?oc=5",
+      "snippet": "Law Firms Have Evolved. Financial Management Must Too | Opinion &nbsp;&nbsp; Newsweek"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkc2eC1xZFJPN2FxLVQ4ZzU0UXZ0YmpLZGdhaFlJOC00ejVETHcycGpCbno5eG5DOHZORFJpZmlXS2xJZDJ4bVhzSGozMzRJQXRmV015VUhod2t6UmRLV2RQRlVna1BWb1RzcEV1dWs1eFQyVlc2bTg5THRBUUxveTVhR093dFhicGc?oc=5",
+      "type": "article",
+      "title": "People & Company News, Week of December 18, 2026 - www.connectmoney.com",
+      "date": "2026-12-18",
+      "source": "www.connectmoney.com",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOYkc2eC1xZFJPN2FxLVQ4ZzU0UXZ0YmpLZGdhaFlJOC00ejVETHcycGpCbno5eG5DOHZORFJpZmlXS2xJZDJ4bVhzSGozMzRJQXRmV015VUhod2t6UmRLV2RQRlVna1BWb1RzcEV1dWs1eFQyVlc2bTg5THRBUUxveTVhR093dFhicGc?oc=5",
+      "snippet": "People & Company News, Week of December 18, 2026 &nbsp;&nbsp; www.connectmoney.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0pMVzNjV1N1SzRrUi1XVEZsTmdlY2JYZmd5OFhUTUt6LTFXVFZCSjIzODUzQ3NjWFA1U2J1WEVhU3RZcTBDT0xwbTVtblhzbTBKbHJGWm1zVUJFb0VlODh0Rkx0LXdxb3V4MC1IX28xQWhhMFdKU3YxVGFHQ20yU2NMd3huQUNzSGNjZjhvMHRYdw?oc=5",
+      "type": "article",
+      "title": "FTC's $100M SHEIN Settlement Highlights Greenwashing Risks - Clark Hill",
+      "date": "2026-12-18",
+      "source": "Clark Hill",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0pMVzNjV1N1SzRrUi1XVEZsTmdlY2JYZmd5OFhUTUt6LTFXVFZCSjIzODUzQ3NjWFA1U2J1WEVhU3RZcTBDT0xwbTVtblhzbTBKbHJGWm1zVUJFb0VlODh0Rkx0LXdxb3V4MC1IX28xQWhhMFdKU3YxVGFHQ20yU2NMd3huQUNzSGNjZjhvMHRYdw?oc=5",
+      "snippet": "FTC's $100M SHEIN Settlement Highlights Greenwashing Risks &nbsp;&nbsp; Clark Hill"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzJONFNiNjZPRjBGdDFCVXA3ekVBQjdaY25fc0hkNWRIQUZBYXliWTg4OERKRy1USlp0VkNqbjlNeFB3Y3lYR0pvY3lOazVIQVZPSXpkNnNKNnlNSUNfdlJGdDFReVRUb01FWFpMdnpaUXlobmRGMS1meU9DMm4wNUdjNnlORG9Cd2lzXzZIcVp2WGNhVGEzNHEzdENnYWlnZkFoblpaTlR2THJRMnBPSVh3Tjk5Q2xjcXVRcHdldHRzZkxBZzVrVjRnNkZkM0NOanBnQUJCX3lWeFBoT2pFaGpSa3o1ZmZpODlzbk1yaEgyQ3pJYmc?oc=5",
       "type": "article",
@@ -119,6 +182,33 @@
       "source": "Quantisnow",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0toaHdXNG43di1SaWY1dVJvRnh4QUhzQjFzWGhEbExULThvMjFJWEFQMVZaeGVVbVpIT29zNzIzNjdfVDhheU5nYVhnLTdad1V5Z3FwMEpoQXlfOXgwMTI3ZXFIMEhXeTQ1NmI3bXBxQXJKTncwV3pNRUQzTnQ1Tkd6MWdFaF9HMThsR28yNHpNdWhocHZwby14d3NJRnlxNHc?oc=5",
       "snippet": "Intapp Celeste, the expert AI coworker for the business of the firm, now runs more than 140 use cases &nbsp;&nbsp; Quantisnow"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxQclAtb05ha2dvZmVvSzhZQV9TZDFuZnZmbG1hNGROM1FOLXdvM2FWVERQRUlDMzE2Nnhzd2JRWXdST2xpZ19RNVgtQTBQM1NNR3BXSGdYZDg0VVlPeDl5R1Frb0VWVTlhN3NJNnUzZ2lac0R6Z3V3eXF6bEs5Y3RtbUx4cmc5UQ?oc=5",
+      "type": "article",
+      "title": "Three Fights Over Litigation Funding Rules That Law Firm Investors Should Watch - JD Supra",
+      "date": "2026-12-17",
+      "source": "JD Supra",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQclAtb05ha2dvZmVvSzhZQV9TZDFuZnZmbG1hNGROM1FOLXdvM2FWVERQRUlDMzE2Nnhzd2JRWXdST2xpZ19RNVgtQTBQM1NNR3BXSGdYZDg0VVlPeDl5R1Frb0VWVTlhN3NJNnUzZ2lac0R6Z3V3eXF6bEs5Y3RtbUx4cmc5UQ?oc=5",
+      "snippet": "Three Fights Over Litigation Funding Rules That Law Firm Investors Should Watch &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmdzV1h3MmRWMXJLQXB6d2RYbXY4My15YWQ2NncxVmZWM3ktTS1naWN3aXBxWE1JRUpIRVc0b0plSEpjTDdoWG52Y3lVY255SG02eUM1RmRJN1pLbXI5Q1R3WlJ4WEJEWHlGemhNR3R6Q1BObFFPWHR1SW1LWXRQa2hPY0RyV0V30gGOAUFVX3lxTE1ZMkZycHhBWmkteEdwcnY0eHdKZ1htc0RyUEFFSGpKeGQ1UUJnWmhUMjRGeUFkNkQyVTVMX3pXcmo1cl9EcjQ0LU1WVnJBSEtGQzk2UlB3anJHSmJadHhPaVM4V2IwMnctaEdiYmpIQ2o1cGlXcFhPd21LSGVLTEs5dEVHenF1TWJQX3VobHc?oc=5",
+      "type": "article",
+      "title": "AI's Impact Across the Private Equity Deal Life Cycle - The National Law Review",
+      "date": "2026-12-17",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmdzV1h3MmRWMXJLQXB6d2RYbXY4My15YWQ2NncxVmZWM3ktTS1naWN3aXBxWE1JRUpIRVc0b0plSEpjTDdoWG52Y3lVY255SG02eUM1RmRJN1pLbXI5Q1R3WlJ4WEJEWHlGemhNR3R6Q1BObFFPWHR1SW1LWXRQa2hPY0RyV0V30gGOAUFVX3lxTE1ZMkZycHhBWmkteEdwcnY0eHdKZ1htc0RyUEFFSGpKeGQ1UUJnWmhUMjRGeUFkNkQyVTVMX3pXcmo1cl9EcjQ0LU1WVnJBSEtGQzk2UlB3anJHSmJadHhPaVM4V2IwMnctaEdiYmpIQ2o1cGlXcFhPd21LSGVLTEs5dEVHenF1TWJQX3VobHc?oc=5",
+      "snippet": "AI's Impact Across the Private Equity Deal Life Cycle &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ2R2ZmU4aDNqX3FwdjQ0Z0xjcDQ3R0drMGV5WU0tTmRia3B5U3NpTmR4MUZRaVJDWkZlOXR4NGpwVVpJWmptNlNKR1dYRHdna0N3RVdfdG5GbUZVS1llTkJrMVpWWVpXdGNLdjZlZEZsM1B1SzZYOWxHWjBGcm9GaDZXRjRWQUhHdWtzcDBtQjROck9fY1BIeXphRHBiNnpMVVYwZ3k4VHUyTnZqMmNFVHplbGxuLWRGQlJHMjV4ZDFFQjQtVGw4VU5STzZJdlJuLURTLUlXSDVCbXVKTVptUQ?oc=5",
+      "type": "article",
+      "title": "Ethical Consumerism: A New Driver Of M&A In The Beauty And Clothing Industries - Legal 500",
+      "date": "2026-12-17",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ2R2ZmU4aDNqX3FwdjQ0Z0xjcDQ3R0drMGV5WU0tTmRia3B5U3NpTmR4MUZRaVJDWkZlOXR4NGpwVVpJWmptNlNKR1dYRHdna0N3RVdfdG5GbUZVS1llTkJrMVpWWVpXdGNLdjZlZEZsM1B1SzZYOWxHWjBGcm9GaDZXRjRWQUhHdWtzcDBtQjROck9fY1BIeXphRHBiNnpMVVYwZ3k4VHUyTnZqMmNFVHplbGxuLWRGQlJHMjV4ZDFFQjQtVGw4VU5STzZJdlJuLURTLUlXSDVCbXVKTVptUQ?oc=5",
+      "snippet": "Ethical Consumerism: A New Driver Of M&A In The Beauty And Clothing Industries &nbsp;&nbsp; Legal 500"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0ZoemVWSGFWY0VoLUxwSXZiZGxpRmFKVUpoeThHVlpLM3NTR19CVUQ3N2dTMXlPTzNhcEZMcnVGMDBMUkR1d2p2cGxaWWtMZWkxRFRfV3AzUWxITWV6VTJqQXBfM3BOcWR0MmtPWklaUXNjYnNRNzd2RVBzcXlRRUxIWWNUMmxBakxTZDl0R0haVVFmNjEwc3hiUWd2NkxfeVRJOURRVkthQQ?oc=5",
@@ -1262,96 +1352,6 @@
       "source": "Legal 500",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEU5MXExUlBBWTJRUWxmeXJ3RjdZMC1OVDI0b0F6MWdNWF9UWENGaE5vN2tDNWVBcHNOcnJFZWpsdkM4WUI2bjZneDlzNnZaY0I4WWdYYmJDYlZIcTluQVhKMEhMbnlObHpON3p3Mk8wclExSFQ1Y3hibHlUdFFMRVNweE5JMkIxVnNQNUp4dmJ2dW9RVkZ3Yl8tNE5OS0FCTno1elRhSkZtRjcyc3ZxZjlxVUk?oc=5",
       "snippet": "Tata Sons IPO: Between A Rock And A Hard Place &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiVkFVX3lxTE04azdNUE1GLWM4dHNsZlpGOUZaaDlHdlZIcmJ4eFpaVmF5TlRoRm93cGdFb2t5YW5EWFJDcDRKVkszVTZnUTVPbmktSG02SVhGajVOdzlB?oc=5",
-      "type": "article",
-      "title": "Proposed U.S. curbs force rethink of China biotech deals - 朝日新聞",
-      "date": "2026-12-07",
-      "source": "朝日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04azdNUE1GLWM4dHNsZlpGOUZaaDlHdlZIcmJ4eFpaVmF5TlRoRm93cGdFb2t5YW5EWFJDcDRKVkszVTZnUTVPbmktSG02SVhGajVOdzlB?oc=5",
-      "snippet": "Proposed U.S. curbs force rethink of China biotech deals &nbsp;&nbsp; 朝日新聞"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVZiX3piaVJXbVdDXy1ET3JGdUJvTkRJdUNncHRObU8tZkpIQVM1ZU1lUWRqaWVOZ2NhWXUzOFJHZTdzTEJqVXA5RzV2UjZkLXJWTFhUVUFhN0pGVGVqd3A1bkJ2d0hGUGp4VmFVNTB1X0dYb3E4NFl2VjJHd3dUQUxKYUxORzVXdXpPMlN2SXRXTDFTZTUxeEdmMG5aWnpIWmlrem00d09zWGlVSEFFTWpyOHRHNzBma0ZndzJGT2NnemM?oc=5",
-      "type": "article",
-      "title": "Cohen & Co Expands to Ireland to Serve Asset Managers Globally - StreetInsider",
-      "date": "2026-12-07",
-      "source": "StreetInsider",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYVZiX3piaVJXbVdDXy1ET3JGdUJvTkRJdUNncHRObU8tZkpIQVM1ZU1lUWRqaWVOZ2NhWXUzOFJHZTdzTEJqVXA5RzV2UjZkLXJWTFhUVUFhN0pGVGVqd3A1bkJ2d0hGUGp4VmFVNTB1X0dYb3E4NFl2VjJHd3dUQUxKYUxORzVXdXpPMlN2SXRXTDFTZTUxeEdmMG5aWnpIWmlrem00d09zWGlVSEFFTWpyOHRHNzBma0ZndzJGT2NnemM?oc=5",
-      "snippet": "Cohen & Co Expands to Ireland to Serve Asset Managers Globally &nbsp;&nbsp; StreetInsider"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMie0FVX3lxTE9NaFY0VnV2dHgxRmlOZXptaTA4NUtQOWFqd1p5cUdkZWQ1ZV9EaVZfMlhhRXBiN2FURUpGNDdKVlhsaUtmanF2RFNONFdKdzVlMEtmLVhoU2lxY1htUW9fb0ZhT3U0eG1qMzZIZXdIOGIzZ2U2UUVFM1MzZw?oc=5",
-      "type": "article",
-      "title": "Hedge Fund Tax Planning: Key Strategies for 2026 and 2027 - EisnerAmper",
-      "date": "2026-12-07",
-      "source": "EisnerAmper",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NaFY0VnV2dHgxRmlOZXptaTA4NUtQOWFqd1p5cUdkZWQ1ZV9EaVZfMlhhRXBiN2FURUpGNDdKVlhsaUtmanF2RFNONFdKdzVlMEtmLVhoU2lxY1htUW9fb0ZhT3U0eG1qMzZIZXdIOGIzZ2U2UUVFM1MzZw?oc=5",
-      "snippet": "Hedge Fund Tax Planning: Key Strategies for 2026 and 2027 &nbsp;&nbsp; EisnerAmper"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTF6Q3Q5dVRKNDJZeTN2UDNYdGMxN084alhvQ0xaSEZlMVV3elhPenRXSVBoZ3ZJMjk3UDRTQkYxN2tSa3h0bkF0LU9odDBTdUdCTThWbGtqbm0wOGVJTzl2eGR1UXVIcS1jczB6b1l5NFExdDNjenBXcEJEdTBQTlI1cE1VY0FQQlo4ck5oZkJYVG5vbFlSTEc2UFVjb3NKc1Zfd25ZZ2RFanE5M2ZEaVV5dF81Q2Y5dnkzWG5iZ0UtQUhfODY1MHZvUVFyVk5EeUNV?oc=5",
-      "type": "article",
-      "title": "FDIC And CSBS Back Voluntary Standards For Bank Service Providers - Legal 500",
-      "date": "2026-12-07",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYTF6Q3Q5dVRKNDJZeTN2UDNYdGMxN084alhvQ0xaSEZlMVV3elhPenRXSVBoZ3ZJMjk3UDRTQkYxN2tSa3h0bkF0LU9odDBTdUdCTThWbGtqbm0wOGVJTzl2eGR1UXVIcS1jczB6b1l5NFExdDNjenBXcEJEdTBQTlI1cE1VY0FQQlo4ck5oZkJYVG5vbFlSTEc2UFVjb3NKc1Zfd25ZZ2RFanE5M2ZEaVV5dF81Q2Y5dnkzWG5iZ0UtQUhfODY1MHZvUVFyVk5EeUNV?oc=5",
-      "snippet": "FDIC And CSBS Back Voluntary Standards For Bank Service Providers &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikgFBVV95cUxQREJkWkpCSEVTRnE2dXJQSU93Z3JJUG1Pdl8tZF80Q0Y2blI3bkljSGl0cmVleXlLQ3NKWG9XYS1OejRKY3A3bW1PTGJhWXZDNEV2cHF6aDZLUW5acldkc21iMW1DZVZTWFlBZE1LMEx4NzZkZnBSQ2puXzBDbHpURFRFQ2RwdllVN3JHRVNWRENjQQ?oc=5",
-      "type": "article",
-      "title": "Repario to expand AI-enabled legal services - Rhode Island Lawyers Weekly",
-      "date": "2026-12-07",
-      "source": "Rhode Island Lawyers Weekly",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQREJkWkpCSEVTRnE2dXJQSU93Z3JJUG1Pdl8tZF80Q0Y2blI3bkljSGl0cmVleXlLQ3NKWG9XYS1OejRKY3A3bW1PTGJhWXZDNEV2cHF6aDZLUW5acldkc21iMW1DZVZTWFlBZE1LMEx4NzZkZnBSQ2puXzBDbHpURFRFQ2RwdllVN3JHRVNWRENjQQ?oc=5",
-      "snippet": "Repario to expand AI-enabled legal services &nbsp;&nbsp; Rhode Island Lawyers Weekly"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxQRF9tSmdrY3lHd3doUnVxdmZ5YnNhX0p1OGl5dGNENjlxSThQS095V3V4VTZwRGlXOTlISG5SdVpLTTA2eHlKRWJkSWpFcEZSTmFKQnRXSlpUcTF0X0JQdFd6RkNxUTJfVHVOM3lIbUtHX0Vzb2tIRi1YV0lqMVNrY0hCN3NlMTR5d2RlTkx6akV6RTBHTTBUWi1HUmJLdUR3emZGUXhIb1g0Z0pOQXctUzh6X1MzVzlEZFg4ZXpB?oc=5",
-      "type": "article",
-      "title": "Klik Solutions: From Managed IT Services to Strategic Technology Partnership - I95 Business",
-      "date": "2026-12-07",
-      "source": "I95 Business",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRF9tSmdrY3lHd3doUnVxdmZ5YnNhX0p1OGl5dGNENjlxSThQS095V3V4VTZwRGlXOTlISG5SdVpLTTA2eHlKRWJkSWpFcEZSTmFKQnRXSlpUcTF0X0JQdFd6RkNxUTJfVHVOM3lIbUtHX0Vzb2tIRi1YV0lqMVNrY0hCN3NlMTR5d2RlTkx6akV6RTBHTTBUWi1HUmJLdUR3emZGUXhIb1g0Z0pOQXctUzh6X1MzVzlEZFg4ZXpB?oc=5",
-      "snippet": "Klik Solutions: From Managed IT Services to Strategic Technology Partnership &nbsp;&nbsp; I95 Business"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmZLZHljTENMQlc2b29Ucm82aFJ5OXo5QjNQMlJfcE1UZjJhYnZyeDRKWUVETzdLbGxNWS1GTmkyVHhPcXk3WWE2WFpzOC1zMlJVQjFqdzV4aUJsZXRXeWlOcE5qOW5GV0RnQVlTNGVuWHhxQUdSZG1CdHFGZ1dvRmNRVFh6LVRJcEdhQmZUUGtNSXBITXfSAZsBQVVfeXFMTjdhY1JVaEhOYWp1em1aSXpuLTQ1cDJRbnV6Nm4teHY4Zm85S0M1UGJkd3JUUjFobUFFbTZQSU96dlRjOWlCY2NTMzVWQzFYMW5DTFJkbWdKYmlwNGF4bVF6OHdBRk9kb01XM3Rzb2dmbThvNGVjQWNFamVUcW9PMi05TWdCTFc2REl2cVJDM2dDLU1wd2lpS0RXTjQ?oc=5",
-      "type": "article",
-      "title": "Moving In-House? How to Leverage the Business Skills You Already Have - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTmZLZHljTENMQlc2b29Ucm82aFJ5OXo5QjNQMlJfcE1UZjJhYnZyeDRKWUVETzdLbGxNWS1GTmkyVHhPcXk3WWE2WFpzOC1zMlJVQjFqdzV4aUJsZXRXeWlOcE5qOW5GV0RnQVlTNGVuWHhxQUdSZG1CdHFGZ1dvRmNRVFh6LVRJcEdhQmZUUGtNSXBITXfSAZsBQVVfeXFMTjdhY1JVaEhOYWp1em1aSXpuLTQ1cDJRbnV6Nm4teHY4Zm85S0M1UGJkd3JUUjFobUFFbTZQSU96dlRjOWlCY2NTMzVWQzFYMW5DTFJkbWdKYmlwNGF4bVF6OHdBRk9kb01XM3Rzb2dmbThvNGVjQWNFamVUcW9PMi05TWdCTFc2REl2cVJDM2dDLU1wd2lpS0RXTjQ?oc=5",
-      "snippet": "Moving In-House? How to Leverage the Business Skills You Already Have &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUNsbmtJRnNteFVFVU53NHItN1djcVNSM3piMzRHZzROVm5aZnpXSmdXVXBia0U0SDNwZXJrRkdSdFVTWGZNZ0lfUEhYci1Xc0VwQTF5aExLeVZjRlExeksybUVfaXllVlFwU3dSOUdLenFYelFyeG5WdEdZTE1WQXlKcHNSMVVDeXZDR19VWE1ZMUpDWm1oTDQ0V19iOGJYanpVQUlBOVFnWlVUTGJj?oc=5",
-      "type": "article",
-      "title": "Marwood Group to Acquire Healthcare Advisory Firm Farragut Square Group - citybiz",
-      "date": "2026-12-07",
-      "source": "citybiz",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUNsbmtJRnNteFVFVU53NHItN1djcVNSM3piMzRHZzROVm5aZnpXSmdXVXBia0U0SDNwZXJrRkdSdFVTWGZNZ0lfUEhYci1Xc0VwQTF5aExLeVZjRlExeksybUVfaXllVlFwU3dSOUdLenFYelFyeG5WdEdZTE1WQXlKcHNSMVVDeXZDR19VWE1ZMUpDWm1oTDQ0V19iOGJYanpVQUlBOVFnWlVUTGJj?oc=5",
-      "snippet": "Marwood Group to Acquire Healthcare Advisory Firm Farragut Square Group &nbsp;&nbsp; citybiz"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxPd29rOHNpUTg4UTNEQlp3ZEZDVzdnVFdmYmVEUWtkUUZoV0VZbDZpcUNQbXNrY1QweWNZVERDNGxiaTJFRzAyZDZjQVdkczJLSzJQZkdZT3FUQm1zZXczc1RuT0hYdkJLQ3ZhTy03WmRvdkN4QzR6MEdWNHk0bkhDb0d6NERqbEIweExMX0pmNThreXBTQTkwcWZBUTM1M0hxYWVaVlVzakFhU2g0cUNiLXExQm1oOVk?oc=5",
-      "type": "article",
-      "title": "HE Promised More and Asked Readers to Standby; Now Here is \"The Rest of The Story\" - Hoosier Enquirer",
-      "date": "2026-12-07",
-      "source": "Hoosier Enquirer",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd29rOHNpUTg4UTNEQlp3ZEZDVzdnVFdmYmVEUWtkUUZoV0VZbDZpcUNQbXNrY1QweWNZVERDNGxiaTJFRzAyZDZjQVdkczJLSzJQZkdZT3FUQm1zZXczc1RuT0hYdkJLQ3ZhTy03WmRvdkN4QzR6MEdWNHk0bkhDb0d6NERqbEIweExMX0pmNThreXBTQTkwcWZBUTM1M0hxYWVaVlVzakFhU2g0cUNiLXExQm1oOVk?oc=5",
-      "snippet": "HE Promised More and Asked Readers to Standby; Now Here is \"The Rest of The Story\" &nbsp;&nbsp; Hoosier Enquirer"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWTUZkdlUyb2xsQjlyWGtzSUlZeFkyb0g5Y1BLOGpUSDcySVRaQTBOT2ZSdUFSamx3eHY1NVpJLXZYT3YtTUZhRkd6b0w0czlKUXV6cWF30gFoQVVfeXFMUElkd0RrYlNENVd3TDUxOGF4N1hWS3BHMDBnN3ZPR1FQR2JrNXptT3R2dmQ1TkJ6eV9hLS16R3IzbmhhQmhFZWtlajRjZXdQNkJQbldkcFkyRjBiY09RQmsxclRpYTZWbjA?oc=5",
-      "type": "article",
-      "title": "Awkward twist as red state AG's right-wing crusade collides with her own past - Raw Story",
-      "date": "2026-12-07",
-      "source": "Raw Story",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWTUZkdlUyb2xsQjlyWGtzSUlZeFkyb0g5Y1BLOGpUSDcySVRaQTBOT2ZSdUFSamx3eHY1NVpJLXZYT3YtTUZhRkd6b0w0czlKUXV6cWF30gFoQVVfeXFMUElkd0RrYlNENVd3TDUxOGF4N1hWS3BHMDBnN3ZPR1FQR2JrNXptT3R2dmQ1TkJ6eV9hLS16R3IzbmhhQmhFZWtlajRjZXdQNkJQbldkcFkyRjBiY09RQmsxclRpYTZWbjA?oc=5",
-      "snippet": "Awkward twist as red state AG's right-wing crusade collides with her own past &nbsp;&nbsp; Raw Story"
     }
   ]
 }
