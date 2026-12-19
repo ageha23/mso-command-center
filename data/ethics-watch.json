@@ -1,8 +1,35 @@
 {
-  "lastRun": "2026-12-18T16:38:53.207897+00:00",
+  "lastRun": "2026-12-19T15:43:40.232261+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
   "addedThisRun": 10,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXVDVEthdVI3T3ZuLVlmWDYzbWFWY0hNYTFTS2JvNkFZMDJPS04zYm1RQzd0NjhEQmlWOHUzTHRWODJoalgtX09Wcl9XaTg2c2RLdVpBY2YzZlMxZzV3aU1lTlhGbC0wMlhpYW52eDVYMU90eFkzczdzOUFMUmczcVp1N3czclItWHBFZHRZdmI1bktUT3FOQ01CTUp4ekZBWlF2Mm1oQUYzRHQ4a2fSAbMBQVVfeXFMT2N3dEhsb2FNUXVxU3ZSY3p0bW9mdi1lNl92Sy1tZGROZmhPSzRBWTYyN2Jfa010c2xUZXZnOGwxbFZqRDVJWm1aV2FhVkttblVrX0pQTUx2b0d2QmxIQVFWX0JYQzkyaEVqMDU2ZVJBbDliTDczSm5QQ2dTWFFOMHFOSGYydnR1N1BJcGRqQmhUM3RTODJCTGdxZXlfR3hvRE1fWFhiOVQtZWxaQ2VjbjQ1T2M?oc=5",
+      "type": "article",
+      "title": "China’s National Intellectual Property Administration Requests Leads for “Laziness, Negligence, and Buck-Passing in the Process of Providing Intellectual Property Government Services” - The National Law Review",
+      "date": "2026-12-19",
+      "source": "The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXVDVEthdVI3T3ZuLVlmWDYzbWFWY0hNYTFTS2JvNkFZMDJPS04zYm1RQzd0NjhEQmlWOHUzTHRWODJoalgtX09Wcl9XaTg2c2RLdVpBY2YzZlMxZzV3aU1lTlhGbC0wMlhpYW52eDVYMU90eFkzczdzOUFMUmczcVp1N3czclItWHBFZHRZdmI1bktUT3FOQ01CTUp4ekZBWlF2Mm1oQUYzRHQ4a2fSAbMBQVVfeXFMT2N3dEhsb2FNUXVxU3ZSY3p0bW9mdi1lNl92Sy1tZGROZmhPSzRBWTYyN2Jfa010c2xUZXZnOGwxbFZqRDVJWm1aV2FhVkttblVrX0pQTUx2b0d2QmxIQVFWX0JYQzkyaEVqMDU2ZVJBbDliTDczSm5QQ2dTWFFOMHFOSGYydnR1N1BJcGRqQmhUM3RTODJCTGdxZXlfR3hvRE1fWFhiOVQtZWxaQ2VjbjQ1T2M?oc=5",
+      "snippet": "China’s National Intellectual Property Administration Requests Leads for “Laziness, Negligence, and Buck-Passing in the Process of Providing Intellectual Property Government Services” &nbsp;&nbsp; The National Law Review"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiuwFBVV95cUxQem9zOHR2NGIwejFHY19HUm91REhibjBzQWcySjNLbk83TkZTOFRmVHBVY3Q3TkJ0VWwwX3oyNENNYkx2QlVoRTBGbDJtN1FwM0RHSkpZNlJJV2dXQUF5ZTRXUDM4U0pBUXNWQ3hGTlJzX1hVLXFHWkVIVklYZzdYaXRRSHA0eEY3djZKNXhPN3V4bjI0cUNPNXJMMVlRWjFZNTlPak1IWHVkTjVtNkxtdjZ2VWlWTktTUnNj0gFeQVVfeXFMTU1Nd3ZBTFVIQXdDdGlwLWlPZFREREstSnR5TGpXamdyeU9lS1BxZHVQVE1OY3RCbzJCRDg3cDRGakN2cW1ySkNWVDZWcS1jMTY5WDBMMEF6SENxM2t1Zw?oc=5",
+      "type": "article",
+      "title": "Exoneree's Attys Sue Conn. Office Over 'Lobbying' Fee Probe - Law360",
+      "date": "2026-12-19",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQem9zOHR2NGIwejFHY19HUm91REhibjBzQWcySjNLbk83TkZTOFRmVHBVY3Q3TkJ0VWwwX3oyNENNYkx2QlVoRTBGbDJtN1FwM0RHSkpZNlJJV2dXQUF5ZTRXUDM4U0pBUXNWQ3hGTlJzX1hVLXFHWkVIVklYZzdYaXRRSHA0eEY3djZKNXhPN3V4bjI0cUNPNXJMMVlRWjFZNTlPak1IWHVkTjVtNkxtdjZ2VWlWTktTUnNj0gFeQVVfeXFMTU1Nd3ZBTFVIQXdDdGlwLWlPZFREREstSnR5TGpXamdyeU9lS1BxZHVQVE1OY3RCbzJCRDg3cDRGakN2cW1ySkNWVDZWcS1jMTY5WDBMMEF6SENxM2t1Zw?oc=5",
+      "snippet": "Exoneree's Attys Sue Conn. Office Over 'Lobbying' Fee Probe &nbsp;&nbsp; Law360"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmZyV1dvSGUtVGphYVRhS1BHMm1jbE5INDBEWllHQkRJSGJTZmcyM244aGE4VFlwaE5YQXNHZjhwWkJfbDZ3UEJLc3hJZHFrbFVsc214WmFkZW15WmxqbkVnalg2MVhSTW94b0ZGX1RUMkJZQVBjZkJWN3BXZmhCdzJEZHREWGtQX0d6LVFB?oc=5",
+      "type": "article",
+      "title": "Westport Estate Planning Job Offers a Three-Year Path to Ownership - JDJournal.com",
+      "date": "2026-12-19",
+      "source": "JDJournal.com",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmZyV1dvSGUtVGphYVRhS1BHMm1jbE5INDBEWllHQkRJSGJTZmcyM244aGE4VFlwaE5YQXNHZjhwWkJfbDZ3UEJLc3hJZHFrbFVsc214WmFkZW15WmxqbkVnalg2MVhSTW94b0ZGX1RUMkJZQVBjZkJWN3BXZmhCdzJEZHREWGtQX0d6LVFB?oc=5",
+      "snippet": "Westport Estate Planning Job Offers a Three-Year Path to Ownership &nbsp;&nbsp; JDJournal.com"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTNsalF1THJKMHVUYXp4Q2pPYWVEc0RCODVLR0ZhMU9Xa1RDS1dnd1V3VU82Y0NablNrdEJ3b2hrYjVJcGhTZGs5UlI0WEF1SGRHamFyMTA2ZEhoSkU0MXhXYXIySDI3LU1MUkRaN2xGdkZyUG82ZnVhdU5GNG5IXzFJaHQtZW50ZEdmWkk0RVBzTXg0enZ2cFpTb3ZWMnBPMnhPQkJrMVplOGQtTGhETW9CTkNIYTNuWTU2VDUwYUc0dw?oc=5",
       "type": "article",
@@ -65,6 +92,60 @@
       "source": "Clark Hill",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT0pMVzNjV1N1SzRrUi1XVEZsTmdlY2JYZmd5OFhUTUt6LTFXVFZCSjIzODUzQ3NjWFA1U2J1WEVhU3RZcTBDT0xwbTVtblhzbTBKbHJGWm1zVUJFb0VlODh0Rkx0LXdxb3V4MC1IX28xQWhhMFdKU3YxVGFHQ20yU2NMd3huQUNzSGNjZjhvMHRYdw?oc=5",
       "snippet": "FTC's $100M SHEIN Settlement Highlights Greenwashing Risks &nbsp;&nbsp; Clark Hill"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS193bF9YLUlMQ01RMl81UmV2aXFTN2FybzA3bUVOSUhteUFQTWxEVEJsNUdTTWQ1TnM1c1BTS0pMb21jRFdiOWZ2cnlhaEdrSkxQRWVpb2tfbGEwSkU5RlJuN2pWanVfVTJHU1JKOVlZbFZ3RVQ1WV82Zl9taXZzbzAyOVoxSHN5OUdQMGZFVWpiMVpyeV9ha2hTQ1NqZTZOd0E1QUVRTjY3c1pfUUdhTEVUQkVCZDZYN2N6Ny1aLVFURkNQNER5QXZsZFBzcmdaLV9WUmk2dVRUekN2QTJibVhsLVlsdw?oc=5",
+      "type": "article",
+      "title": "Three Fights Over Litigation Funding Rules That Law Firm Investors Should Watch - Legal 500",
+      "date": "2026-12-18",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNS193bF9YLUlMQ01RMl81UmV2aXFTN2FybzA3bUVOSUhteUFQTWxEVEJsNUdTTWQ1TnM1c1BTS0pMb21jRFdiOWZ2cnlhaEdrSkxQRWVpb2tfbGEwSkU5RlJuN2pWanVfVTJHU1JKOVlZbFZ3RVQ1WV82Zl9taXZzbzAyOVoxSHN5OUdQMGZFVWpiMVpyeV9ha2hTQ1NqZTZOd0E1QUVRTjY3c1pfUUdhTEVUQkVCZDZYN2N6Ny1aLVFURkNQNER5QXZsZFBzcmdaLV9WUmk2dVRUekN2QTJibVhsLVlsdw?oc=5",
+      "snippet": "Three Fights Over Litigation Funding Rules That Law Firm Investors Should Watch &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ050a05FZkFEN3d3OXdXY3BXSkJjeGw0QVJoV3lCSTVVLWtFazF0Ny1QV0ZqSDh1QnJYS0w5a2h5aVV3TXNBeHdkRWEyWThXRWR2WEtfTlZvNjF5akNQSm9ZM2hLTjZobHBOOTEtckw2WjNEU0txdE82SU45eExHSk5JZWh5VHlCM2piNUpPbnE4aXpZSHMxTzFsWlNlUFot?oc=5",
+      "type": "article",
+      "title": "Sponsor-backed law firms: Is your D&O coverage keeping up? - PropertyCasualty360",
+      "date": "2026-12-18",
+      "source": "PropertyCasualty360",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZ050a05FZkFEN3d3OXdXY3BXSkJjeGw0QVJoV3lCSTVVLWtFazF0Ny1QV0ZqSDh1QnJYS0w5a2h5aVV3TXNBeHdkRWEyWThXRWR2WEtfTlZvNjF5akNQSm9ZM2hLTjZobHBOOTEtckw2WjNEU0txdE82SU45eExHSk5JZWh5VHlCM2piNUpPbnE4aXpZSHMxTzFsWlNlUFot?oc=5",
+      "snippet": "Sponsor-backed law firms: Is your D&O coverage keeping up? &nbsp;&nbsp; PropertyCasualty360"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mcy1HZHZwR3dvTnR6dC1wT2VnWXBQR1BBaDlOdkhxTVgyaWNTRzhOVEk0eFVUSko2cnNTeldkN2o0TG5tU0ZtYzk1RFdPZm9oQ1E4czQxWQ?oc=5",
+      "type": "article",
+      "title": "Lawyer Hourly Rates in 2026: What Attorneys Charge, From Small Firms to BigLaw - Legal Desire",
+      "date": "2026-12-18",
+      "source": "Legal Desire",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mcy1HZHZwR3dvTnR6dC1wT2VnWXBQR1BBaDlOdkhxTVgyaWNTRzhOVEk0eFVUSko2cnNTeldkN2o0TG5tU0ZtYzk1RFdPZm9oQ1E4czQxWQ?oc=5",
+      "snippet": "Lawyer Hourly Rates in 2026: What Attorneys Charge, From Small Firms to BigLaw &nbsp;&nbsp; Legal Desire"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DT0NnWENKaGtJbDN4TklnMWdlSDdoRE1xa1ppNExkZFNfV2x2dW1CeVZsZUNXbzRkenRBMkdjWlhqaUNUSDJqUUxTaC1RN3A3Vk40RWNUNEE?oc=5",
+      "type": "article",
+      "title": "The Pyramid Cracks - Hubbis",
+      "date": "2026-12-18",
+      "source": "Hubbis",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9DT0NnWENKaGtJbDN4TklnMWdlSDdoRE1xa1ppNExkZFNfV2x2dW1CeVZsZUNXbzRkenRBMkdjWlhqaUNUSDJqUUxTaC1RN3A3Vk40RWNUNEE?oc=5",
+      "snippet": "The Pyramid Cracks &nbsp;&nbsp; Hubbis"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTFdtMk9CTUxoOFY4bmdjTEJWVENkV1FFZDc4RkJPQWc4a0tCSHpWQnZuSTZLSHVkaFA1RTJYZ2lhNkxZU3hBRWtXaGhRaHExM3EtLS15bXlGSWxCdTdhMHRDSnZPMFBwZU82YmhmejRvbzBoNWR4amI5R2NQeDJiXzJlcEI2Smt3cVI1V0dlXzB4cXRuNFVCSHdCcW5XVmxYb1pUWWQ0dmtMNVEzSXdSVVVLLWxwWXVCdXJDb0xmdEJRbmxtbGJBNkMxaTFuOHZfV0VJeFNtSG1JN0U1aThQUEc5NTRkeEQ4SVp4UXNHVDIwLVE4Q3lfYURERkt6VFgzRGg1M284SGlKTU1VSW5oeGtscUFDSXVRRWo5cWhPVjQ0cVpjeGM2eTVmS05nNXlUZEtMNGFPTGtxWEJDYk8ycWN3?oc=5",
+      "type": "article",
+      "title": "Sixth Circuit Affirms District Court's Dismissal Of Putative Securities Class Action Against Car Insurance Company For Failure To State A Claim - Legal 500",
+      "date": "2026-12-18",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTFdtMk9CTUxoOFY4bmdjTEJWVENkV1FFZDc4RkJPQWc4a0tCSHpWQnZuSTZLSHVkaFA1RTJYZ2lhNkxZU3hBRWtXaGhRaHExM3EtLS15bXlGSWxCdTdhMHRDSnZPMFBwZU82YmhmejRvbzBoNWR4amI5R2NQeDJiXzJlcEI2Smt3cVI1V0dlXzB4cXRuNFVCSHdCcW5XVmxYb1pUWWQ0dmtMNVEzSXdSVVVLLWxwWXVCdXJDb0xmdEJRbmxtbGJBNkMxaTFuOHZfV0VJeFNtSG1JN0U1aThQUEc5NTRkeEQ4SVp4UXNHVDIwLVE4Q3lfYURERkt6VFgzRGg1M284SGlKTU1VSW5oeGtscUFDSXVRRWo5cWhPVjQ0cVpjeGM2eTVmS05nNXlUZEtMNGFPTGtxWEJDYk8ycWN3?oc=5",
+      "snippet": "Sixth Circuit Affirms District Court's Dismissal Of Putative Securities Class Action Against Car Insurance Company For Failure To State A Claim &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiigJBVV95cUxNTUtNRWN0Rzc4cmNnNTVBRlg1OEpYZjZ0ZU85UVpvWnBFWWFpUWFUQllxeGxzbUNPY3UzOVNHTUJxUnNOMVE3R3I5OE1ZaXFxVGgzekp0RHlyLU5BQXNWbE9ZYzVuTFl0dHFwSXJMaUNUR3pyeUJEZXdWMzRQOGM1bldCWmI5ZjhhSlc2YkVLWXdNOHJLTjVyVGNVbUZ4N3dfeUctUmxNRGhxajVkRGNxdWt0eWJpQ3pIWTU0WmthM2pkV3luQUgwTlNhYVZHM3JBZlpoYXl4bW9fdi1RR1pDRlBhdXh6U2NwdlZnRGE0dC1nMDNkTks4NU1LV2p3eEN6M2ZzblB2WnV3Zw?oc=5",
+      "type": "article",
+      "title": "Resolving Circuit Split, Supreme Court Rules That Dodd-Frank Does Not Protect Internal Whistle-Blowers - Legal 500",
+      "date": "2026-12-18",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTUtNRWN0Rzc4cmNnNTVBRlg1OEpYZjZ0ZU85UVpvWnBFWWFpUWFUQllxeGxzbUNPY3UzOVNHTUJxUnNOMVE3R3I5OE1ZaXFxVGgzekp0RHlyLU5BQXNWbE9ZYzVuTFl0dHFwSXJMaUNUR3pyeUJEZXdWMzRQOGM1bldCWmI5ZjhhSlc2YkVLWXdNOHJLTjVyVGNVbUZ4N3dfeUctUmxNRGhxajVkRGNxdWt0eWJpQ3pIWTU0WmthM2pkV3luQUgwTlNhYVZHM3JBZlpoYXl4bW9fdi1RR1pDRlBhdXh6U2NwdlZnRGE0dC1nMDNkTks4NU1LV2p3eEN6M2ZzblB2WnV3Zw?oc=5",
+      "snippet": "Resolving Circuit Split, Supreme Court Rules That Dodd-Frank Does Not Protect Internal Whistle-Blowers &nbsp;&nbsp; Legal 500"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzJONFNiNjZPRjBGdDFCVXA3ekVBQjdaY25fc0hkNWRIQUZBYXliWTg4OERKRy1USlp0VkNqbjlNeFB3Y3lYR0pvY3lOazVIQVZPSXpkNnNKNnlNSUNfdlJGdDFReVRUb01FWFpMdnpaUXlobmRGMS1meU9DMm4wNUdjNnlORG9Cd2lzXzZIcVp2WGNhVGEzNHEzdENnYWlnZkFoblpaTlR2THJRMnBPSVh3Tjk5Q2xjcXVRcHdldHRzZkxBZzVrVjRnNkZkM0NOanBnQUJCX3lWeFBoT2pFaGpSa3o1ZmZpODlzbk1yaEgyQ3pJYmc?oc=5",
@@ -506,6 +587,15 @@
       "source": "JD Supra",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWVWbHI3LVMyYmRJMVRvdGZySExfX1RnQ1F4Vk82SnN5RFdMSWFmcms4ZF9vVWhEd2xNMDBkUFdXTkNSVzhtQS1fQjFGeTJmamlXcUV0bV96anJNWlZYZURhV2JBVmJaNldRV0pxc1dkNC1FQ2xVelJMbkpnRmVVc19nNDlqQQ?oc=5",
       "snippet": "Dismissal With Prejudice in BPO Acne Product Class Action &nbsp;&nbsp; JD Supra"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxNMUowUjBmbVd1Y0VHOUI0TTc2anN5emhVdklLV09pVXRiZGVWYWxwMHpPMTBjNzNDSGpfNVNnX1JGeWdtYXBQeUZ4ZWE2NFpPbVpKclNGOWwwV09ra0FVdDlzR3Jyb1FRRTMtSkZkSGJkU3NOUzREcUJLUWpuQ0dDQnJJVzNhMHRwcjhvdnIxMG92ajF5VnBKVy1jS2NYZw?oc=5",
+      "type": "article",
+      "title": "Swain Law Firm Highlights Estate Planning and Succession Gaps Among Texas Business Owners - Yahoo Finance",
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUowUjBmbVd1Y0VHOUI0TTc2anN5emhVdklLV09pVXRiZGVWYWxwMHpPMTBjNzNDSGpfNVNnX1JGeWdtYXBQeUZ4ZWE2NFpPbVpKclNGOWwwV09ra0FVdDlzR3Jyb1FRRTMtSkZkSGJkU3NOUzREcUJLUWpuQ0dDQnJJVzNhMHRwcjhvdnIxMG92ajF5VnBKVy1jS2NYZw?oc=5",
+      "snippet": "Swain Law Firm Highlights Estate Planning and Succession Gaps Among Texas Business Owners &nbsp;&nbsp; Yahoo Finance"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
@@ -1262,96 +1352,6 @@
       "source": "Top Class Actions",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmRwbUlzUlZTSk90N044dHRNWDcwMGQ3S2ZMUmtSa0hNRVdGSXIxRVBvdDhjTEozT2ZBZGdzU19aTnZOa1B0VFJ6VW1Za3RzT2ZaRjdKWDItc3RNYkZTdXExa1BrSEZESEVwaGNZWjVnT240bUZlMDREbXlZNW5tSXVEWTNqMnB0V1RPMVRHNnF3QlFfQ1hHV0xGN0NheGRWUkV6enFiMFlRb3A4OGhuTWNDUDZXajZDY0tzMEY3UHhqTHdhYXpabkNuWjRRLS1Vb2hkTG8tR0dWOWQ2a0E?oc=5",
       "snippet": "$4.5M Retina Consultants of America data privacy class action settlement &nbsp;&nbsp; Top Class Actions"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEFBTE1iT2taTkdiNHB6enNMWXZNVUVGR0ZraFpOZWVkZTcwWlg0anVaWTMtYTRqQ0wxM2xlZGFIZ0VidUdUZVdfTFhWbTZYQU5nY2tnQVY2aXFQc3d6d25EY05ielREZGVsbGxEUGV1Y19VUVV5WC1IM25YSkRZWG1Kd1JOR0tRZGE2Njk4LTZSQXNQaElXSkhLRUMzWXNQaUcwb255ZW1uVVpvOXRhOVRKLVNFNnhNRzVGOGxR?oc=5",
-      "type": "article",
-      "title": "GuardianMD Acquires Catalyst Consulting to Expand Clinical Compliance Capabilities - citybiz",
-      "date": "2026-12-08",
-      "source": "citybiz",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSEFBTE1iT2taTkdiNHB6enNMWXZNVUVGR0ZraFpOZWVkZTcwWlg0anVaWTMtYTRqQ0wxM2xlZGFIZ0VidUdUZVdfTFhWbTZYQU5nY2tnQVY2aXFQc3d6d25EY05ielREZGVsbGxEUGV1Y19VUVV5WC1IM25YSkRZWG1Kd1JOR0tRZGE2Njk4LTZSQXNQaElXSkhLRUMzWXNQaUcwb255ZW1uVVpvOXRhOVRKLVNFNnhNRzVGOGxR?oc=5",
-      "snippet": "GuardianMD Acquires Catalyst Consulting to Expand Clinical Compliance Capabilities &nbsp;&nbsp; citybiz"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmV6YkZFNEVqbUdhdnV6cGI3S0FnU0RXa1RsT3RfdmNneFRTbmFlZmZpa1BEckJjWUxtVDFsWXJQd1pVc1E5WnF6a1UzNlZNOGJJb2YzeExOaktXdS1Vbjl6TWR1WllsenFTY2l6ZGNzckktVEhUWnVvR2lHQlM0YkJzSjREdmxCYVBKdjhNUy1UWG1GenB1a2hYOVN3bW0teGdXdVB5WHVrRXFLb1hKaDM3c3HSAboBQVVfeXFMTmZmX0ZQSjBZY1NwUnBVYW9OQ3NiWVV0ZEp4NVowcEZBNzUtZ1dJemlXYzl5cmFYQnBfTzNzNTlQaEJjdHhzb2VOR05MSWl0VEJFOVowWWRWOEVvbFdLUUc2NkF4NS1OTU14RlBDYWdSc19WVHVxX0RTcVg0ekZNdlBRWHp2bEx1M044Z2dULTRKWnFuTUltdmNlbGJHdm12TU13VnRJdDB2d0o2TzJOZjhqOUo3U0xuVkZn?oc=5",
-      "type": "article",
-      "title": "CMS Has Permissive Exclusion Delegation - What Providers Need to Know and What You Can Do Now - The National Law Review",
-      "date": "2026-12-08",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmV6YkZFNEVqbUdhdnV6cGI3S0FnU0RXa1RsT3RfdmNneFRTbmFlZmZpa1BEckJjWUxtVDFsWXJQd1pVc1E5WnF6a1UzNlZNOGJJb2YzeExOaktXdS1Vbjl6TWR1WllsenFTY2l6ZGNzckktVEhUWnVvR2lHQlM0YkJzSjREdmxCYVBKdjhNUy1UWG1GenB1a2hYOVN3bW0teGdXdVB5WHVrRXFLb1hKaDM3c3HSAboBQVVfeXFMTmZmX0ZQSjBZY1NwUnBVYW9OQ3NiWVV0ZEp4NVowcEZBNzUtZ1dJemlXYzl5cmFYQnBfTzNzNTlQaEJjdHhzb2VOR05MSWl0VEJFOVowWWRWOEVvbFdLUUc2NkF4NS1OTU14RlBDYWdSc19WVHVxX0RTcVg0ekZNdlBRWHp2bEx1M044Z2dULTRKWnFuTUltdmNlbGJHdm12TU13VnRJdDB2d0o2TzJOZjhqOUo3U0xuVkZn?oc=5",
-      "snippet": "CMS Has Permissive Exclusion Delegation - What Providers Need to Know and What You Can Do Now &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiekFVX3lxTFBoc1V3MVcwTllLQjNZLXJEUUhHNXJOYWp5Ujk2cEJobFk5TVRpM0RIeHdYbVdjcFNkdG5nWjQ0UUU4NEJOT2NfeUxnY2V3ODB5WkFpcDBPYnZUYkdMTVRWRzFQRE10VXlObXlQTTVROUJlMHQyM2lFeDRn0gF_QVVfeXFMT2FQNlNfaFB3bXg0aDlTT1l1T2JjUlVsTWxBYXFUNXRQVHRSNkJGRHFYSVRiMUlYRFNDcGJvaHBQM0hYUXMzdzh3amY0VnFmYkhRRkVYVlptZFNpSzlUOGY0b0Q1cGxUT1R4TjFHeTlaTV8wRFBGZTJDRFVoZDlISQ?oc=5",
-      "type": "article",
-      "title": "What Is a Law Firm MSO? A Plain-English Guide - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoc1V3MVcwTllLQjNZLXJEUUhHNXJOYWp5Ujk2cEJobFk5TVRpM0RIeHdYbVdjcFNkdG5nWjQ0UUU4NEJOT2NfeUxnY2V3ODB5WkFpcDBPYnZUYkdMTVRWRzFQRE10VXlObXlQTTVROUJlMHQyM2lFeDRn0gF_QVVfeXFMT2FQNlNfaFB3bXg0aDlTT1l1T2JjUlVsTWxBYXFUNXRQVHRSNkJGRHFYSVRiMUlYRFNDcGJvaHBQM0hYUXMzdzh3amY0VnFmYkhRRkVYVlptZFNpSzlUOGY0b0Q1cGxUT1R4TjFHeTlaTV8wRFBGZTJDRFVoZDlISQ?oc=5",
-      "snippet": "What Is a Law Firm MSO? A Plain-English Guide &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFV2eDdSLUdGQkktdmxjd0lfU2oxX09yeEZiSDFhWFhGX3BGU0loaGxVSGpBWkowRllqTlpmNklmbnBHaXd4STkyZkxwb3BWUEk1TlpVUEFmbHJfVVJGc2tsMWtKQUtJQTUzNFJncmZMV2JDOFZ1YndvVkd0M2NOcGk0QTFnSFdL0gGIAUFVX3lxTE9QVXZ4N1ItR0ZCSS12bGN3SV9TajFfT3J4RmJIMWFYWEZfcEZTSWhobFVIakFaSjBGWWpOWmY2SWZucEdpd3hJOTJmTHBvcFZQSTVOWlVQQWZscl9VUkZza2wxa0pBS0lBNTM0UmdyZkxXYkM4VnVid29WR3QzY05waTRBMWdIV0s?oc=5",
-      "type": "article",
-      "title": "M&A Deals Are Now Won and Lost Before the Lawyers Arrive - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUFV2eDdSLUdGQkktdmxjd0lfU2oxX09yeEZiSDFhWFhGX3BGU0loaGxVSGpBWkowRllqTlpmNklmbnBHaXd4STkyZkxwb3BWUEk1TlpVUEFmbHJfVVJGc2tsMWtKQUtJQTUzNFJncmZMV2JDOFZ1YndvVkd0M2NOcGk0QTFnSFdL0gGIAUFVX3lxTE9QVXZ4N1ItR0ZCSS12bGN3SV9TajFfT3J4RmJIMWFYWEZfcEZTSWhobFVIakFaSjBGWWpOWmY2SWZucEdpd3hJOTJmTHBvcFZQSTVOWlVQQWZscl9VUkZza2wxa0pBS0lBNTM0UmdyZkxXYkM4VnVid29WR3QzY05waTRBMWdIV0s?oc=5",
-      "snippet": "M&A Deals Are Now Won and Lost Before the Lawyers Arrive &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3NPUDNGaXJqeklKNXZrQXhXT2xNeUYtMVFZTHVVeGJvQ0JPWkJpVTA3b1ZiSXF5dzRFUmRoMUVnNWExYWdsNHVpSi02ZGhjOUFESUNCMTc5TUFqRjJPY214dmNOWm5oR3F6bTkwVlNLT0RzZEhCUi0zNUlRR2EtQWctMnVkbUpESC1TOHdVS2F1VjFCY1lVbFlpNzN0N2ctbTByb2FQVXFJNUkwUlk0RFpUbXlsLUk?oc=5",
-      "type": "article",
-      "title": "PTLO INVESTOR ALERT: Bronstein, Gewirtz and Grossman, LLC Announc - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU3NPUDNGaXJqeklKNXZrQXhXT2xNeUYtMVFZTHVVeGJvQ0JPWkJpVTA3b1ZiSXF5dzRFUmRoMUVnNWExYWdsNHVpSi02ZGhjOUFESUNCMTc5TUFqRjJPY214dmNOWm5oR3F6bTkwVlNLT0RzZEhCUi0zNUlRR2EtQWctMnVkbUpESC1TOHdVS2F1VjFCY1lVbFlpNzN0N2ctbTByb2FQVXFJNUkwUlk0RFpUbXlsLUk?oc=5",
-      "snippet": "PTLO INVESTOR ALERT: Bronstein, Gewirtz and Grossman, LLC Announc &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWdGNkY5c1Z4dFY2VXBnVDNMTTZaTERSYTFqcDBwWEJ0d0V6MWc5UGJQSDFKZGxBV20zMHZvSkk0TEExc2pXdFhaenRPNzdUVFhnckxpb3hqSzhqaWtfcnkza3FDZ1RKUUZ6ZnBmOHB3VUhfdlJlelBWYWhLNWZjc0E3ZDNOMlFoWkNCRkxjcERmWVdr0gGUAUFVX3lxTE91Z0Y2RjlzVnh0VjZVcGdUM0xNNlpMRFJhMWpwMHBYQnR3RXoxZzlQYlBIMUpkbEFXbTMwdm9KSTRMQTFzald0WFp6dE83N1RUWGdyTGlveGpLOGppa19yeTNrcUNnVEpRRnpmcGY4cHdVSF92UmV6UFZhaEs1ZmNzQTdkM04yUWhaQ0JGTGNwRGZZV2s?oc=5",
-      "type": "article",
-      "title": "QSBS, One Year Later- Expanded Tax Breaks Under New Law - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdWdGNkY5c1Z4dFY2VXBnVDNMTTZaTERSYTFqcDBwWEJ0d0V6MWc5UGJQSDFKZGxBV20zMHZvSkk0TEExc2pXdFhaenRPNzdUVFhnckxpb3hqSzhqaWtfcnkza3FDZ1RKUUZ6ZnBmOHB3VUhfdlJlelBWYWhLNWZjc0E3ZDNOMlFoWkNCRkxjcERmWVdr0gGUAUFVX3lxTE91Z0Y2RjlzVnh0VjZVcGdUM0xNNlpMRFJhMWpwMHBYQnR3RXoxZzlQYlBIMUpkbEFXbTMwdm9KSTRMQTFzald0WFp6dE83N1RUWGdyTGlveGpLOGppa19yeTNrcUNnVEpRRnpmcGY4cHdVSF92UmV6UFZhaEs1ZmNzQTdkM04yUWhaQ0JGTGNwRGZZV2s?oc=5",
-      "snippet": "QSBS, One Year Later- Expanded Tax Breaks Under New Law &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzRjbFhwOXFSSXI2cm10Zk9LZW5kZXJLMk1sVGtFZEtwOWNDVWphY01Ed1h4WXlfdjdUVVFRR0VlUzRLWTBMQUhobWttUWpVbUhiM2Y5NDUtZHRQN0F6V2VacUF5cG9ia1h5aUI5bHpvNWdjWWhKTy1QS1BMSHotV2JNZ0JuZXdTblHSAYoBQVVfeXFMT0c0Y2xYcDlxUklyNnJtdGZPS2VuZGVySzJNbFRrRWRLcDljQ1VqYWNNRHdYeFl5X3Y3VFVRUUdFZVM0S1kwTEFIaG1rbVFqVW1IYjNmOTQ1LWR0UDdBeldlWnFBeXBvYmtYeWlCOWx6bzVnY1loSk8tUEtQTEh6LVdiTWdCbmV3U25R?oc=5",
-      "type": "article",
-      "title": "BAAJA- Changes Made By the New Federal Permitting Law - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRzRjbFhwOXFSSXI2cm10Zk9LZW5kZXJLMk1sVGtFZEtwOWNDVWphY01Ed1h4WXlfdjdUVVFRR0VlUzRLWTBMQUhobWttUWpVbUhiM2Y5NDUtZHRQN0F6V2VacUF5cG9ia1h5aUI5bHpvNWdjWWhKTy1QS1BMSHotV2JNZ0JuZXdTblHSAYoBQVVfeXFMT0c0Y2xYcDlxUklyNnJtdGZPS2VuZGVySzJNbFRrRWRLcDljQ1VqYWNNRHdYeFl5X3Y3VFVRUUdFZVM0S1kwTEFIaG1rbVFqVW1IYjNmOTQ1LWR0UDdBeldlWnFBeXBvYmtYeWlCOWx6bzVnY1loSk8tUEtQTEh6LVdiTWdCbmV3U25R?oc=5",
-      "snippet": "BAAJA- Changes Made By the New Federal Permitting Law &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMif0FVX3lxTE9hUDZTX2hQd214NGg5U09ZdU9iY1JVbE1sQWFxVDV0UFR0UjZCRkRxWElUYjFJWERTQ3Bib2hwUDNIWFFzM3c4d2pmNFZxZmJIUUZFWFZabWRTaUs5VDhmNG9ENXBsVE9UeE4xR3k5Wk1fMERQRmUyQ0RVaGQ5SEnSAX9BVV95cUxPYVA2U19oUHdteDRoOVNPWXVPYmNSVWxNbEFhcVQ1dFBUdFI2QkZEcVhJVGIxSVhEU0NwYm9ocFAzSFhRczN3OHdqZjRWcWZiSFFGRVhWWm1kU2lLOVQ4ZjRvRDVwbFRPVHhOMUd5OVpNXzBEUEZlMkNEVWhkOUhJ?oc=5",
-      "type": "article",
-      "title": "What Is a Law Firm MSO? A Plain-English Guide - The National Law Review",
-      "date": "2026-12-07",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hUDZTX2hQd214NGg5U09ZdU9iY1JVbE1sQWFxVDV0UFR0UjZCRkRxWElUYjFJWERTQ3Bib2hwUDNIWFFzM3c4d2pmNFZxZmJIUUZFWFZabWRTaUs5VDhmNG9ENXBsVE9UeE4xR3k5Wk1fMERQRmUyQ0RVaGQ5SEnSAX9BVV95cUxPYVA2U19oUHdteDRoOVNPWXVPYmNSVWxNbEFhcVQ1dFBUdFI2QkZEcVhJVGIxSVhEU0NwYm9ocFAzSFhRczN3OHdqZjRWcWZiSFFGRVhWWm1kU2lLOVQ4ZjRvRDVwbFRPVHhOMUd5OVpNXzBEUEZlMkNEVWhkOUhJ?oc=5",
-      "snippet": "What Is a Law Firm MSO? A Plain-English Guide &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnNlcm5lb0daaEhDZmhVN1MtX0dOM3pGMVFBcGVYcXZzaktob0t4eUUyM1p3M09COFdQREJhNVdYamlzWl9KaUJKa1A3WnYzV3ZqSEx6NmhjWVRJQnNPOEgtczV0SUNoajVlNE1iclh0R2ZCN0ZDQmJFSHJLVWpFYndrdFQwQWFGQ2h5ZHlVZWQ?oc=5",
-      "type": "article",
-      "title": "Why Insurance Law Firms Chasing Private Capital Face Real Fr - ИФЗ РАН",
-      "date": "2026-12-07",
-      "source": "ИФЗ РАН",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTnNlcm5lb0daaEhDZmhVN1MtX0dOM3pGMVFBcGVYcXZzaktob0t4eUUyM1p3M09COFdQREJhNVdYamlzWl9KaUJKa1A3WnYzV3ZqSEx6NmhjWVRJQnNPOEgtczV0SUNoajVlNE1iclh0R2ZCN0ZDQmJFSHJLVWpFYndrdFQwQWFGQ2h5ZHlVZWQ?oc=5",
-      "snippet": "Why Insurance Law Firms Chasing Private Capital Face Real Fr &nbsp;&nbsp; ИФЗ РАН"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEU5MXExUlBBWTJRUWxmeXJ3RjdZMC1OVDI0b0F6MWdNWF9UWENGaE5vN2tDNWVBcHNOcnJFZWpsdkM4WUI2bjZneDlzNnZaY0I4WWdYYmJDYlZIcTluQVhKMEhMbnlObHpON3p3Mk8wclExSFQ1Y3hibHlUdFFMRVNweE5JMkIxVnNQNUp4dmJ2dW9RVkZ3Yl8tNE5OS0FCTno1elRhSkZtRjcyc3ZxZjlxVUk?oc=5",
-      "type": "article",
-      "title": "Tata Sons IPO: Between A Rock And A Hard Place - Legal 500",
-      "date": "2026-12-07",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZEU5MXExUlBBWTJRUWxmeXJ3RjdZMC1OVDI0b0F6MWdNWF9UWENGaE5vN2tDNWVBcHNOcnJFZWpsdkM4WUI2bjZneDlzNnZaY0I4WWdYYmJDYlZIcTluQVhKMEhMbnlObHpON3p3Mk8wclExSFQ1Y3hibHlUdFFMRVNweE5JMkIxVnNQNUp4dmJ2dW9RVkZ3Yl8tNE5OS0FCTno1elRhSkZtRjcyc3ZxZjlxVUk?oc=5",
-      "snippet": "Tata Sons IPO: Between A Rock And A Hard Place &nbsp;&nbsp; Legal 500"
     }
   ]
 }
