@@ -1,8 +1,35 @@
 {
-  "lastRun": "2026-12-19T15:43:40.232261+00:00",
+  "lastRun": "2026-12-20T15:58:33.909881+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 10,
+  "addedThisRun": 14,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijAJBVV95cUxPdEJIM2FMOGZwdzhHenZVSWRXNGdMS0ZCV2lyLWdOVTd4al9XUFNSTDhwVXhaVmY3VzlXa3h2eTVPLXhZdElTQnZ4aDFHVktMWmtFNXNBR0FPdVBBQ0NOVGZhZXNEUl9hTE1OelRRTXlsSDF2UldCRy1SWUFXdU5YT19WWFBXSHc1eDVjM1UwR2htX2dLakNTNUdqQVFuWjlmcXNQYjAzTkV2TjRmNjFwbmpwSXI5d244WmszYnFNcFpVT3RYVENROTltdU5lbTdJZjNlNDRMWlJaUFNrVnlFWGxOWkZzaUFiYUhONXNaLWlKV3VVMDlzR28yMWFtenA2VFM2ZGZfbnRnRjJG?oc=5",
+      "type": "article",
+      "title": "Global Immigration Partners PLLC Outlines L-1A Visa to EB-1C Green Card Pathway for International Business Owners in 2027 - StreetInsider",
+      "date": "2026-12-20",
+      "source": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdEJIM2FMOGZwdzhHenZVSWRXNGdMS0ZCV2lyLWdOVTd4al9XUFNSTDhwVXhaVmY3VzlXa3h2eTVPLXhZdElTQnZ4aDFHVktMWmtFNXNBR0FPdVBBQ0NOVGZhZXNEUl9hTE1OelRRTXlsSDF2UldCRy1SWUFXdU5YT19WWFBXSHc1eDVjM1UwR2htX2dLakNTNUdqQVFuWjlmcXNQYjAzTkV2TjRmNjFwbmpwSXI5d244WmszYnFNcFpVT3RYVENROTltdU5lbTdJZjNlNDRMWlJaUFNrVnlFWGxOWkZzaUFiYUhONXNaLWlKV3VVMDlzR28yMWFtenA2VFM2ZGZfbnRnRjJG?oc=5",
+      "snippet": "Global Immigration Partners PLLC Outlines L-1A Visa to EB-1C Green Card Pathway for International Business Owners in 2027 &nbsp;&nbsp; StreetInsider"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUXNkWDlyZmI5cHdiNnJVcnVCcXpJS0tSazV1c29TZ192Rll1SzFEbVU1dExxZU9KVGhHdFliMVZ2cXI5VFFQQl9xOFZVNnE2RHZ2SUhTUW83QXFnYm5zZFNzOW9JQUo1dzFYOFRrdzY0V3J2S1M2NjlRaTE1d1BpY1dCQnNnNk5vV0VPQXhmN2hqbDZUMUdhOTVzN0JuZ0RaTXoyNUFVWTU5dnBDT3d0SGVyVW83R096WjREbVBJT05jTUVhNnRLZUdOMm53NGV6SnZwTGw3ZWVDMHdUdnV5NUtB?oc=5",
+      "type": "article",
+      "title": "What a firm founded in 2027 should look like — starting from scratch - Law Society of Scotland",
+      "date": "2026-12-20",
+      "source": "Law Society of Scotland",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUXNkWDlyZmI5cHdiNnJVcnVCcXpJS0tSazV1c29TZ192Rll1SzFEbVU1dExxZU9KVGhHdFliMVZ2cXI5VFFQQl9xOFZVNnE2RHZ2SUhTUW83QXFnYm5zZFNzOW9JQUo1dzFYOFRrdzY0V3J2S1M2NjlRaTE1d1BpY1dCQnNnNk5vV0VPQXhmN2hqbDZUMUdhOTVzN0JuZ0RaTXoyNUFVWTU5dnBDT3d0SGVyVW83R096WjREbVBJT05jTUVhNnRLZUdOMm53NGV6SnZwTGw3ZWVDMHdUdnV5NUtB?oc=5",
+      "snippet": "What a firm founded in 2027 should look like — starting from scratch &nbsp;&nbsp; Law Society of Scotland"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1hHcUVVbVZBaDMwMEZYY2VVZElhQ3l2MS1UalFXaFF1QXZrVkQ2YjVPXzM4Z2RiWk5iRTRfUEhCbl9vdkZ0TVFZVHRNMnZ4T1F4RU9jazdobktMWW5wcmNjNlZoVnpnUngyaXV6UHNFZndnU2J3VU50SU1yYVBRaWhBUTdmOWdRUVMwVE1Zcy1NT3ZfT2cyNVVVaEo5aGxa?oc=5",
+      "type": "article",
+      "title": "Robert Elliott Freer, Jr. - Post and Courier",
+      "date": "2026-12-20",
+      "source": "Post and Courier",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1hHcUVVbVZBaDMwMEZYY2VVZElhQ3l2MS1UalFXaFF1QXZrVkQ2YjVPXzM4Z2RiWk5iRTRfUEhCbl9vdkZ0TVFZVHRNMnZ4T1F4RU9jazdobktMWW5wcmNjNlZoVnpnUngyaXV6UHNFZndnU2J3VU50SU1yYVBRaWhBUTdmOWdRUVMwVE1Zcy1NT3ZfT2cyNVVVaEo5aGxa?oc=5",
+      "snippet": "Robert Elliott Freer, Jr. &nbsp;&nbsp; Post and Courier"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxQWXVDVEthdVI3T3ZuLVlmWDYzbWFWY0hNYTFTS2JvNkFZMDJPS04zYm1RQzd0NjhEQmlWOHUzTHRWODJoalgtX09Wcl9XaTg2c2RLdVpBY2YzZlMxZzV3aU1lTlhGbC0wMlhpYW52eDVYMU90eFkzczdzOUFMUmczcVp1N3czclItWHBFZHRZdmI1bktUT3FOQ01CTUp4ekZBWlF2Mm1oQUYzRHQ4a2fSAbMBQVVfeXFMT2N3dEhsb2FNUXVxU3ZSY3p0bW9mdi1lNl92Sy1tZGROZmhPSzRBWTYyN2Jfa010c2xUZXZnOGwxbFZqRDVJWm1aV2FhVkttblVrX0pQTUx2b0d2QmxIQVFWX0JYQzkyaEVqMDU2ZVJBbDliTDczSm5QQ2dTWFFOMHFOSGYydnR1N1BJcGRqQmhUM3RTODJCTGdxZXlfR3hvRE1fWFhiOVQtZWxaQ2VjbjQ1T2M?oc=5",
       "type": "article",
@@ -29,6 +56,15 @@
       "source": "JDJournal.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYmZyV1dvSGUtVGphYVRhS1BHMm1jbE5INDBEWllHQkRJSGJTZmcyM244aGE4VFlwaE5YQXNHZjhwWkJfbDZ3UEJLc3hJZHFrbFVsc214WmFkZW15WmxqbkVnalg2MVhSTW94b0ZGX1RUMkJZQVBjZkJWN3BXZmhCdzJEZHREWGtQX0d6LVFB?oc=5",
       "snippet": "Westport Estate Planning Job Offers a Three-Year Path to Ownership &nbsp;&nbsp; JDJournal.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFJHcW5YeTVjekxhc3NBSk9rTUV6N2VZem9ZcWthTElhOWpHRmxJMWVNeE5zSG9uNXdtU0RpWXBIZzZYTE90OXBGN0JyNVlNSWJmNWtUUVFlZjVYaHQyTW1jekNsQTBySE94MXY1Z25PSjRGRDZtM1lGUTNESTNQOUxWc2FxTXVIdXdLRC0weGw1MXdwSVVETjZMQWNYVHEwLTcta9IBXkFVX3lxTE1NTXd2QUxVSEF3Q3RpcC1pT2RURERLLUp0eUxqV2pncnlPZUtQcWR1UFRNTmN0Qm8yQkQ4N3A0RmpDdnFtckpDVlQ2VnEtYzE2OVgwTDBBekhDcTNrdWc?oc=5",
+      "type": "article",
+      "title": "Exoneree's Attys Sue Conn. Office Over 'Lobbying' Fee Probe - Law360",
+      "date": "2026-12-19",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZFJHcW5YeTVjekxhc3NBSk9rTUV6N2VZem9ZcWthTElhOWpHRmxJMWVNeE5zSG9uNXdtU0RpWXBIZzZYTE90OXBGN0JyNVlNSWJmNWtUUVFlZjVYaHQyTW1jekNsQTBySE94MXY1Z25PSjRGRDZtM1lGUTNESTNQOUxWc2FxTXVIdXdLRC0weGw1MXdwSVVETjZMQWNYVHEwLTcta9IBXkFVX3lxTE1NTXd2QUxVSEF3Q3RpcC1pT2RURERLLUp0eUxqV2pncnlPZUtQcWR1UFRNTmN0Qm8yQkQ4N3A0RmpDdnFtckpDVlQ2VnEtYzE2OVgwTDBBekhDcTNrdWc?oc=5",
+      "snippet": "Exoneree's Attys Sue Conn. Office Over 'Lobbying' Fee Probe &nbsp;&nbsp; Law360"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTNsalF1THJKMHVUYXp4Q2pPYWVEc0RCODVLR0ZhMU9Xa1RDS1dnd1V3VU82Y0NablNrdEJ3b2hrYjVJcGhTZGs5UlI0WEF1SGRHamFyMTA2ZEhoSkU0MXhXYXIySDI3LU1MUkRaN2xGdkZyUG82ZnVhdU5GNG5IXzFJaHQtZW50ZEdmWkk0RVBzTXg0enZ2cFpTb3ZWMnBPMnhPQkJrMVplOGQtTGhETW9CTkNIYTNuWTU2VDUwYUc0dw?oc=5",
@@ -146,6 +182,24 @@
       "source": "Legal 500",
       "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTUtNRWN0Rzc4cmNnNTVBRlg1OEpYZjZ0ZU85UVpvWnBFWWFpUWFUQllxeGxzbUNPY3UzOVNHTUJxUnNOMVE3R3I5OE1ZaXFxVGgzekp0RHlyLU5BQXNWbE9ZYzVuTFl0dHFwSXJMaUNUR3pyeUJEZXdWMzRQOGM1bldCWmI5ZjhhSlc2YkVLWXdNOHJLTjVyVGNVbUZ4N3dfeUctUmxNRGhxajVkRGNxdWt0eWJpQ3pIWTU0WmthM2pkV3luQUgwTlNhYVZHM3JBZlpoYXl4bW9fdi1RR1pDRlBhdXh6U2NwdlZnRGE0dC1nMDNkTks4NU1LV2p3eEN6M2ZzblB2WnV3Zw?oc=5",
       "snippet": "Resolving Circuit Split, Supreme Court Rules That Dodd-Frank Does Not Protect Internal Whistle-Blowers &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ0FOWTY1bjFsMUdvNmVlMFZ1dnc2bHVtYldEQ3dpVVg5blpKNzctb3VWelBITlYwdjNZNi1UM19zZ1hGeVd3b3p1OXpKbzU4NEJwWk9HdVZVWkQ4bWdPalU4OENXRVlJcVhwU2w3XzJabms4UVFCNDU4Yy1NdlNDWTZwT3d1WU1wXzBndFJrZFAtZk52VVFBNlBlVWpLdnYtelhPY1NrRlVBMGg1cTRCS1NBRjJNZVlIV0ZfREgyWUhsTWlQNF9FYTVQcVVnSXlwMVBNbEdKS2NYNUpIbkpnNHRkU2I4aTdJ?oc=5",
+      "type": "article",
+      "title": "SEC Settles Charges Against Broker-Dealer For Customer Protection Violations - Legal 500",
+      "date": "2026-12-18",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNQ0FOWTY1bjFsMUdvNmVlMFZ1dnc2bHVtYldEQ3dpVVg5blpKNzctb3VWelBITlYwdjNZNi1UM19zZ1hGeVd3b3p1OXpKbzU4NEJwWk9HdVZVWkQ4bWdPalU4OENXRVlJcVhwU2w3XzJabms4UVFCNDU4Yy1NdlNDWTZwT3d1WU1wXzBndFJrZFAtZk52VVFBNlBlVWpLdnYtelhPY1NrRlVBMGg1cTRCS1NBRjJNZVlIV0ZfREgyWUhsTWlQNF9FYTVQcVVnSXlwMVBNbEdKS2NYNUpIbkpnNHRkU2I4aTdJ?oc=5",
+      "snippet": "SEC Settles Charges Against Broker-Dealer For Customer Protection Violations &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMikAJBVV95cUxQcC03Y21xbzg0dEJEeVMtc2R0VHZKRHMyZmlGWjJmTWRnTFh5Tlo3UEFJUXl1dFR3NzNLOE42eE02a3dCUFQ3TGZaZFhFRHloU1g1aXZpY2ZBYnc1VHA1Z2g1Q3Rnbk8tUVZRZ3RnQlFFOVdJU3hPWlhxeHJET2M4U0YzYUtYNzd0cUVKU2Y5bU1vNFV0Smk4WEFYSHY1VU51czRsT2o0Zy02MTZCaHZlTnRBblhzU1JjOGJZZEJLWmpfdklsc1QzTDQ5NjVUd3FzbFZ4YXJaWkZXRHQ5NHZJSmhzY2xwV2NSODQyOTFCTTJmRXV1SFZqekxadW1tRk1MRnhQNDdkZ2FfTW9lM3dKZA?oc=5",
+      "type": "article",
+      "title": "New York Stock Exchange (\"NYSE\") Proposes Changes To Rules On Notifications Of Material News And Trading Halts - Legal 500",
+      "date": "2026-12-18",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcC03Y21xbzg0dEJEeVMtc2R0VHZKRHMyZmlGWjJmTWRnTFh5Tlo3UEFJUXl1dFR3NzNLOE42eE02a3dCUFQ3TGZaZFhFRHloU1g1aXZpY2ZBYnc1VHA1Z2g1Q3Rnbk8tUVZRZ3RnQlFFOVdJU3hPWlhxeHJET2M4U0YzYUtYNzd0cUVKU2Y5bU1vNFV0Smk4WEFYSHY1VU51czRsT2o0Zy02MTZCaHZlTnRBblhzU1JjOGJZZEJLWmpfdklsc1QzTDQ5NjVUd3FzbFZ4YXJaWkZXRHQ5NHZJSmhzY2xwV2NSODQyOTFCTTJmRXV1SFZqekxadW1tRk1MRnhQNDdkZ2FfTW9lM3dKZA?oc=5",
+      "snippet": "New York Stock Exchange (\"NYSE\") Proposes Changes To Rules On Notifications Of Material News And Trading Halts &nbsp;&nbsp; Legal 500"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi9gFBVV95cUxPXzJONFNiNjZPRjBGdDFCVXA3ekVBQjdaY25fc0hkNWRIQUZBYXliWTg4OERKRy1USlp0VkNqbjlNeFB3Y3lYR0pvY3lOazVIQVZPSXpkNnNKNnlNSUNfdlJGdDFReVRUb01FWFpMdnpaUXlobmRGMS1meU9DMm4wNUdjNnlORG9Cd2lzXzZIcVp2WGNhVGEzNHEzdENnYWlnZkFoblpaTlR2THJRMnBPSVh3Tjk5Q2xjcXVRcHdldHRzZkxBZzVrVjRnNkZkM0NOanBnQUJCX3lWeFBoT2pFaGpSa3o1ZmZpODlzbk1yaEgyQ3pJYmc?oc=5",
@@ -292,6 +346,60 @@
       "snippet": "Ethical Consumerism: A New Driver Of M&A In The Beauty And Clothing Industries &nbsp;&nbsp; Legal 500"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeEsxY09FcFVLWmVSd2FuSVRLSnctbVh2YWl2Z1ExYlc2TU9MRjM5WXpWelBDcUN2SmNMbC00ejNNN3VtZ0ZJNV82cmYydm9iUzBFZDctRlhuclNZdUUteGRvRUFTNU5RcTM2aDNBMWdXX0tBdDN6bk93aHVrQ1Y3RTZyNFo2ejdaMmdEWkVDdXpzcm41UlRFTzZKOGdJb1JySXdodTk0bE16c3d2MU9wUzVPd2h1bVJmMVktaGlYdUc4QlNRd1ZjNzhwTUVxWkJzM3BPSzVFYms?oc=5",
+      "type": "article",
+      "title": "Multi-Firm Statement In Response To 1940 Act Suits Against SPACs - Legal 500",
+      "date": "2026-12-17",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeEsxY09FcFVLWmVSd2FuSVRLSnctbVh2YWl2Z1ExYlc2TU9MRjM5WXpWelBDcUN2SmNMbC00ejNNN3VtZ0ZJNV82cmYydm9iUzBFZDctRlhuclNZdUUteGRvRUFTNU5RcTM2aDNBMWdXX0tBdDN6bk93aHVrQ1Y3RTZyNFo2ejdaMmdEWkVDdXpzcm41UlRFTzZKOGdJb1JySXdodTk0bE16c3d2MU9wUzVPd2h1bVJmMVktaGlYdUc4QlNRd1ZjNzhwTUVxWkJzM3BPSzVFYms?oc=5",
+      "snippet": "Multi-Firm Statement In Response To 1940 Act Suits Against SPACs &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekRoaURhVnNEVHotekpDcjd4Q25FZTlyWktyUG9tSkNyeU81MXdscnE0Tnp0Z19kUXZsV2lUbDZXR1EtWDNtVURKb1A0NFRYNi1seXIxcnJiRHlyX0tKLTR5a2IyQ253SWJnN3h1UmlFN3VHeVVIdkFnVlNFUXFWbEtOZmFZQTNQbzJV?oc=5",
+      "type": "article",
+      "title": "Kramer Partners Joins Green & Spiegel, Expanding Immigration Law Services in the Southeast - Lexology",
+      "date": "2026-12-17",
+      "source": "Lexology",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekRoaURhVnNEVHotekpDcjd4Q25FZTlyWktyUG9tSkNyeU81MXdscnE0Tnp0Z19kUXZsV2lUbDZXR1EtWDNtVURKb1A0NFRYNi1seXIxcnJiRHlyX0tKLTR5a2IyQ253SWJnN3h1UmlFN3VHeVVIdkFnVlNFUXFWbEtOZmFZQTNQbzJV?oc=5",
+      "snippet": "Kramer Partners Joins Green & Spiegel, Expanding Immigration Law Services in the Southeast &nbsp;&nbsp; Lexology"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiogJBVV95cUxPb2pwLUFaWVdJdVBydXk2b1ZWMmFsN1JnRjJ4V25YLVVyQU43XzczaWxvRmF1a3lfWFotbHRwOFpPYU1VZHhoQXc2T0tSdUcxdkg3dDFoazBscUtLa0JHVDBWazBYd3BZMWtBWGg4VnNjT1pnMVVGMnJmUG1sc2tJSGxoN200T2YzOGJIc0hrMHYwVFhCYU9DaVpJT1JZeUdGQklOXy1PbHB0T0xkRmN3QUlFQzBsN2xIeHVYNXNZZmNTcTRxX0NLU1QyLWplSk9ITWU0Zm9HanBMZkJwYk5JclpGMG41ZU1CWGlkSDR1ZFhScXBhRW1WVnVHd3k0eTVSVFV5aHpIQ3lRdFIwV2FmSkN5Yks3WHhvTUNGbHl5Q1NnZw?oc=5",
+      "type": "article",
+      "title": "Healthcare M&A: Top 12 Considerations For Physicians Negotiating The Sale Of Their Practice To Private Equity - Legal 500",
+      "date": "2026-12-17",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPb2pwLUFaWVdJdVBydXk2b1ZWMmFsN1JnRjJ4V25YLVVyQU43XzczaWxvRmF1a3lfWFotbHRwOFpPYU1VZHhoQXc2T0tSdUcxdkg3dDFoazBscUtLa0JHVDBWazBYd3BZMWtBWGg4VnNjT1pnMVVGMnJmUG1sc2tJSGxoN200T2YzOGJIc0hrMHYwVFhCYU9DaVpJT1JZeUdGQklOXy1PbHB0T0xkRmN3QUlFQzBsN2xIeHVYNXNZZmNTcTRxX0NLU1QyLWplSk9ITWU0Zm9HanBMZkJwYk5JclpGMG41ZU1CWGlkSDR1ZFhScXBhRW1WVnVHd3k0eTVSVFV5aHpIQ3lRdFIwV2FmSkN5Yks3WHhvTUNGbHl5Q1NnZw?oc=5",
+      "snippet": "Healthcare M&A: Top 12 Considerations For Physicians Negotiating The Sale Of Their Practice To Private Equity &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEc2OGxjb1JmaldBN3I3VHl2SmhSX2wtNnlOZTQyUVZkZGpPQ3JQaEN6M2hzVWxqc1AxbzFzTTN2eG1BYl9wMmJMT3hqVHVQTlFqT3V4M0ZNWmdHOFEwaE1kTG43cm05U1FvbHlXc1hVd2duSHhQUVh6cE15bmg2QlB4c2pZRVAxMU5kTGlKTEdBS3hNWGt6dEFucFF3ZGI0eHJn?oc=5",
+      "type": "article",
+      "title": "NY Lawmakers Should Rethink Attorney Fee Law, Top Judge Says (2) - Bloomberg Law News",
+      "date": "2026-12-17",
+      "source": "Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEc2OGxjb1JmaldBN3I3VHl2SmhSX2wtNnlOZTQyUVZkZGpPQ3JQaEN6M2hzVWxqc1AxbzFzTTN2eG1BYl9wMmJMT3hqVHVQTlFqT3V4M0ZNWmdHOFEwaE1kTG43cm05U1FvbHlXc1hVd2duSHhQUVh6cE15bmg2QlB4c2pZRVAxMU5kTGlKTEdBS3hNWGt6dEFucFF3ZGI0eHJn?oc=5",
+      "snippet": "NY Lawmakers Should Rethink Attorney Fee Law, Top Judge Says (2) &nbsp;&nbsp; Bloomberg Law News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxObmhvNDZ4VnRiRHRiZ0ZXblhtRkxxVzhwLTRZRHg1RF9NQ2kxVk1EYkNjX1dISHhqcGFENVNhSUFBa1YyRW1LWVYwNlZMdks5b3dQc1BoTVpJSXBGYm5JWDhTSF9NTlpHeHB0b0ZOdlBsNERPQTgxX2t2enJCYkJ1S29mbVR6ZDhhY25SSF93THlrcXFDTkRiVVFSbDdKQk0yeEtnVk4ySzR0TUFZYlplQ1RfVU8xbFFqa0JoTTVvM0RtR3I3aHRkbzQwMW0yZXN0ekt0WlBQaEpINEZoZnp1VkM5WDQydw?oc=5",
+      "type": "article",
+      "title": "Keeping power in check — Judicial review, parliamentary sovereignty and the rule of law in the UK - Law Society of Scotland",
+      "date": "2026-12-17",
+      "source": "Law Society of Scotland",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObmhvNDZ4VnRiRHRiZ0ZXblhtRkxxVzhwLTRZRHg1RF9NQ2kxVk1EYkNjX1dISHhqcGFENVNhSUFBa1YyRW1LWVYwNlZMdks5b3dQc1BoTVpJSXBGYm5JWDhTSF9NTlpHeHB0b0ZOdlBsNERPQTgxX2t2enJCYkJ1S29mbVR6ZDhhY25SSF93THlrcXFDTkRiVVFSbDdKQk0yeEtnVk4ySzR0TUFZYlplQ1RfVU8xbFFqa0JoTTVvM0RtR3I3aHRkbzQwMW0yZXN0ekt0WlBQaEpINEZoZnp1VkM5WDQydw?oc=5",
+      "snippet": "Keeping power in check — Judicial review, parliamentary sovereignty and the rule of law in the UK &nbsp;&nbsp; Law Society of Scotland"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUthdDNmTExudk93Z2J5NlotbkR5aktRREJVZm52T2xIa3NwWENiR1l4YS1TSDVJRTBsNFdUY1pPMkdDT1ktcHAzR0dNdG9YX2w1a3RlNldMR0cyRUpURldxcTc5OHlmazcyejBUTHEzY3M0YmRGQ0Q1LW96NGtzdlhfYlBtYzhJamN3R0RQLTRXZHQzZGJsMUpZTVlua1Z3WEhENC0xUHEzUC1VOVItMGUwT2pkX0dOVGdFaQ?oc=5",
+      "type": "article",
+      "title": "Ethics Corner: When Conflicts Rules Conflict - Legal 500",
+      "date": "2026-12-17",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUthdDNmTExudk93Z2J5NlotbkR5aktRREJVZm52T2xIa3NwWENiR1l4YS1TSDVJRTBsNFdUY1pPMkdDT1ktcHAzR0dNdG9YX2w1a3RlNldMR0cyRUpURldxcTc5OHlmazcyejBUTHEzY3M0YmRGQ0Q1LW96NGtzdlhfYlBtYzhJamN3R0RQLTRXZHQzZGJsMUpZTVlua1Z3WEhENC0xUHEzUC1VOVItMGUwT2pkX0dOVGdFaQ?oc=5",
+      "snippet": "Ethics Corner: When Conflicts Rules Conflict &nbsp;&nbsp; Legal 500"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0ZoemVWSGFWY0VoLUxwSXZiZGxpRmFKVUpoeThHVlpLM3NTR19CVUQ3N2dTMXlPTzNhcEZMcnVGMDBMUkR1d2p2cGxaWWtMZWkxRFRfV3AzUWxITWV6VTJqQXBfM3BOcWR0MmtPWklaUXNjYnNRNzd2RVBzcXlRRUxIWWNUMmxBakxTZDl0R0haVVFmNjEwc3hiUWd2NkxfeVRJOURRVkthQQ?oc=5",
       "type": "article",
       "title": "HILL FARRER & BURRILL ELEVATES TONY TOOTELL AND CHASE BAKALY TO PARTNER - The National Law Review",
@@ -398,6 +506,24 @@
       "source": "ICAEW.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTdfMXNGSDRvczljTzZXWWZqU1dCS2gydW1SMElFc3Vsa2d6THlTTW1ucTlTc1c2Ym9TVC16VVJ4ZmlubjRUMVNjcHptY2FxNGl0Njc3WEZaMnJZRC1kTWE3dUdqQWtoRG54WVluTWJTMmNZLWxxdnhPWkdhQlhwZnRCMHRuZHM4Uk1yRHZYTWc2QlIxNTNXZmRzUGZBN2tFcl9tRExIQ1MwdlJWcWNRTldhbHJLdHpfZ2Q2UVZ3dk90WDZ3TFhDWURSWXVBdFJZR2l4ejlB?oc=5",
       "snippet": "10 questions for auditors to ask about their quality management systems &nbsp;&nbsp; ICAEW.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZy1laFdvcHQ2bWZvc0hLYVFvX0tRbTQ2QmstYUdZczExOWZwY0MtWWpkMlotUFVLU3A3eGJkVmJBYkQ5eENXNXA2WU43aUp6ZUJFTG5mM3B4SzFRN01xZnM0bG5pNXJGb09MTWFyN1VVMEY1VThuNG14dnh6X01aQkp6R3JMWlh4Vmd0dUxXUnFaUF8tQ2ltTVlyRnJoNWZIcGJQLU5zdnRLTlQwNWkyRGxzeVpsWkNnazRvbHJuU2s?oc=5",
+      "type": "article",
+      "title": "Why Miami's Tech Scene Has Room To Run In 2022 - Legal 500",
+      "date": "2026-12-16",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZy1laFdvcHQ2bWZvc0hLYVFvX0tRbTQ2QmstYUdZczExOWZwY0MtWWpkMlotUFVLU3A3eGJkVmJBYkQ5eENXNXA2WU43aUp6ZUJFTG5mM3B4SzFRN01xZnM0bG5pNXJGb09MTWFyN1VVMEY1VThuNG14dnh6X01aQkp6R3JMWlh4Vmd0dUxXUnFaUF8tQ2ltTVlyRnJoNWZIcGJQLU5zdnRLTlQwNWkyRGxzeVpsWkNnazRvbHJuU2s?oc=5",
+      "snippet": "Why Miami's Tech Scene Has Room To Run In 2022 &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmRnWW5sSTZTUExLQThGVHJqNHFOMV9CdHhQbUVFV2t6Z0JkQTZUQV90Rm5pcmRTSTBod3lOcFcxUmxyUHVhby16cEJZb050NnNxTk1XWG11WFlTLUxmS2NQOWhLRlBFWDRWeWs4clJ4RldZWnp1eExEdkdralE4RmpJRElPVHIzTGlKVVVURHVqbGlNTEZtZFBRNEh2X2V30gFWQVVfeXFMTml1Ync5WjFiRjhMbzJ3OVkwZ2ZIX1IzQVU4ZDJGYlJteEpsaHlxMFpuR1NUc29STEJMMjFBRnd4M0x6d3MzNUs1dndLdjV6eUR2c1BUbVE?oc=5",
+      "type": "article",
+      "title": "Texas Fed. Judge May Be Impeached For Abandoning Cases - Law360",
+      "date": "2026-12-16",
+      "source": "Law360",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmRnWW5sSTZTUExLQThGVHJqNHFOMV9CdHhQbUVFV2t6Z0JkQTZUQV90Rm5pcmRTSTBod3lOcFcxUmxyUHVhby16cEJZb050NnNxTk1XWG11WFlTLUxmS2NQOWhLRlBFWDRWeWs4clJ4RldZWnp1eExEdkdralE4RmpJRElPVHIzTGlKVVVURHVqbGlNTEZtZFBRNEh2X2V30gFWQVVfeXFMTml1Ync5WjFiRjhMbzJ3OVkwZ2ZIX1IzQVU4ZDJGYlJteEpsaHlxMFpuR1NUc29STEJMMjFBRnd4M0x6d3MzNUs1dndLdjV6eUR2c1BUbVE?oc=5",
+      "snippet": "Texas Fed. Judge May Be Impeached For Abandoning Cases &nbsp;&nbsp; Law360"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmY5V1dJdllJaEQtLUM3bEg4NTgwamtVSU0tVDJBbHFKSlRwd1dqaGN2bTJ4OGRPaFBkRmd3bGEwN3F0NlZTc3ZWTl80SWNnR094ZmI1RTZuU1I4RHBfTTV4bUN1YnF2QlpBWWVoRVZJb0lBQ0QxakFuTzMxWFdyU2dMVHF5YzdVS2NWNmNkOXMtbGZBcTk5WVgxN1haNldNYl9CNUV2MmJ3OVNnSnJITVRSeGw4MXRuRUdia2J5Y212OU5WV0xPWFVLWVZJZGhOaG5iUGJucFl6Q05ZZkpxUzU0TDZDSVYtQ3RxZ21tN1RlVXhh?oc=5",
@@ -1226,132 +1352,6 @@
       "source": "150sec",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT2dyX19OZDhZbmhmRGgwTE03Yzg1aF9qUWplMmJFRnBaaDlfaTFvVlpOU1Y0ZzlTQ0ZRdExoNnRfX2cyQkJ5eTE3Sll4S0RKVjlLNjNOdjBhWkZtZlFLbVphSHdvb3lNX3dVME41MEtLRWlCbUg3aUpaWVdMZ1RZcnVjV20wUF9vOERaOHE5X2UwNHdMRzdUVWgybXpYdDAtTjhXaXhSNFpESGM?oc=5",
       "snippet": "Upfirst brings 24/7 AI receptionist services to Florida lawyers through new Bar program &nbsp;&nbsp; 150sec"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT1hRWEJSOFEtWVZER3dEZEpVLTczYkJjWGNqOVlIMWtaaF94RlVSUVQ5VEs3T1Q5dTRvRjNWZzZPZTF2Ry1YVmxVMThpYWFaWXJBNGlRVGRDM2d0cmVVa0RqWHJyemlPRnpMLVJtczFDcm5sZEg2SUw0T1hUckg3TWFLZ1RzNHZ4dnZDRnVnbUlqaEdmeThUemtleXpjMUtDSFZySmdIN2xQUDJhVm0tS0F5WlZLTzRUYU9wQ2lHbGIxaG5rVFZKeENBSFlTQy1KX1lBZEtiODBaX0UySzJzSC1FVWF5akJtcXhMTmhHakFGNXM?oc=5",
-      "type": "article",
-      "title": "Deloitte study: nearly half of companies in Romania consider interpreting legislation the main challenge in preparing for the new pay transparency requirements - Deloitte",
-      "date": "2026-12-09",
-      "source": "Deloitte",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOT1hRWEJSOFEtWVZER3dEZEpVLTczYkJjWGNqOVlIMWtaaF94RlVSUVQ5VEs3T1Q5dTRvRjNWZzZPZTF2Ry1YVmxVMThpYWFaWXJBNGlRVGRDM2d0cmVVa0RqWHJyemlPRnpMLVJtczFDcm5sZEg2SUw0T1hUckg3TWFLZ1RzNHZ4dnZDRnVnbUlqaEdmeThUemtleXpjMUtDSFZySmdIN2xQUDJhVm0tS0F5WlZLTzRUYU9wQ2lHbGIxaG5rVFZKeENBSFlTQy1KX1lBZEtiODBaX0UySzJzSC1FVWF5akJtcXhMTmhHakFGNXM?oc=5",
-      "snippet": "Deloitte study: nearly half of companies in Romania consider interpreting legislation the main challenge in preparing for the new pay transparency requirements &nbsp;&nbsp; Deloitte"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVNZZUpKT285dGU4S0RsclZlUWRoY0hZMTF4Ukp3QUs0WHRZcXBVNU5EbENST1prR0NreG5CRVFQYmdRaktobExodmhMNmJudlhYY1RNajN2N3dkWWYyUWxwZHVkZzBMeFZYbEhydUU1RkpseVJiQ1R0UnlYbGhfWA?oc=5",
-      "type": "article",
-      "title": "DeKalb commissioner’s law license suspended in ethics case - The Atlanta Journal-Constitution",
-      "date": "2026-12-09",
-      "source": "The Atlanta Journal-Constitution",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVVNZZUpKT285dGU4S0RsclZlUWRoY0hZMTF4Ukp3QUs0WHRZcXBVNU5EbENST1prR0NreG5CRVFQYmdRaktobExodmhMNmJudlhYY1RNajN2N3dkWWYyUWxwZHVkZzBMeFZYbEhydUU1RkpseVJiQ1R0UnlYbGhfWA?oc=5",
-      "snippet": "DeKalb commissioner’s law license suspended in ethics case &nbsp;&nbsp; The Atlanta Journal-Constitution"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN3p3VENadk1iaXlGTGdlbzItelp3MEFHQVVYbWZQa1dDVDRFRlFqQUJjMDZFUTNMaXFoN3NGd0taemF3dmlIRnZFaGhxRU9zNGtROTVkT3FjVnJFX1A2a2ZGSW9XM0dnZUNYMV83OEdXQWQ5SzRtUkRNWmg5Ql9ZTDJDNlFCcF9pSWRj?oc=5",
-      "type": "article",
-      "title": "Under the CLARITY Act, who would police politicians’ crypto ties? - Crypto News",
-      "date": "2026-12-09",
-      "source": "Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQN3p3VENadk1iaXlGTGdlbzItelp3MEFHQVVYbWZQa1dDVDRFRlFqQUJjMDZFUTNMaXFoN3NGd0taemF3dmlIRnZFaGhxRU9zNGtROTVkT3FjVnJFX1A2a2ZGSW9XM0dnZUNYMV83OEdXQWQ5SzRtUkRNWmg5Ql9ZTDJDNlFCcF9pSWRj?oc=5",
-      "snippet": "Under the CLARITY Act, who would police politicians’ crypto ties? &nbsp;&nbsp; Crypto News"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxORlhBUlZDcFR4WVNteFBPR0NTeGdQdzc3RnlOZ292V19STU9XdUtTcVM0Y2Z0X201MjBkNUhzeUd3SzNOWkV1djVGdlQ0Y2ttR2tlT2xQY0hzbngwRER1eFN2YnZma1VuYWNrd0tlWDlxdUY4NzNRTUNJOGM0enFKdDJqZWRBd2Y3ZGF0eW8zeFpseTFhOGFGYXk0dE5Od1Q1N0NpOUt4NkdjOWdwVlpsN2ljSjJjRmNSbGc?oc=5",
-      "type": "article",
-      "title": "Supreme Court Sides With Consumer Suing Paramount Over Data-Sharing - Law.com",
-      "date": "2026-12-09",
-      "source": "Law.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORlhBUlZDcFR4WVNteFBPR0NTeGdQdzc3RnlOZ292V19STU9XdUtTcVM0Y2Z0X201MjBkNUhzeUd3SzNOWkV1djVGdlQ0Y2ttR2tlT2xQY0hzbngwRER1eFN2YnZma1VuYWNrd0tlWDlxdUY4NzNRTUNJOGM0enFKdDJqZWRBd2Y3ZGF0eW8zeFpseTFhOGFGYXk0dE5Od1Q1N0NpOUt4NkdjOWdwVlpsN2ljSjJjRmNSbGc?oc=5",
-      "snippet": "Supreme Court Sides With Consumer Suing Paramount Over Data-Sharing &nbsp;&nbsp; Law.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzg3UHlyTHlCZ2hzNW9TYUdGNnFVVzZHcUpnbGIwZE1pWjBNbHA0S2d4VTZaVFpZZm5kcjFheXQtTWtSb0VGY0Z5UDl1VWZiNjdBWkZyb21UbXZkWnpQYmVwTDVJZlppNlZWV1RXcFdIMFVqQVhWWWFPOG1Xa0lqVTF0QUd0VUdubHZDVXdicEFQdm9Qc2MxSVJ4ZzBJMWFndTdB0gFWQVVfeXFMTkwtS0lnajNZN1pqZXJKbERQVzUxeE92RGVmS2d2QVFZQkNHWU1wZFduN2tfdFNGX1RKbC03dmJqSVhBRjVrMlllM0dtTkJDZWJmb1I4VVE?oc=5",
-      "type": "article",
-      "title": "Jury Awards Miss America CEO $249M In Ownership Dispute - Law360",
-      "date": "2026-12-09",
-      "source": "Law360",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzg3UHlyTHlCZ2hzNW9TYUdGNnFVVzZHcUpnbGIwZE1pWjBNbHA0S2d4VTZaVFpZZm5kcjFheXQtTWtSb0VGY0Z5UDl1VWZiNjdBWkZyb21UbXZkWnpQYmVwTDVJZlppNlZWV1RXcFdIMFVqQVhWWWFPOG1Xa0lqVTF0QUd0VUdubHZDVXdicEFQdm9Qc2MxSVJ4ZzBJMWFndTdB0gFWQVVfeXFMTkwtS0lnajNZN1pqZXJKbERQVzUxeE92RGVmS2d2QVFZQkNHWU1wZFduN2tfdFNGX1RKbC03dmJqSVhBRjVrMlllM0dtTkJDZWJmb1I4VVE?oc=5",
-      "snippet": "Jury Awards Miss America CEO $249M In Ownership Dispute &nbsp;&nbsp; Law360"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUtOaGljZDBTRlNCdVRiTEZoVEl0WmNraURLdzJzeVpsSDUzbmFNM0Z1ZHdSUVJYWHVLZ0k0YlBXNlZNZk0zWGNJOThaZHUweDBYdkdNUlZYRll5bXIwa1R6MXlKaDZBX1dhMzdmZEdpbmljS0tlNWtfYTlLa042Ui1JeEo?oc=5",
-      "type": "article",
-      "title": "Legal MSOs Are Here: What Outside Capital Means for Tampa Bay Law Firms - TBBW",
-      "date": "2026-12-08",
-      "source": "TBBW",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSUtOaGljZDBTRlNCdVRiTEZoVEl0WmNraURLdzJzeVpsSDUzbmFNM0Z1ZHdSUVJYWHVLZ0k0YlBXNlZNZk0zWGNJOThaZHUweDBYdkdNUlZYRll5bXIwa1R6MXlKaDZBX1dhMzdmZEdpbmljS0tlNWtfYTlLa042Ui1JeEo?oc=5",
-      "snippet": "Legal MSOs Are Here: What Outside Capital Means for Tampa Bay Law Firms &nbsp;&nbsp; TBBW"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxNR245Y2d3SFRYMFdPX3lXUm43WWg2eTBKcUlMUEdtcEpmUk1vVHoxOXVNQW41Q2ZZWGswaE1jX0xpX1NIbTFVODZ4bUtKbGZETWVZYTE4OUp3YlphSGotTlMwWHVUUUNKS3hnTm1mTGRGSjZQcmZUamRoSk5IY2tFSmlSLVBpaVh3NFFmTGFTN0pHYW5aQ3hnNi1qMFZsQkx4d19SVHJ3OUpjWGR6MjM3OHhCYUE?oc=5",
-      "type": "article",
-      "title": "Daura Gold Intersects 26.35 Metres at 18.40 g/t Gold and 6.70 Met - The National Law Review",
-      "date": "2026-12-08",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR245Y2d3SFRYMFdPX3lXUm43WWg2eTBKcUlMUEdtcEpmUk1vVHoxOXVNQW41Q2ZZWGswaE1jX0xpX1NIbTFVODZ4bUtKbGZETWVZYTE4OUp3YlphSGotTlMwWHVUUUNKS3hnTm1mTGRGSjZQcmZUamRoSk5IY2tFSmlSLVBpaVh3NFFmTGFTN0pHYW5aQ3hnNi1qMFZsQkx4d19SVHJ3OUpjWGR6MjM3OHhCYUE?oc=5",
-      "snippet": "Daura Gold Intersects 26.35 Metres at 18.40 g/t Gold and 6.70 Met &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxPajNWb01hR1E5ZEo1bkhlMGJVd3I3bTBOeUs2TWlvcTVIdWYxb0ZValJuLS1vVG40YldSZnpoQkktWmprWG9BMkdyS0wtM3dMM0dVSE9CQnpuSjU0MHFwY19CZXlqckhhcUY4TEtHVWdBMEFIS29xY1l2U0NFdENGelJTN3VjbWdmUG9SLTJINVZob2ZSWk5aUU5GOVR0cFFiemxOM21pT2lvTi12TlRHclJQNGh5QdIBuwFBVV95cUxNbFhzV01xYUtla0RQXzBQRVFxdGFYTzBTc2cxQ0VLRU44RlQ3ME1fMGxSZ0psZTRmQ0RHQnZHY0I2T2MzZEE3X2lCeTlrNHM3S2djQnU1ZU5HNm03d2REaV9kUDFZUUJSb2VtZWFHeGJBaVV0UDR6dkxJei14OWpQa0QxLUJCNjk1ZmxEelpoYU5uRTZ3djdjRjlSVDI3bmZYSkNwbmZZMzg0UVdJeVJMU1Q0c2RMa2l5NFo0?oc=5",
-      "type": "article",
-      "title": "Bipartisan American Affordability and Jobs Act of 2026: Key Data Center, Power, and Grid Implications - The National Law Review",
-      "date": "2026-12-08",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPajNWb01hR1E5ZEo1bkhlMGJVd3I3bTBOeUs2TWlvcTVIdWYxb0ZValJuLS1vVG40YldSZnpoQkktWmprWG9BMkdyS0wtM3dMM0dVSE9CQnpuSjU0MHFwY19CZXlqckhhcUY4TEtHVWdBMEFIS29xY1l2U0NFdENGelJTN3VjbWdmUG9SLTJINVZob2ZSWk5aUU5GOVR0cFFiemxOM21pT2lvTi12TlRHclJQNGh5QdIBuwFBVV95cUxNbFhzV01xYUtla0RQXzBQRVFxdGFYTzBTc2cxQ0VLRU44RlQ3ME1fMGxSZ0psZTRmQ0RHQnZHY0I2T2MzZEE3X2lCeTlrNHM3S2djQnU1ZU5HNm03d2REaV9kUDFZUUJSb2VtZWFHeGJBaVV0UDR6dkxJei14OWpQa0QxLUJCNjk1ZmxEelpoYU5uRTZ3djdjRjlSVDI3bmZYSkNwbmZZMzg0UVdJeVJMU1Q0c2RMa2l5NFo0?oc=5",
-      "snippet": "Bipartisan American Affordability and Jobs Act of 2026: Key Data Center, Power, and Grid Implications &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFZPV18zNlRzWERTQ2pfa0xpbUJnRzRMWV85TEhEYjQxMERJcGxmUjcwanpqNUw0UTRHTjFoUUx1cUZ4M0dsWTF0REFyNU5TZzB1WjJHbTY3N1Q2bXJaNEhWMnJmTU9LZFBpY0c1YnhVelY3YVVfdGtIdl9XSXQzeWV3ODVEdW5HSVZCU1Q3bFhGUm1EOG1EcmtOMl83SV9sX2NRczRPRTBUTmxkbU82QnpR?oc=5",
-      "type": "article",
-      "title": "Top Real Estate Agent in Glocester, RI, Gregory Coupe Earns FastExpert Top 25 Agent in Rhode Island Recognition - The National Law Review",
-      "date": "2026-12-08",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFZPV18zNlRzWERTQ2pfa0xpbUJnRzRMWV85TEhEYjQxMERJcGxmUjcwanpqNUw0UTRHTjFoUUx1cUZ4M0dsWTF0REFyNU5TZzB1WjJHbTY3N1Q2bXJaNEhWMnJmTU9LZFBpY0c1YnhVelY3YVVfdGtIdl9XSXQzeWV3ODVEdW5HSVZCU1Q3bFhGUm1EOG1EcmtOMl83SV9sX2NRczRPRTBUTmxkbU82QnpR?oc=5",
-      "snippet": "Top Real Estate Agent in Glocester, RI, Gregory Coupe Earns FastExpert Top 25 Agent in Rhode Island Recognition &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxNMm9qVzBacHZraUFwUzF6dVZ3cGhJSkJ6bENUZnpxZkYxM2FkbEtESFdPUFBUTnpIU2tqM3hsMlpNSEJraXdGak1QUm9ucldGalVSYzdZZ3Y5ZTBIaTNIZFNFeHl3ekVXZkNLbjZqSVhwaEZHODZqUEs2MjdrMGsxNGNLaUt5Wk1ueG1TQkZycFM4SjV0S0Y0ZWpxd3EzMGpiZU02bmZsc19IQzR4RmZTVXloVkc?oc=5",
-      "type": "article",
-      "title": "The Extraordinary Ability Visa Has Become Harder to Win, and Lawyers Must Rethink How They Build a Case - The National Law Review",
-      "date": "2026-12-08",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMm9qVzBacHZraUFwUzF6dVZ3cGhJSkJ6bENUZnpxZkYxM2FkbEtESFdPUFBUTnpIU2tqM3hsMlpNSEJraXdGak1QUm9ucldGalVSYzdZZ3Y5ZTBIaTNIZFNFeHl3ekVXZkNLbjZqSVhwaEZHODZqUEs2MjdrMGsxNGNLaUt5Wk1ueG1TQkZycFM4SjV0S0Y0ZWpxd3EzMGpiZU02bmZsc19IQzR4RmZTVXloVkc?oc=5",
-      "snippet": "The Extraordinary Ability Visa Has Become Harder to Win, and Lawyers Must Rethink How They Build a Case &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXpicm43cGpjV2lRVkdnNk9fQnJ2LUZ6My1qYlJOTVdIcFA1UnhRdDNkT0JicmhDZmRZMjhMNVVndEZSZTE0b0MwbWd4XzFlTERHeXMtSmJyYmJobHRKRlVRa1l1dWVhX0hpb3otSDgxcExqVEhWY0NhNTV4OEUwdkQxNGE2ZjNUUlhrRW14OWtGckFTUFpRNkNDcmMwTURJVy1YcGpHZFFUMTVaN0pSallfeFloVWVWYW1ENVdWcVNLVEU0cGMzUjRGd3g2ZE5yYjBEb1V1aVlETWFJTjNBM1pkLU5WcXNNQjEwN21qYw?oc=5",
-      "type": "article",
-      "title": "SEBI Approves Transfer of AIF Management from 360 ONE Portfolio Managers to 360 ONE Alternates Asset Management - Kalkine Media",
-      "date": "2026-12-08",
-      "source": "Kalkine Media",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXpicm43cGpjV2lRVkdnNk9fQnJ2LUZ6My1qYlJOTVdIcFA1UnhRdDNkT0JicmhDZmRZMjhMNVVndEZSZTE0b0MwbWd4XzFlTERHeXMtSmJyYmJobHRKRlVRa1l1dWVhX0hpb3otSDgxcExqVEhWY0NhNTV4OEUwdkQxNGE2ZjNUUlhrRW14OWtGckFTUFpRNkNDcmMwTURJVy1YcGpHZFFUMTVaN0pSallfeFloVWVWYW1ENVdWcVNLVEU0cGMzUjRGd3g2ZE5yYjBEb1V1aVlETWFJTjNBM1pkLU5WcXNNQjEwN21qYw?oc=5",
-      "snippet": "SEBI Approves Transfer of AIF Management from 360 ONE Portfolio Managers to 360 ONE Alternates Asset Management &nbsp;&nbsp; Kalkine Media"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ0FuQjZ4YTllcXBfdEhZdVBMZ2tLY1Z6QjBkYzB6OFZUZ01RSThHYzlsSWlLS1poUHNxVVVONWpWX0Y3WFBoNlZUWWJ3VzdjVW84aUN0bmdFZ2FWTWNqVUFISUZZT0dPWl8tWmVONDhJb2ZGZjVnSVpGTC1Gb2VOTWt0R1ExSnJCVFVRZFI1YXZ2a1NWQWd5WVFlaTFuUlJJQUNnbFl4ZnY4SkNOYl9DZlVzTEl1ck5s?oc=5",
-      "type": "article",
-      "title": "Wealthy Nigerians Risk Losing Assets to Poor Succession Planning, Experts Warn - THISDAYLIVE",
-      "date": "2026-12-08",
-      "source": "THISDAYLIVE",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZ0FuQjZ4YTllcXBfdEhZdVBMZ2tLY1Z6QjBkYzB6OFZUZ01RSThHYzlsSWlLS1poUHNxVVVONWpWX0Y3WFBoNlZUWWJ3VzdjVW84aUN0bmdFZ2FWTWNqVUFISUZZT0dPWl8tWmVONDhJb2ZGZjVnSVpGTC1Gb2VOTWt0R1ExSnJCVFVRZFI1YXZ2a1NWQWd5WVFlaTFuUlJJQUNnbFl4ZnY4SkNOYl9DZlVzTEl1ck5s?oc=5",
-      "snippet": "Wealthy Nigerians Risk Losing Assets to Poor Succession Planning, Experts Warn &nbsp;&nbsp; THISDAYLIVE"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5",
-      "type": "article",
-      "title": "EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US - EY",
-      "date": "2026-12-08",
-      "source": "EY",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdklJTEpzNC1WVnFYVnowYU5TZWxCNHpKbEFvaTVySHZ0OUJmaXY3VnMzSnczSFJla0xYaEZqamNVNHAtUXZObl9ienljZlZGaGxDYk5YVW5rYW9ULVhFNk1LemFyN1NWcEJpNFpLRTgtZjN4MWxJUGFWWDIybjF2UWlFNmNIUzFPTzFMRkIxSF8wUWZfUjdmLVhSYlNKenJiNG03S1VrWEM4VkQybmlrNERUV0ttNzRtSU1r?oc=5",
-      "snippet": "EY Survey: C-suites Prioritize AI Trust and Data Control Over Deployment Speed | EY - US &nbsp;&nbsp; EY"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmRwbUlzUlZTSk90N044dHRNWDcwMGQ3S2ZMUmtSa0hNRVdGSXIxRVBvdDhjTEozT2ZBZGdzU19aTnZOa1B0VFJ6VW1Za3RzT2ZaRjdKWDItc3RNYkZTdXExa1BrSEZESEVwaGNZWjVnT240bUZlMDREbXlZNW5tSXVEWTNqMnB0V1RPMVRHNnF3QlFfQ1hHV0xGN0NheGRWUkV6enFiMFlRb3A4OGhuTWNDUDZXajZDY0tzMEY3UHhqTHdhYXpabkNuWjRRLS1Vb2hkTG8tR0dWOWQ2a0E?oc=5",
-      "type": "article",
-      "title": "$4.5M Retina Consultants of America data privacy class action settlement - Top Class Actions",
-      "date": "2026-12-08",
-      "source": "Top Class Actions",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNMmRwbUlzUlZTSk90N044dHRNWDcwMGQ3S2ZMUmtSa0hNRVdGSXIxRVBvdDhjTEozT2ZBZGdzU19aTnZOa1B0VFJ6VW1Za3RzT2ZaRjdKWDItc3RNYkZTdXExa1BrSEZESEVwaGNZWjVnT240bUZlMDREbXlZNW5tSXVEWTNqMnB0V1RPMVRHNnF3QlFfQ1hHV0xGN0NheGRWUkV6enFiMFlRb3A4OGhuTWNDUDZXajZDY0tzMEY3UHhqTHdhYXpabkNuWjRRLS1Vb2hkTG8tR0dWOWQ2a0E?oc=5",
-      "snippet": "$4.5M Retina Consultants of America data privacy class action settlement &nbsp;&nbsp; Top Class Actions"
     }
   ]
 }
