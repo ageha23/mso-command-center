@@ -1,8 +1,17 @@
 {
-  "lastRun": "2026-12-24T17:35:07.749539+00:00",
+  "lastRun": "2026-12-25T17:30:40.815970+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 17,
+  "addedThisRun": 7,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWUszT0toQk91YUFGa1ZLZDR4Uk5aNE5JeUFNbjZ4dVpJSml4NVBySXJIR09vSmtEQnJBY0JJVC13bG1VcFNFNkFZN0E2QjQzTzVNRXNpOUxhV1NoWTY0NzlOWWVlUXNaTTRfdFZuMmplaVN4dDRkMGFVMkxlcW5CSWVSeExEel9iYUNDTU9GSTB6OHdOWmtBTURsVFo0a0J2YlFvQUVrbVdoYkdwa0tFcElvZFBWOWNZVm1CVkRNRTRvVlVwS1Z1akJZbDJoUkhkdHJKd0hnQVJkUC14RkpOWHpYQ0JRUQ?oc=5",
+      "type": "article",
+      "title": "Koho Consulting and CEO Marc Doucette Announce Milestone of More Than 400 CLM Implementations - Business Insider",
+      "date": "2026-12-25",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWUszT0toQk91YUFGa1ZLZDR4Uk5aNE5JeUFNbjZ4dVpJSml4NVBySXJIR09vSmtEQnJBY0JJVC13bG1VcFNFNkFZN0E2QjQzTzVNRXNpOUxhV1NoWTY0NzlOWWVlUXNaTTRfdFZuMmplaVN4dDRkMGFVMkxlcW5CSWVSeExEel9iYUNDTU9GSTB6OHdOWmtBTURsVFo0a0J2YlFvQUVrbVdoYkdwa0tFcElvZFBWOWNZVm1CVkRNRTRvVlVwS1Z1akJZbDJoUkhkdHJKd0hnQVJkUC14RkpOWHpYQ0JRUQ?oc=5",
+      "snippet": "Koho Consulting and CEO Marc Doucette Announce Milestone of More Than 400 CLM Implementations &nbsp;&nbsp; Business Insider"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmQwNnNZRUFzVEczenFOS2llQTdlNHRPYUZLTXlnbWktNU1QWm1KWVI4VjRlcGpuOFhaNmhFaVYzRGNhMjJlaUJOVXlpcjlYN01JQnFPQjVyX01pOU9wY2Z2RTBsWV81TWQ2NkM1MlEyUnZJRjh2SkF2U1JPOHdzU1E2Mnd0OV9uSUZGR3pKMU1zckRZVHI5Njdhazk3QnFQQUl5Tw?oc=5",
       "type": "article",
@@ -56,6 +65,15 @@
       "source": "Business Today Kenya",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcG4zUlBsRDhOZGhwRG5wTlRHdldLYzFFbDBhV2p6d3hLdGtmaHpMNHdCUmpQTUZvWmdLVkw5TGZDeEVfSHFsTEVrZGR1X2YxZTRWVEFTVWlCRHpWM1BWQUszaVU3MEx1S3k2UGFmMzFEcHVwYXBMQjNrejNySktjZUd1M2UtU3ZrbUhCS0QwdF9TQkZqVHBxZ2pybUI3Vjktc3ZEaDJERQ?oc=5",
       "snippet": "Pornhub’s $400 Million Sale: How Its Former Owner Could Take Back the Business &nbsp;&nbsp; Business Today Kenya"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijwJBVV95cUxONGlCcEVmTUFROWg0Tld5akRrRzBKTjZSVDBSNVBLRV9nVnVLUHZWNHkwMW90Nk10VXc0Q0hsUDFlNFBRS1NrR1pRSmR2S0w5LUVXNWNDVnF4bmJadC11RUN5ZUl3cTFPQXEyYXlyQTczWndLZ3VDOGpTZGZmREt1RVUyV3pvTmJNdm01Zk1MY1JhcGpSOVZ6R0NqaWhfNFJvdUtKZ202N2FPR3F0eHFGOVpzeUJmWlVyLTNSaTlVNTZZbmozbnI5WmhWYUYyRTFNRF90Qko0cXkxOWEwWjhpa3p6bGI0ckM4V2w0c2REeW94QUwxQnhNdDNqX1ViOUJidGFMN3UxV2xwSC1tZm5r?oc=5",
+      "type": "article",
+      "title": "California Court Of Appeal Holds That Disclosure Of Confidential Information Protected By Anti-SLAPP Statute - Legal 500",
+      "date": "2026-12-24",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONGlCcEVmTUFROWg0Tld5akRrRzBKTjZSVDBSNVBLRV9nVnVLUHZWNHkwMW90Nk10VXc0Q0hsUDFlNFBRS1NrR1pRSmR2S0w5LUVXNWNDVnF4bmJadC11RUN5ZUl3cTFPQXEyYXlyQTczWndLZ3VDOGpTZGZmREt1RVUyV3pvTmJNdm01Zk1MY1JhcGpSOVZ6R0NqaWhfNFJvdUtKZ202N2FPR3F0eHFGOVpzeUJmWlVyLTNSaTlVNTZZbmozbnI5WmhWYUYyRTFNRF90Qko0cXkxOWEwWjhpa3p6bGI0ckM4V2w0c2REeW94QUwxQnhNdDNqX1ViOUJidGFMN3UxV2xwSC1tZm5r?oc=5",
+      "snippet": "California Court Of Appeal Holds That Disclosure Of Confidential Information Protected By Anti-SLAPP Statute &nbsp;&nbsp; Legal 500"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkxkSUEyOWhUbUg5Z0c3LVlHa3BjVnA2cVUwWW0tTXVkaG1RaXU3NDh0YzNMZkpQTlR0dk9pTkUzZ3FZaVEzQjYxMENGNFZ5WTV2SVBkSDY2Ulk2RUtWN1VuQ050YW9oSU9va1VOOUswbHBhZ0QxVTZ1RXI5eEJ5dDJ1aDNBU1JPNHNESFl5ZFZjRS1jd082dXBDNmFNZzRhay0tUXRrQXZTZU93YzR3ZGdPaUo?oc=5",
@@ -184,6 +202,33 @@
       "snippet": "Deal Team 6: Inside the Pentagon’s private equity push &nbsp;&nbsp; CNN"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRFUVF2bXhaRXAySVpDZjVQRWVJZzF0dnhTcnl6MGxyeVpUV0ZtRGpIcXI0MkN2bEtYRUE1MDFJLXoxNmZIdUNoRXIyYXB0NXJGT3kwWXlobnVKOWFGdDFUVjZKd0EwSlZtRC13bUZuNUQ3ZUVyUVFMWXpVaVhVTU1QLUlXbWQtMEx6dDUwTTczbnVneWJldnZsQVpWWGZ4UG55cmRrQ3Z3UUlqcDB1XzF0VTVBOHQ1Tmd4RDFNNXhobnc?oc=5",
+      "type": "article",
+      "title": "Atticor’s $2.6 Billion Merger Launches New Era for Law Investors - Bloomberg Law News",
+      "date": "2026-12-23",
+      "source": "Bloomberg Law News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQmRFUVF2bXhaRXAySVpDZjVQRWVJZzF0dnhTcnl6MGxyeVpUV0ZtRGpIcXI0MkN2bEtYRUE1MDFJLXoxNmZIdUNoRXIyYXB0NXJGT3kwWXlobnVKOWFGdDFUVjZKd0EwSlZtRC13bUZuNUQ3ZUVyUVFMWXpVaVhVTU1QLUlXbWQtMEx6dDUwTTczbnVneWJldnZsQVpWWGZ4UG55cmRrQ3Z3UUlqcDB1XzF0VTVBOHQ1Tmd4RDFNNXhobnc?oc=5",
+      "snippet": "Atticor’s $2.6 Billion Merger Launches New Era for Law Investors &nbsp;&nbsp; Bloomberg Law News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinwFBVV95cUxPMk4zdXlrb3djbktjT3haTEJVeFl5bGxyS0pZT1ZZY3dxeXd6Mnl4emFlMkhQb0x6UUFNU3FPTWY4QjBYYVdRLWl3N2E3M3BiZGVVT3RjZlBSYkVBLW4xUXgtVzVycGE2ejQxbzZ0d0pCNVUyX3JXNVhHcVNoZGctbjBFMXNNMXQteGNsM3k4NFBfdEVtMjNxOXQ5SzFzWGM?oc=5",
+      "type": "article",
+      "title": "Am Law 100 firm Lewis Brisbois explores private equity backing - PitchBook",
+      "date": "2026-12-23",
+      "source": "PitchBook",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMk4zdXlrb3djbktjT3haTEJVeFl5bGxyS0pZT1ZZY3dxeXd6Mnl4emFlMkhQb0x6UUFNU3FPTWY4QjBYYVdRLWl3N2E3M3BiZGVVT3RjZlBSYkVBLW4xUXgtVzVycGE2ejQxbzZ0d0pCNVUyX3JXNVhHcVNoZGctbjBFMXNNMXQteGNsM3k4NFBfdEVtMjNxOXQ5SzFzWGM?oc=5",
+      "snippet": "Am Law 100 firm Lewis Brisbois explores private equity backing &nbsp;&nbsp; PitchBook"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi1gJBVV95cUxPWlFaYllVQXZrQm9CYm1lYTJzaUd6bzA3TEFaaHlLVmRDdndpUGFLYmRaSjUyNVpZbGxOZENFT0dMRmZJODBTWjd3LXBySTQydXAzRnlQdmJHQUVoVkhKTjNzRFQxSXZzLXU3bUNFZWlvQnFXSEM0ZFpWX0pTY21RblM4Zy1oU01zQm9kS3Y2NEZhaDNqdXRMRXVpWXRwWTJOTFlTNkRtbWNJNUVOa1UzYmdKSEJUQTRoWkNZZ0hLOGcyRGpKcHFXQUhVYld1bkpOck5YSzBGbG9vSURSQmFMVHl1UmhyZFVGT0dnWkE3X2o2NXNkZ2RpcEdWZ1JRMTk4SDV1d09GeEEtMExqUmhsZ0RwRFdpdy1RS2o1M2xTRjBmSWNxUnZfSjZ4X0FWaWgzeTA2OU5CMzZnei1mSEUzODdoanItX1FhNElmV3l6SFpHYXpKZWc?oc=5",
+      "type": "article",
+      "title": "Why The Tata Sons Dispute Matters Beyond The Tata’s: A Decade Of Public Trust, Institutional Accountability And The Imperative To Reimagine Corporate Governance In India - Legal 500",
+      "date": "2026-12-23",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxPWlFaYllVQXZrQm9CYm1lYTJzaUd6bzA3TEFaaHlLVmRDdndpUGFLYmRaSjUyNVpZbGxOZENFT0dMRmZJODBTWjd3LXBySTQydXAzRnlQdmJHQUVoVkhKTjNzRFQxSXZzLXU3bUNFZWlvQnFXSEM0ZFpWX0pTY21RblM4Zy1oU01zQm9kS3Y2NEZhaDNqdXRMRXVpWXRwWTJOTFlTNkRtbWNJNUVOa1UzYmdKSEJUQTRoWkNZZ0hLOGcyRGpKcHFXQUhVYld1bkpOck5YSzBGbG9vSURSQmFMVHl1UmhyZFVGT0dnWkE3X2o2NXNkZ2RpcEdWZ1JRMTk4SDV1d09GeEEtMExqUmhsZ0RwRFdpdy1RS2o1M2xTRjBmSWNxUnZfSjZ4X0FWaWgzeTA2OU5CMzZnei1mSEUzODdoanItX1FhNElmV3l6SFpHYXpKZWc?oc=5",
+      "snippet": "Why The Tata Sons Dispute Matters Beyond The Tata’s: A Decade Of Public Trust, Institutional Accountability And The Imperative To Reimagine Corporate Governance In India &nbsp;&nbsp; Legal 500"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaTRhWVM1YzhHVVp5VzF3SVdkc25YN1RyMGVwNm9rMXVKSnllTk4tRVUzTzJpakJrelE3UkYwN3N1UDYyT0E3OWM5ZmFjNGdmc2ZnRHVUZmJyNkZYSVhrc09GOE83THpEU0ZUaUZZUnM5bFZ6TXBETkp0RVJvVUltYVZJem1Vb1JXSW1FVVl2Wl9waUZNMzRvS2dncGtzeE1jREF0M0JiazZZYUFrS0JXMEU2TUx3WEJQNnlURFJ5ZGsxcW5ya0VVc241RTJVdjFNY2pOb184dEx6bTV1SUVzOFp3?oc=5",
       "type": "article",
       "title": "Wisconsin may let non-lawyers represent people in civil court - The Capital Times",
@@ -254,6 +299,15 @@
       "source": "S&P Global",
       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSW1RUjVsVExfODFtRFNkTXJEdzliRGp4NlZGcHFVTWRkOHZPOEFEUFpDM2Ezc0VhN3BXNXI5RkVEYWJYbE54V2FaOVd4OHd3eVNTZm9tZ3BvWFNldk5qOERlQ1NfLVk4TVNmRFlRbS04ZHA2ZGUzRHBVMG9fT1BXUGY5Xy1JTFNxREhXdERWeG5MemFlUDhpM05xUXBBMUlHMDBSYWlyMVBJUkg4UU1tRGJVOXZId2diSUFBeHh3dWxtTmlncElGMVpvcjdVbDNPaDVaRHRieTN1ejlPREhLTzVHLU94RHFMQWFtMWFST0swY1ZzTDctWmRUbk5KUQ?oc=5",
       "snippet": "Utilities pursue alternative business structures to offset rising electric bills &nbsp;&nbsp; S&P Global"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JcnZCeFc5b3RiVnBkckFaUmNkNlFlQk5wMmUxOVlqS3hzckZsakowdXJ6U1VtcGJEaDFKRGtVdGtsb0xHQ0hJQUxmMjY1QkJP?oc=5",
+      "type": "article",
+      "title": "Wendy’s - Britannica",
+      "date": "2026-12-22",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9JcnZCeFc5b3RiVnBkckFaUmNkNlFlQk5wMmUxOVlqS3hzckZsakowdXJ6U1VtcGJEaDFKRGtVdGtsb0xHQ0hJQUxmMjY1QkJP?oc=5",
+      "snippet": "Wendy’s &nbsp;&nbsp; Britannica"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMitgFBVV95cUxNSkVUSjdIbTdrbWdSNHp6Uk0wWkJDQURfZV9mRTVicU5pY3RuZ0Y0Y24xaTJDMmxqMms4eWNEU1I2TGQyaEZoV0hUV0ZDVF81ZFRmTi1HR2dhUlRCdUlkQmEtVFFxdWtNZEFjVGtVaHZSbGllTWF5YWVfOWhyXzRaOE5wYWNUUjZKLXVYdjlEUHpULVlmaGRTOWxodThqNU9iT3NLOTNnWlROSTV0Z3N5amk4WUREQQ?oc=5",
@@ -425,6 +479,15 @@
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVXNteWVranh6QW5KYzVHX0o1a0hJYlh4a1NlQ1dBb1FPaF84a0todkV3YkpyLUMycHA0N0wwYVJ6bGFjVjJCNEVfQ3FNM0RhSXN3NkZUUlRBbEFOd3BwTlBYMTZhZmNmMWNERmNMS0k0LTFPeEhXSGpSUVRnVGZ5VUZneGs0NzkzNlRKYXZ0NkZWUWdZSDQzYmxPUTZqemM?oc=5",
       "snippet": "Lightyear nears deal to back Freeman Mathis & Gary in latest PE law firm push &nbsp;&nbsp; Yahoo Finance"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUxDZWMwMll1bUptaWZ2YnNpcHJBcElSRk9zRzl0anJsZnM2SkxVU050WXI1NEtrR0lUcVVpNTdpenp1WjYxbUFRY09sMzZETFl1a2hpNVhKTDQ5bnlLZXhOcXhORG1Kb0c1LWY1eFFYTDVaSEViUjNJSm02QjRsVGhnVTc3N2dBYWhta0JyTzdIUHJZbE9zeGpOTGZHTTAzYUd5cnhaYTNhN29MSmE0ckRKaGd6S251T2FiSWhPcVNjQllNNGw2WjdKWGlkR09IdXZCaHFORjg4eVc4RUlvMA?oc=5",
+      "type": "article",
+      "title": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation - The Washington Post",
+      "date": "2026-12-21",
+      "source": "The Washington Post",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZUxDZWMwMll1bUptaWZ2YnNpcHJBcElSRk9zRzl0anJsZnM2SkxVU050WXI1NEtrR0lUcVVpNTdpenp1WjYxbUFRY09sMzZETFl1a2hpNVhKTDQ5bnlLZXhOcXhORG1Kb0c1LWY1eFFYTDVaSEViUjNJSm02QjRsVGhnVTc3N2dBYWhta0JyTzdIUHJZbE9zeGpOTGZHTTAzYUd5cnhaYTNhN29MSmE0ckRKaGd6S251T2FiSWhPcVNjQllNNGw2WjdKWGlkR09IdXZCaHFORjg4eVc4RUlvMA?oc=5",
+      "snippet": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation &nbsp;&nbsp; The Washington Post"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMijAJBVV95cUxPdEJIM2FMOGZwdzhHenZVSWRXNGdMS0ZCV2lyLWdOVTd4al9XUFNSTDhwVXhaVmY3VzlXa3h2eTVPLXhZdElTQnZ4aDFHVktMWmtFNXNBR0FPdVBBQ0NOVGZhZXNEUl9hTE1OelRRTXlsSDF2UldCRy1SWUFXdU5YT19WWFBXSHc1eDVjM1UwR2htX2dLakNTNUdqQVFuWjlmcXNQYjAzTkV2TjRmNjFwbmpwSXI5d244WmszYnFNcFpVT3RYVENROTltdU5lbTdJZjNlNDRMWlJaUFNrVnlFWGxOWkZzaUFiYUhONXNaLWlKV3VVMDlzR28yMWFtenA2VFM2ZGZfbnRnRjJG?oc=5",
@@ -1289,69 +1352,6 @@
       "source": "AZ Big Media",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTNsTTdFV1hsR2JNSkk0UTlOYml0Q3B5VVJoNHh5UXNWb0VBaGlpOVNXYXgyMlNzc0pOanRCdHlyVFdPOUJFT0ZId3NmQ2c1MDZ3bVNjbldNRDFPZHRCTVdiSFVQUDBaVVpLSHlLYk1ZWUR0ZkdzLXZrOXhfMGVHaTdhZWVhVHM?oc=5",
       "snippet": "Southwest Trial Lawyers launches in Phoenix &nbsp;&nbsp; AZ Big Media"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZi1LMUFXYURQMnctanVybFZLZEJUb1dZVmkzdVhWemdQaXhvQnd1MW5BYUtFRkphMDlFcENCZ1NnVC1CTWZ3S3pMODJLRDY1Q2wtejQ0dUZER2pLQzZ1WEdhNFZKUmhMRFgxdF91WmRDNnZzdFBidHZYQklNcTdXbXhZWDFoTzZxUWtLdDd3SnhPNEpHRnFxbGNlQndPTTBIdWJGTnU4VElYSWt1Z2xYMGdpY1p1OTJ3MmdnMlJoYl9aWnJfdHNZM1QyQ2VlZkxwN0JKZ0k3c1Fmc1NiUkt1VWpUZkR4aUNJd2FwVFVxaGcxUGdKU29NMdIB_gFBVV95cUxQZ3dtMzlWeFR6d3lkcWtFSi1rbDN2OVp0d29zd0x1Vl84cWZSQUhQTDdvWmZGWnZsVktRczJ2QnpuVUxMQTNvOUxLcUpxQWJSODhPcUFKM2N4bVBLMDBaRkxoejMtU1c5Y1ZYR3FzS2JnRUp6bmoyMVhJWUtPRTR3VXFScUl1Rnp6ZjgtLVhnRlFZRVpFOWdEN3VHdWRVc0YzTXBXUkNwNTAtakxRZnRXS0o4ei1TTDV6ZG9OS2FoU01VdUN1enduTTRZZjlmWEh1U3ZkdUZuNWFPT3VnVTUtRnZTdnFkYzRoYk1OYlR4ZlZtSWlBYkxLOEplTXotdw?oc=5",
-      "type": "article",
-      "title": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing - ETLegalWorld",
-      "date": "2026-12-14",
-      "source": "ETLegalWorld",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZi1LMUFXYURQMnctanVybFZLZEJUb1dZVmkzdVhWemdQaXhvQnd1MW5BYUtFRkphMDlFcENCZ1NnVC1CTWZ3S3pMODJLRDY1Q2wtejQ0dUZER2pLQzZ1WEdhNFZKUmhMRFgxdF91WmRDNnZzdFBidHZYQklNcTdXbXhZWDFoTzZxUWtLdDd3SnhPNEpHRnFxbGNlQndPTTBIdWJGTnU4VElYSWt1Z2xYMGdpY1p1OTJ3MmdnMlJoYl9aWnJfdHNZM1QyQ2VlZkxwN0JKZ0k3c1Fmc1NiUkt1VWpUZkR4aUNJd2FwVFVxaGcxUGdKU29NMdIB_gFBVV95cUxQZ3dtMzlWeFR6d3lkcWtFSi1rbDN2OVp0d29zd0x1Vl84cWZSQUhQTDdvWmZGWnZsVktRczJ2QnpuVUxMQTNvOUxLcUpxQWJSODhPcUFKM2N4bVBLMDBaRkxoejMtU1c5Y1ZYR3FzS2JnRUp6bmoyMVhJWUtPRTR3VXFScUl1Rnp6ZjgtLVhnRlFZRVpFOWdEN3VHdWRVc0YzTXBXUkNwNTAtakxRZnRXS0o4ei1TTDV6ZG9OS2FoU01VdUN1enduTTRZZjlmWEh1U3ZkdUZuNWFPT3VnVTUtRnZTdnFkYzRoYk1OYlR4ZlZtSWlBYkxLOEplTXotdw?oc=5",
-      "snippet": "Sebi weighs rules for pre-IPO trading platform to ensure they don't become substitute for listing &nbsp;&nbsp; ETLegalWorld"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMie0FVX3lxTE1EdWNBdXY0R0FPdzR6ZmFNb0F6d2FwcDZqOGgxR1lOR1hKUzdzNGJOZi1qR2J1cXBSYUJiNk4wVUVwMGRrVjNkVU85a2c4MzQ1Z0d3anVDQlBmM1hzd1lram1NMVFGc3RVUVlsUEZIb0ROU0h4WFlVODY3MA?oc=5",
-      "type": "article",
-      "title": "MD task force proposes letting vetted nonlawyers, AI provide legal help - Maryland Daily Record",
-      "date": "2026-12-14",
-      "source": "Maryland Daily Record",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1EdWNBdXY0R0FPdzR6ZmFNb0F6d2FwcDZqOGgxR1lOR1hKUzdzNGJOZi1qR2J1cXBSYUJiNk4wVUVwMGRrVjNkVU85a2c4MzQ1Z0d3anVDQlBmM1hzd1lram1NMVFGc3RVUVlsUEZIb0ROU0h4WFlVODY3MA?oc=5",
-      "snippet": "MD task force proposes letting vetted nonlawyers, AI provide legal help &nbsp;&nbsp; Maryland Daily Record"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmpscTNpMjhCN25Kd1V1X1AxX050WXQxNlN1OWtndVh5eEJkUDJUcERyVmE5LXYyZFJKVUVKNHY4dEdJZEFWdDFJTnRxemRjUnN2QVA0bm1uY3AwRERsaGFsbThsMmdQb01PY1JMVFBCXzFVSFBEcEx0WHo5TEY0aVV1QQ?oc=5",
-      "type": "article",
-      "title": "Category Definitions for Simply the Best 2027 - Harrisburg Magazine",
-      "date": "2026-12-14",
-      "source": "Harrisburg Magazine",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmpscTNpMjhCN25Kd1V1X1AxX050WXQxNlN1OWtndVh5eEJkUDJUcERyVmE5LXYyZFJKVUVKNHY4dEdJZEFWdDFJTnRxemRjUnN2QVA0bm1uY3AwRERsaGFsbThsMmdQb01PY1JMVFBCXzFVSFBEcEx0WHo5TEY0aVV1QQ?oc=5",
-      "snippet": "Category Definitions for Simply the Best 2027 &nbsp;&nbsp; Harrisburg Magazine"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilwFBVV95cUxNS25jMGRNRmY3X1g2SDFodTFGYUlaZWtKdDBNMXpBcDcwX24zbTgzbGRPTGlZMXV4WElha3NSYzVlOGcxTHNjLXVYd3ZtZXhaRS1lWFk3ODBmX0dhc09NaDBLOVlOUHZ0TC0xQ2pCNmZlNDlHbUNLQzZmMnFGcU4xUlZkVUtSYUxhOFowR3VUSWg0cXlRazEw?oc=5",
-      "type": "article",
-      "title": "Aquiline joins PE legal land grab with Tyson & Mendes deal - PitchBook",
-      "date": "2026-12-14",
-      "source": "PitchBook",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS25jMGRNRmY3X1g2SDFodTFGYUlaZWtKdDBNMXpBcDcwX24zbTgzbGRPTGlZMXV4WElha3NSYzVlOGcxTHNjLXVYd3ZtZXhaRS1lWFk3ODBmX0dhc09NaDBLOVlOUHZ0TC0xQ2pCNmZlNDlHbUNLQzZmMnFGcU4xUlZkVUtSYUxhOFowR3VUSWg0cXlRazEw?oc=5",
-      "snippet": "Aquiline joins PE legal land grab with Tyson & Mendes deal &nbsp;&nbsp; PitchBook"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilwFBVV95cUxNWU9zVXQ4eWg4ZlZZX0hERENBRmF0dkh4aXhybUVaWGFkY3k4UGFxUW5mS2VaaHM3S2NXa19pYWNLbG1oLWFLaTBhcjFoY3l6MHg2Y1lCOHZxcDNaN1Q3YnI5YnBMQWZ6VGhWUXFhOGpyd1RYZ1d4SVVfbXhnY19wRWhzZEtNNnRNWmpZZkhLMEV0RnBOcHZr?oc=5",
-      "type": "article",
-      "title": "Trump Administration Moves to Decertify 10 Organ Procurement Organizations - Law Commentary",
-      "date": "2026-12-14",
-      "source": "Law Commentary",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWU9zVXQ4eWg4ZlZZX0hERENBRmF0dkh4aXhybUVaWGFkY3k4UGFxUW5mS2VaaHM3S2NXa19pYWNLbG1oLWFLaTBhcjFoY3l6MHg2Y1lCOHZxcDNaN1Q3YnI5YnBMQWZ6VGhWUXFhOGpyd1RYZ1d4SVVfbXhnY19wRWhzZEtNNnRNWmpZZkhLMEV0RnBOcHZr?oc=5",
-      "snippet": "Trump Administration Moves to Decertify 10 Organ Procurement Organizations &nbsp;&nbsp; Law Commentary"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkQteEh5ejFhVi1kRmVhNDNfek1saXlqeHJkckxad2pEb0tvLVZxeFdqU0R5eVUybk5aZXJvOHY5RklKWVFmcFYwcHVRSm9WNG5WcC1kcGVRRUx0bzNLZHdwc1hyQ3Iza0hWNkk4QWQzbXc1OU5ONFNyZjhZT1pvMTRtUXU3VnBPUjU4LW43cTBmbHhtcEpZQWJTODBGdE5xWlRWTHRKRk9qMjdOdTFKT1pybHNzSE9p?oc=5",
-      "type": "article",
-      "title": "Columbia Association’s ousted board members dropped lawsuit because of attorney fees - The Baltimore Banner",
-      "date": "2026-12-14",
-      "source": "The Baltimore Banner",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUkQteEh5ejFhVi1kRmVhNDNfek1saXlqeHJkckxad2pEb0tvLVZxeFdqU0R5eVUybk5aZXJvOHY5RklKWVFmcFYwcHVRSm9WNG5WcC1kcGVRRUx0bzNLZHdwc1hyQ3Iza0hWNkk4QWQzbXc1OU5ONFNyZjhZT1pvMTRtUXU3VnBPUjU4LW43cTBmbHhtcEpZQWJTODBGdE5xWlRWTHRKRk9qMjdOdTFKT1pybHNzSE9p?oc=5",
-      "snippet": "Columbia Association’s ousted board members dropped lawsuit because of attorney fees &nbsp;&nbsp; The Baltimore Banner"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimgJBVV95cUxOUEFlX083VlVDMDkwOXJVay1abmJ0MmR1U2QtRE1WdFMtRDBENWZSbGQ3T2dLNkFBbF90UG5pa21aYWJyVXE0QWJ4aWIwZW4wOEx0WU5tMUo1NGNJMTBPcmZaRGlnSlhwSzFZdEpmai0wN0s1R09WYVZpS0NudVV3eThmUGpHNGdERmZ3ell6U1JGVmxBY3N2MTVjR24ySFJNMnlsSFQ1UFBNM0N5YS1JX2w1QlIwN3BKWEpGZnF4VFNLZThyOE81R21aV19SU3R6eW9PTW1lcDVWbkxLWXk2LU5rbGZDLXBNdVlhZE9qY0tpTUEtaWdEZ0tkUW1XR2d2a1ptdkJ1OU8wOTJmTDRjMi1aWmpQcUxtX1E?oc=5",
-      "type": "article",
-      "title": "US Securities And Exchange Commission Provides Additional Analysis Related To Proposed Pay Ratio Disclosure Rules - Legal 500",
-      "date": "2026-12-14",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOUEFlX083VlVDMDkwOXJVay1abmJ0MmR1U2QtRE1WdFMtRDBENWZSbGQ3T2dLNkFBbF90UG5pa21aYWJyVXE0QWJ4aWIwZW4wOEx0WU5tMUo1NGNJMTBPcmZaRGlnSlhwSzFZdEpmai0wN0s1R09WYVZpS0NudVV3eThmUGpHNGdERmZ3ell6U1JGVmxBY3N2MTVjR24ySFJNMnlsSFQ1UFBNM0N5YS1JX2w1QlIwN3BKWEpGZnF4VFNLZThyOE81R21aV19SU3R6eW9PTW1lcDVWbkxLWXk2LU5rbGZDLXBNdVlhZE9qY0tpTUEtaWdEZ0tkUW1XR2d2a1ptdkJ1OU8wOTJmTDRjMi1aWmpQcUxtX1E?oc=5",
-      "snippet": "US Securities And Exchange Commission Provides Additional Analysis Related To Proposed Pay Ratio Disclosure Rules &nbsp;&nbsp; Legal 500"
     }
   ]
 }
