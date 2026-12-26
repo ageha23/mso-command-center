@@ -1,8 +1,35 @@
 {
-  "lastRun": "2026-12-25T17:30:40.815970+00:00",
+  "lastRun": "2026-12-26T16:47:03.998190+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 7,
+  "addedThisRun": 5,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMidEFVX3lxTFBXbUNDcGlnc1NsdHk2OGVoVGlRRm9lUmRFLXFuSl90OVdBSjl2SHJHNUgwX3k3ek5NUHJRZmJoUU9pSFE4YUVuX0pwcG00VFB6Z3o3eHhvNnFldXpZVUtUZFZpbmpUbUd5WHFzSmVWUnN2dXJS?oc=5",
+      "type": "article",
+      "title": "£4.3m client account case ends in strike off - Solicitor News",
+      "date": "2026-12-26",
+      "source": "Solicitor News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBXbUNDcGlnc1NsdHk2OGVoVGlRRm9lUmRFLXFuSl90OVdBSjl2SHJHNUgwX3k3ek5NUHJRZmJoUU9pSFE4YUVuX0pwcG00VFB6Z3o3eHhvNnFldXpZVUtUZFZpbmpUbUd5WHFzSmVWUnN2dXJS?oc=5",
+      "snippet": "£4.3m client account case ends in strike off &nbsp;&nbsp; Solicitor News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiwAJBVV95cUxNM05IN1JDY21nNVYtM3NNM3djZV9RcUhLSGFjTUhsYVJydERvbkd1b0t2UkZ1WDM4Z3hzN21MTWJIS0VmcEk5amJ2TTUwaUlyd3RCU3U3M0NJZ0tlYzVub2h1WlM2TFFWZlhfOHpiblJmRm81T1FLVnZXQy1kRTlmUDlSa0V2bmF6d3ItcTZ6eldxSGU4ZEZLN3JTTlZRZkJOekk1S2JIOGMzYWhJeWRDNU5iRmNqSkpEdUVMMm1KTFp6bzcxc0M1ZmRJMzBqQWtLd3k3UEdILVBXSUNqa1pfdGl5NW9fbEVRMTk3WVdfUWQweElZMHkyQndmSmVRT0U3cnhVZ21hNWhTcjM1WDhqSWI1TS1PNmVFVUxkbVhWNGhfbUZPS2JfS19LUkNsY2J1U1h6TjhwZHVWTW1QX1Mzbw?oc=5",
+      "type": "article",
+      "title": "Should Lawyers Engage in Business?: The Impact of Rule 7 of The Rules of Professional Conduct in Nigeria on The 21st-Century Lawyer And Legal System -By Iveren Ann Lyam, Esq., Benedict Ater, Esq., Freedom Ege, Esq., Jennifer Gambo - BarristerNG.com",
+      "date": "2026-12-26",
+      "source": "BarristerNG.com",
+      "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNM05IN1JDY21nNVYtM3NNM3djZV9RcUhLSGFjTUhsYVJydERvbkd1b0t2UkZ1WDM4Z3hzN21MTWJIS0VmcEk5amJ2TTUwaUlyd3RCU3U3M0NJZ0tlYzVub2h1WlM2TFFWZlhfOHpiblJmRm81T1FLVnZXQy1kRTlmUDlSa0V2bmF6d3ItcTZ6eldxSGU4ZEZLN3JTTlZRZkJOekk1S2JIOGMzYWhJeWRDNU5iRmNqSkpEdUVMMm1KTFp6bzcxc0M1ZmRJMzBqQWtLd3k3UEdILVBXSUNqa1pfdGl5NW9fbEVRMTk3WVdfUWQweElZMHkyQndmSmVRT0U3cnhVZ21hNWhTcjM1WDhqSWI1TS1PNmVFVUxkbVhWNGhfbUZPS2JfS19LUkNsY2J1U1h6TjhwZHVWTW1QX1Mzbw?oc=5",
+      "snippet": "Should Lawyers Engage in Business?: The Impact of Rule 7 of The Rules of Professional Conduct in Nigeria on The 21st-Century Lawyer And Legal System -By Iveren Ann Lyam, Esq., Benedict Ater, Esq., Freedom Ege, Esq., Jennifer Gambo &nbsp;&nbsp; BarristerNG.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZsUWRsUmszTGJYSURSU251cDlCT2hCUWppM2VadnVpaERaTUFQMHU1U3VlUDA5YzVjNHo1bnpLck1DRVR4NXpfbWp3d19CVlpsaXpBWVZOTmVvNkVaQ041TmRvRnJsRl9iYk1UY1RjaGpfVXc1eGhKY1hVd2VWdjNMWkRiVW9XUFBHRE1kYXBnRnpyYkZnUEF4ZFV5eDRRQXZzbGtYdkc3eEp3dU1qRFY3Ymc?oc=5",
+      "type": "article",
+      "title": "Legal Services Alabama names Michael Forton as new executive director - Gulf Coast Media",
+      "date": "2026-12-26",
+      "source": "Gulf Coast Media",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZsUWRsUmszTGJYSURSU251cDlCT2hCUWppM2VadnVpaERaTUFQMHU1U3VlUDA5YzVjNHo1bnpLck1DRVR4NXpfbWp3d19CVlpsaXpBWVZOTmVvNkVaQ041TmRvRnJsRl9iYk1UY1RjaGpfVXc1eGhKY1hVd2VWdjNMWkRiVW9XUFBHRE1kYXBnRnpyYkZnUEF4ZFV5eDRRQXZzbGtYdkc3eEp3dU1qRFY3Ymc?oc=5",
+      "snippet": "Legal Services Alabama names Michael Forton as new executive director &nbsp;&nbsp; Gulf Coast Media"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWUszT0toQk91YUFGa1ZLZDR4Uk5aNE5JeUFNbjZ4dVpJSml4NVBySXJIR09vSmtEQnJBY0JJVC13bG1VcFNFNkFZN0E2QjQzTzVNRXNpOUxhV1NoWTY0NzlOWWVlUXNaTTRfdFZuMmplaVN4dDRkMGFVMkxlcW5CSWVSeExEel9iYUNDTU9GSTB6OHdOWmtBTURsVFo0a0J2YlFvQUVrbVdoYkdwa0tFcElvZFBWOWNZVm1CVkRNRTRvVlVwS1Z1akJZbDJoUkhkdHJKd0hnQVJkUC14RkpOWHpYQ0JRUQ?oc=5",
       "type": "article",
@@ -11,6 +38,15 @@
       "source": "Business Insider",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWUszT0toQk91YUFGa1ZLZDR4Uk5aNE5JeUFNbjZ4dVpJSml4NVBySXJIR09vSmtEQnJBY0JJVC13bG1VcFNFNkFZN0E2QjQzTzVNRXNpOUxhV1NoWTY0NzlOWWVlUXNaTTRfdFZuMmplaVN4dDRkMGFVMkxlcW5CSWVSeExEel9iYUNDTU9GSTB6OHdOWmtBTURsVFo0a0J2YlFvQUVrbVdoYkdwa0tFcElvZFBWOWNZVm1CVkRNRTRvVlVwS1Z1akJZbDJoUkhkdHJKd0hnQVJkUC14RkpOWHpYQ0JRUQ?oc=5",
       "snippet": "Koho Consulting and CEO Marc Doucette Announce Milestone of More Than 400 CLM Implementations &nbsp;&nbsp; Business Insider"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiogJBVV95cUxOVWJGNW9vc0w1N3NNZjIwODkwcm1GSENNRjRxSmtKR2g3a0M1Unk0ZGs0UHptd3hNNEQ5RUQ3VWpqWnNKTXpIOVFqRlUwdnRyaDZ4XzJkcDdyMzJ0aWZyazZzcHItNnlORm9jSzg1NEstazF5d0M0MTd4Q2d1UnB5QWdaWVBJTXNVczNUNnVyN0lnREg2RkFKVVY2SG5pWjJCX3hFbllqVHQ0Q21TYXpTRGlpeDEzX29OaGJyWmVtYzV2dHl5aGtfRzJZdkFMR1Z1clFmQ2xOVmRCWG9TM19RaUExYzMzQ0haUThOQmFEZnAtVXBidjNOVkY4aThQblNNNS13aHdvM19qSEdLbjBHMnJVaXlTVUw2d051OVpKamlTZw?oc=5",
+      "type": "article",
+      "title": "Morrison & Foerster Partners With Equal Justice Works To Support Recent Law School Graduates With A Passion For Public Service - Legal 500",
+      "date": "2026-12-25",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOVWJGNW9vc0w1N3NNZjIwODkwcm1GSENNRjRxSmtKR2g3a0M1Unk0ZGs0UHptd3hNNEQ5RUQ3VWpqWnNKTXpIOVFqRlUwdnRyaDZ4XzJkcDdyMzJ0aWZyazZzcHItNnlORm9jSzg1NEstazF5d0M0MTd4Q2d1UnB5QWdaWVBJTXNVczNUNnVyN0lnREg2RkFKVVY2SG5pWjJCX3hFbllqVHQ0Q21TYXpTRGlpeDEzX29OaGJyWmVtYzV2dHl5aGtfRzJZdkFMR1Z1clFmQ2xOVmRCWG9TM19RaUExYzMzQ0haUThOQmFEZnAtVXBidjNOVkY4aThQblNNNS13aHdvM19qSEdLbjBHMnJVaXlTVUw2d051OVpKamlTZw?oc=5",
+      "snippet": "Morrison & Foerster Partners With Equal Justice Works To Support Recent Law School Graduates With A Passion For Public Service &nbsp;&nbsp; Legal 500"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxOYmQwNnNZRUFzVEczenFOS2llQTdlNHRPYUZLTXlnbWktNU1QWm1KWVI4VjRlcGpuOFhaNmhFaVYzRGNhMjJlaUJOVXlpcjlYN01JQnFPQjVyX01pOU9wY2Z2RTBsWV81TWQ2NkM1MlEyUnZJRjh2SkF2U1JPOHdzU1E2Mnd0OV9uSUZGR3pKMU1zckRZVHI5Njdhazk3QnFQQUl5Tw?oc=5",
@@ -74,6 +110,15 @@
       "source": "Legal 500",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxONGlCcEVmTUFROWg0Tld5akRrRzBKTjZSVDBSNVBLRV9nVnVLUHZWNHkwMW90Nk10VXc0Q0hsUDFlNFBRS1NrR1pRSmR2S0w5LUVXNWNDVnF4bmJadC11RUN5ZUl3cTFPQXEyYXlyQTczWndLZ3VDOGpTZGZmREt1RVUyV3pvTmJNdm01Zk1MY1JhcGpSOVZ6R0NqaWhfNFJvdUtKZ202N2FPR3F0eHFGOVpzeUJmWlVyLTNSaTlVNTZZbmozbnI5WmhWYUYyRTFNRF90Qko0cXkxOWEwWjhpa3p6bGI0ckM4V2w0c2REeW94QUwxQnhNdDNqX1ViOUJidGFMN3UxV2xwSC1tZm5r?oc=5",
       "snippet": "California Court Of Appeal Holds That Disclosure Of Confidential Information Protected By Anti-SLAPP Statute &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG54endsYy1PY1liTklPckNVS1ZZOHdPU0F0OHBtazl5SUJLd2U2amU3NXcwMUI0aTllMWRSQW9aQ1U1a1lYamhncnBHSm4zQU9NS1pOeDJ1X0lYcUZDZ0xHX2JlbFhXQzlCUFZJeG5TWDdlLWhjY2lMOXFHMEc1Q1VpN3RxS0ZQVlFqOUh0cjFETzFOWVJGUWdINzFHSGE0cGVYNWtGNkhaMDBhZkZmMjdNeDhuSWZBZmVrU21tR3NRcFJkb2VXcFBNUjRRLXhkX2pLV21UY0JEQ2JTY3k0YkN1NWNWLVpqdTZSdWVpOGNReXczckhLSnJUeTNUaHFrU29heUFSQmI?oc=5",
+      "type": "article",
+      "title": "Service Tax Demand Upheld for MSO Services in Hyderabad - CAclubindia",
+      "date": "2026-12-24",
+      "source": "CAclubindia",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOOG54endsYy1PY1liTklPckNVS1ZZOHdPU0F0OHBtazl5SUJLd2U2amU3NXcwMUI0aTllMWRSQW9aQ1U1a1lYamhncnBHSm4zQU9NS1pOeDJ1X0lYcUZDZ0xHX2JlbFhXQzlCUFZJeG5TWDdlLWhjY2lMOXFHMEc1Q1VpN3RxS0ZQVlFqOUh0cjFETzFOWVJGUWdINzFHSGE0cGVYNWtGNkhaMDBhZkZmMjdNeDhuSWZBZmVrU21tR3NRcFJkb2VXcFBNUjRRLXhkX2pLV21UY0JEQ2JTY3k0YkN1NWNWLVpqdTZSdWVpOGNReXczckhLSnJUeTNUaHFrU29heUFSQmI?oc=5",
+      "snippet": "Service Tax Demand Upheld for MSO Services in Hyderabad &nbsp;&nbsp; CAclubindia"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMitAFBVV95cUxQSkxkSUEyOWhUbUg5Z0c3LVlHa3BjVnA2cVUwWW0tTXVkaG1RaXU3NDh0YzNMZkpQTlR0dk9pTkUzZ3FZaVEzQjYxMENGNFZ5WTV2SVBkSDY2Ulk2RUtWN1VuQ050YW9oSU9va1VOOUswbHBhZ0QxVTZ1RXI5eEJ5dDJ1aDNBU1JPNHNESFl5ZFZjRS1jd082dXBDNmFNZzRhay0tUXRrQXZTZU93YzR3ZGdPaUo?oc=5",
@@ -1307,51 +1352,6 @@
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUowUjBmbVd1Y0VHOUI0TTc2anN5emhVdklLV09pVXRiZGVWYWxwMHpPMTBjNzNDSGpfNVNnX1JGeWdtYXBQeUZ4ZWE2NFpPbVpKclNGOWwwV09ra0FVdDlzR3Jyb1FRRTMtSkZkSGJkU3NOUzREcUJLUWpuQ0dDQnJJVzNhMHRwcjhvdnIxMG92ajF5VnBKVy1jS2NYZw?oc=5",
       "snippet": "Swain Law Firm Highlights Estate Planning and Succession Gaps Among Texas Business Owners &nbsp;&nbsp; Yahoo Finance"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
-      "type": "article",
-      "title": "Horizontal integration: Farewill targets funeral homes - Legal Futures",
-      "date": "2026-12-14",
-      "source": "Legal Futures",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQam5PMUdJbHBDQ0NXeXdYM3RYbm9sWGRfdGpkWGxxZWllcFBzTkxHS2RHa2ZUbUJkSWN1Um1RZ2hoT0NvRnpNRWhSNmZoY25UZ2N6d2pXMUxwdk9rMFJVLW5KdVc3ckRRSlc0VjdnLVM0VWlBM09RVXhsbTJINWxPeE5VOVJMWndwdE9lS0d6Z0xPU0pPbEFWeS1VTU8?oc=5",
-      "snippet": "Horizontal integration: Farewill targets funeral homes &nbsp;&nbsp; Legal Futures"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnVzRl9LTGJfcVhBTUZ4cTdVOEQwVDFNakNmMUt6YzhWMWk4Yks1X2JvUzhIRWl6bEtPNGhkeGV5Z2VXbmJRUDg5YTNsdDVBNFBZT3U5QVVLTFdLZDJUbFprR09yRjhRRmE1c0RiYWhHSURJMmtmT283MVpxWTQ1T3ZKU0dhNEVYZkZ2ZVJwT01nNlZKaUlmMlI1Wkd2dkRvWGNKQ1lBU0RkcEdoa3FEeA?oc=5",
-      "type": "article",
-      "title": "OIL PRICE WATCH: P4/L diesel rollback seen on December 15 - ABS-CBN",
-      "date": "2026-12-14",
-      "source": "ABS-CBN",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZnVzRl9LTGJfcVhBTUZ4cTdVOEQwVDFNakNmMUt6YzhWMWk4Yks1X2JvUzhIRWl6bEtPNGhkeGV5Z2VXbmJRUDg5YTNsdDVBNFBZT3U5QVVLTFdLZDJUbFprR09yRjhRRmE1c0RiYWhHSURJMmtmT283MVpxWTQ1T3ZKU0dhNEVYZkZ2ZVJwT01nNlZKaUlmMlI1Wkd2dkRvWGNKQ1lBU0RkcEdoa3FEeA?oc=5",
-      "snippet": "OIL PRICE WATCH: P4/L diesel rollback seen on December 15 &nbsp;&nbsp; ABS-CBN"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMilgFBVV95cUxQNm41UFZoeTRXUXVnUmE1a203SmM3VzJYUDRzLThqSUp0YVM0ZTlweUNBUzQ3VnByUnlmV0Y1NjFMVVdmaGswcERHVjJ1UGlZRE9zOTVuYmhnUGNRZmRzcHJaRG5vc0FjSDIwTkdqNUQzQmFBZVdFNzJCYXl4aklBSEJSanU2Zkd3NERjQVZrcFY0czdZZnc?oc=5",
-      "type": "article",
-      "title": "Banking & Finance Quarterly: PE’S Legal Maneuver - Los Angeles Business Journal",
-      "date": "2026-12-14",
-      "source": "Los Angeles Business Journal",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNm41UFZoeTRXUXVnUmE1a203SmM3VzJYUDRzLThqSUp0YVM0ZTlweUNBUzQ3VnByUnlmV0Y1NjFMVVdmaGswcERHVjJ1UGlZRE9zOTVuYmhnUGNRZmRzcHJaRG5vc0FjSDIwTkdqNUQzQmFBZVdFNzJCYXl4aklBSEJSanU2Zkd3NERjQVZrcFY0czdZZnc?oc=5",
-      "snippet": "Banking & Finance Quarterly: PE’S Legal Maneuver &nbsp;&nbsp; Los Angeles Business Journal"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFluX2x5RVFFNmZYcHJVdDFvSHhUNjZjWl9lTEpaZzhWOXJ4YjlCWDNoUFhnNXJPdXNGTDNxM2ZGUW9iT2h6czNUN1lyX0QzN3BmSXhJYXh1NVFiaWNZUEVORlZRYmhhZzFpNjZYX3c2UTk0ZGFGMHNYSldkQUI3emg2Z3hTbFhHSFl4TFR3WDJVVkg1Y3gzclNIbTFaWUVPeHpKcVl0aVQ1M29WWXc?oc=5",
-      "type": "article",
-      "title": "Wood Smith Henning & Berman $700M PE Deal Explained - Hoodline",
-      "date": "2026-12-14",
-      "source": "Hoodline",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFluX2x5RVFFNmZYcHJVdDFvSHhUNjZjWl9lTEpaZzhWOXJ4YjlCWDNoUFhnNXJPdXNGTDNxM2ZGUW9iT2h6czNUN1lyX0QzN3BmSXhJYXh1NVFiaWNZUEVORlZRYmhhZzFpNjZYX3c2UTk0ZGFGMHNYSldkQUI3emg2Z3hTbFhHSFl4TFR3WDJVVkg1Y3gzclNIbTFaWUVPeHpKcVl0aVQ1M29WWXc?oc=5",
-      "snippet": "Wood Smith Henning & Berman $700M PE Deal Explained &nbsp;&nbsp; Hoodline"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTNsTTdFV1hsR2JNSkk0UTlOYml0Q3B5VVJoNHh5UXNWb0VBaGlpOVNXYXgyMlNzc0pOanRCdHlyVFdPOUJFT0ZId3NmQ2c1MDZ3bVNjbldNRDFPZHRCTVdiSFVQUDBaVVpLSHlLYk1ZWUR0ZkdzLXZrOXhfMGVHaTdhZWVhVHM?oc=5",
-      "type": "article",
-      "title": "Southwest Trial Lawyers launches in Phoenix - AZ Big Media",
-      "date": "2026-12-14",
-      "source": "AZ Big Media",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTTNsTTdFV1hsR2JNSkk0UTlOYml0Q3B5VVJoNHh5UXNWb0VBaGlpOVNXYXgyMlNzc0pOanRCdHlyVFdPOUJFT0ZId3NmQ2c1MDZ3bVNjbldNRDFPZHRCTVdiSFVQUDBaVVpLSHlLYk1ZWUR0ZkdzLXZrOXhfMGVHaTdhZWVhVHM?oc=5",
-      "snippet": "Southwest Trial Lawyers launches in Phoenix &nbsp;&nbsp; AZ Big Media"
     }
   ]
 }
