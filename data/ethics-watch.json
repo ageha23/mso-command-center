@@ -1,8 +1,26 @@
 {
-  "lastRun": "2026-12-26T16:47:03.998190+00:00",
+  "lastRun": "2026-12-27T17:17:24.050062+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 5,
+  "addedThisRun": 3,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYlNyaC0xd3pqRzU1eFo3LUdESkJOVHAzRjcwa2w5Z3ZHRThHcVBxYXJYRmhNdkJWYTk4Z2hxYnh3djlzTEVFd19vWWZpUWVDRUZPNjFrMU1vNFo1Vkxuc0dlVGNicmlMX2M2ck0tYUFPSm1Cc3p3d2Q0NTBkNGN4cXB5MWktUkZTVE14MVA3ZzRmZ1huN2MtdF9jbW1CUHhCTGd5V0w5dVBmWTRBbElpM1lDdFZfcE5ycEVRM2JScXJ0Umo4TGlrNEZfU3U0ek92aEVEUw?oc=5",
+      "type": "article",
+      "title": "Born in aftermath of Echo Mountain fire, reorganized disaster group steps in to help response and recovery - Lincoln Chronicle",
+      "date": "2026-12-27",
+      "source": "Lincoln Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYlNyaC0xd3pqRzU1eFo3LUdESkJOVHAzRjcwa2w5Z3ZHRThHcVBxYXJYRmhNdkJWYTk4Z2hxYnh3djlzTEVFd19vWWZpUWVDRUZPNjFrMU1vNFo1Vkxuc0dlVGNicmlMX2M2ck0tYUFPSm1Cc3p3d2Q0NTBkNGN4cXB5MWktUkZTVE14MVA3ZzRmZ1huN2MtdF9jbW1CUHhCTGd5V0w5dVBmWTRBbElpM1lDdFZfcE5ycEVRM2JScXJ0Umo4TGlrNEZfU3U0ek92aEVEUw?oc=5",
+      "snippet": "Born in aftermath of Echo Mountain fire, reorganized disaster group steps in to help response and recovery &nbsp;&nbsp; Lincoln Chronicle"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjd2ZDMydzhqWUZHS1U1Slk4R0tWRDNUOGdiMWFEY3NUMXN4MUQ1NTdyQWs5UWo3X2NiTV9yR2t2cHFObWpiMUJlcmZ1T0MwTjJocVRHdVpiR05Fc2tmc0x2WGQzdlk0bm1fb3p5bkxaYXhSSUEyZlEtaU9SNTNjUi1ZRTZIeEZSVi1kOXoxUE1CdTdMWmc?oc=5",
+      "type": "article",
+      "title": "What Powers Will President De la Espriella Have to Restructure the State? - ColombiaOne.com",
+      "date": "2026-12-27",
+      "source": "ColombiaOne.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjd2ZDMydzhqWUZHS1U1Slk4R0tWRDNUOGdiMWFEY3NUMXN4MUQ1NTdyQWs5UWo3X2NiTV9yR2t2cHFObWpiMUJlcmZ1T0MwTjJocVRHdVpiR05Fc2tmc0x2WGQzdlk0bm1fb3p5bkxaYXhSSUEyZlEtaU9SNTNjUi1ZRTZIeEZSVi1kOXoxUE1CdTdMWmc?oc=5",
+      "snippet": "What Powers Will President De la Espriella Have to Restructure the State? &nbsp;&nbsp; ColombiaOne.com"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMidEFVX3lxTFBXbUNDcGlnc1NsdHk2OGVoVGlRRm9lUmRFLXFuSl90OVdBSjl2SHJHNUgwX3k3ek5NUHJRZmJoUU9pSFE4YUVuX0pwcG00VFB6Z3o3eHhvNnFldXpZVUtUZFZpbmpUbUd5WHFzSmVWUnN2dXJS?oc=5",
       "type": "article",
@@ -28,6 +46,15 @@
       "date": "2026-12-26",
       "source": "Gulf Coast Media",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQzZsUWRsUmszTGJYSURSU251cDlCT2hCUWppM2VadnVpaERaTUFQMHU1U3VlUDA5YzVjNHo1bnpLck1DRVR4NXpfbWp3d19CVlpsaXpBWVZOTmVvNkVaQ041TmRvRnJsRl9iYk1UY1RjaGpfVXc1eGhKY1hVd2VWdjNMWkRiVW9XUFBHRE1kYXBnRnpyYkZnUEF4ZFV5eDRRQXZzbGtYdkc3eEp3dU1qRFY3Ymc?oc=5",
+      "snippet": "Legal Services Alabama names Michael Forton as new executive director &nbsp;&nbsp; Gulf Coast Media"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxPdHlpc0R4eGg0dVFMVmM4aVp0NTFKY040cEd5ZEVQaUV0OFhNZTZtRnYtQk81V1UzeVVEekE2RWxFenk2NEhHSE9XdXY3a3Y4NnNrZ1M3Rm96dXpVN0xJbGVCNVRsaDJCZV9tR19hWlRTSmlpamMzRE5NT3R0ZC1NWWZZNUgtR29oamdWNUZZcmx3S0xwWWtGZDdySFk1S0p5Y1FScklBRXZGS1k4V01YbA?oc=5",
+      "type": "article",
+      "title": "Legal Services Alabama names Michael Forton as new executive director - Gulf Coast Media",
+      "date": "2026-12-26",
+      "source": "Gulf Coast Media",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdHlpc0R4eGg0dVFMVmM4aVp0NTFKY040cEd5ZEVQaUV0OFhNZTZtRnYtQk81V1UzeVVEekE2RWxFenk2NEhHSE9XdXY3a3Y4NnNrZ1M3Rm96dXpVN0xJbGVCNVRsaDJCZV9tR19hWlRTSmlpamMzRE5NT3R0ZC1NWWZZNUgtR29oamdWNUZZcmx3S0xwWWtGZDdySFk1S0p5Y1FScklBRXZGS1k4V01YbA?oc=5",
       "snippet": "Legal Services Alabama names Michael Forton as new executive director &nbsp;&nbsp; Gulf Coast Media"
     },
     {
@@ -1325,33 +1352,6 @@
       "source": "Bloomberg Law News",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXduekNzWGYwMXF1d0NWVGsxUFpmb0huTGhjZUtRUGcyZk1ma3I2NGpweHJMbW1MTVNfcDdRQlVHZEZHa041aXZNOEhqYnBWMzZzUHE5YXhBWlRtamRDTlJFSU5KTFFhUG5Ta3hJQVNETnJ0MkVMODZSN042d1ptU0VqU2VtSmJqeGhtV0JfWXdhd2JXMTV5d3BSWlV0WXhpVmpnTUV2cXBDZjNiczZ2cE1uVVdOZmM?oc=5",
       "snippet": "NY High Court Scraps Law Penalizing Judges for Custody Decisions &nbsp;&nbsp; Bloomberg Law News"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
-      "type": "article",
-      "title": "Layoff Tracker: Capricor will nearly halve workforce while pushing Duchenne therapy forward - BioSpace",
-      "date": "2026-12-15",
-      "source": "BioSpace",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1N2d4NnYwN0JiU181Tm9vV0dUM1c1NWVMUHNCdlZFVmRSZXpmRFp3TnBQUVJXYnFYV1VlNVBIZXU0TzY4bE5BNTd4NGpIT21aYlZHMy1qSW1HWDFH?oc=5",
-      "snippet": "Layoff Tracker: Capricor will nearly halve workforce while pushing Duchenne therapy forward &nbsp;&nbsp; BioSpace"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWVWbHI3LVMyYmRJMVRvdGZySExfX1RnQ1F4Vk82SnN5RFdMSWFmcms4ZF9vVWhEd2xNMDBkUFdXTkNSVzhtQS1fQjFGeTJmamlXcUV0bV96anJNWlZYZURhV2JBVmJaNldRV0pxc1dkNC1FQ2xVelJMbkpnRmVVc19nNDlqQQ?oc=5",
-      "type": "article",
-      "title": "Dismissal With Prejudice in BPO Acne Product Class Action - JD Supra",
-      "date": "2026-12-15",
-      "source": "JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVWVWbHI3LVMyYmRJMVRvdGZySExfX1RnQ1F4Vk82SnN5RFdMSWFmcms4ZF9vVWhEd2xNMDBkUFdXTkNSVzhtQS1fQjFGeTJmamlXcUV0bV96anJNWlZYZURhV2JBVmJaNldRV0pxc1dkNC1FQ2xVelJMbkpnRmVVc19nNDlqQQ?oc=5",
-      "snippet": "Dismissal With Prejudice in BPO Acne Product Class Action &nbsp;&nbsp; JD Supra"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxNMUowUjBmbVd1Y0VHOUI0TTc2anN5emhVdklLV09pVXRiZGVWYWxwMHpPMTBjNzNDSGpfNVNnX1JGeWdtYXBQeUZ4ZWE2NFpPbVpKclNGOWwwV09ra0FVdDlzR3Jyb1FRRTMtSkZkSGJkU3NOUzREcUJLUWpuQ0dDQnJJVzNhMHRwcjhvdnIxMG92ajF5VnBKVy1jS2NYZw?oc=5",
-      "type": "article",
-      "title": "Swain Law Firm Highlights Estate Planning and Succession Gaps Among Texas Business Owners - Yahoo Finance",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMUowUjBmbVd1Y0VHOUI0TTc2anN5emhVdklLV09pVXRiZGVWYWxwMHpPMTBjNzNDSGpfNVNnX1JGeWdtYXBQeUZ4ZWE2NFpPbVpKclNGOWwwV09ra0FVdDlzR3Jyb1FRRTMtSkZkSGJkU3NOUzREcUJLUWpuQ0dDQnJJVzNhMHRwcjhvdnIxMG92ajF5VnBKVy1jS2NYZw?oc=5",
-      "snippet": "Swain Law Firm Highlights Estate Planning and Succession Gaps Among Texas Business Owners &nbsp;&nbsp; Yahoo Finance"
     }
   ]
 }
