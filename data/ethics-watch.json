@@ -1,8 +1,98 @@
 {
-  "lastRun": "2026-12-27T17:17:24.050062+00:00",
+  "lastRun": "2026-12-28T21:23:46.684973+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 3,
+  "addedThisRun": 12,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
+      "type": "article",
+      "title": "Arizona Licenses An AI-Native Law Firm Without Mentioning AI - Legal 500",
+      "date": "2026-12-28",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
+      "snippet": "Arizona Licenses An AI-Native Law Firm Without Mentioning AI &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWUZUWlZvZTdnbE81RndyakF5MlQtUUtFUWFkck5SeHBjTFlmemIzTHNKU292bzFJNlY2YWg3Y2RxU21SanRMODM0b2kxTEVtOUJXZHBxbFJ3QXZoZzBITVZFMHVkbDluOE5Sclowdnc5SldOYm15bHpBbHcwRFRSb0F0aXhwbTV0cVhtVzVhQ1BHSnoxUEdCdnQ5SWRPSFdiV2NiVTNJc0tiNVBRNWhzcHlOTXQxYVZQXzd6cDBZYjlXMWNDdnF1TmFMVDBfaFJMRUZscXQ1eDFwMGFLVk9hMEh6dlVndDgwamZ3ZS1qTmpaaEwxM0Jvc3gwZmFxdw?oc=5",
+      "type": "article",
+      "title": "Judge Must Recuse From Criminal Cases Involving Legal Services Group That Employs Spouse: Judicial Ethics Opinion 26-116 - Law.com",
+      "date": "2026-12-28",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWUZUWlZvZTdnbE81RndyakF5MlQtUUtFUWFkck5SeHBjTFlmemIzTHNKU292bzFJNlY2YWg3Y2RxU21SanRMODM0b2kxTEVtOUJXZHBxbFJ3QXZoZzBITVZFMHVkbDluOE5Sclowdnc5SldOYm15bHpBbHcwRFRSb0F0aXhwbTV0cVhtVzVhQ1BHSnoxUEdCdnQ5SWRPSFdiV2NiVTNJc0tiNVBRNWhzcHlOTXQxYVZQXzd6cDBZYjlXMWNDdnF1TmFMVDBfaFJMRUZscXQ1eDFwMGFLVk9hMEh6dlVndDgwamZ3ZS1qTmpaaEwxM0Jvc3gwZmFxdw?oc=5",
+      "snippet": "Judge Must Recuse From Criminal Cases Involving Legal Services Group That Employs Spouse: Judicial Ethics Opinion 26-116 &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDFWZlVGd29LX0pIenFQVUNHZ3RfUlhSa2JwU1pnY2FBNEt2YWNSWEhzMGF3QWZwdE5MWUE1d29IUVpGc083Y09WWTBhVUhnaGVfZzl6SmFIV1ZvWExJUGZ6azJ3OGhzWFlDU1Fta0psc2pDSnVJTG9XTXUtNkNUM21ockpsbG1oSjhubVZhR3o5elJjMk5vVHkzSGR1ai1rdEZj?oc=5",
+      "type": "article",
+      "title": "What our surveys show about the state of the industry in 2026 - Modern Healthcare",
+      "date": "2026-12-28",
+      "source": "Modern Healthcare",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMDFWZlVGd29LX0pIenFQVUNHZ3RfUlhSa2JwU1pnY2FBNEt2YWNSWEhzMGF3QWZwdE5MWUE1d29IUVpGc083Y09WWTBhVUhnaGVfZzl6SmFIV1ZvWExJUGZ6azJ3OGhzWFlDU1Fta0psc2pDSnVJTG9XTXUtNkNUM21ockpsbG1oSjhubVZhR3o5elJjMk5vVHkzSGR1ai1rdEZj?oc=5",
+      "snippet": "What our surveys show about the state of the industry in 2026 &nbsp;&nbsp; Modern Healthcare"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxORHRra2wzdF9WRFdDSjlfYklBR3N1MW5yNmV2U1RiUGhPNVZmc0JmTHd3ZVlubVp1REc3YnY2S21sYnBzaDhjdjlBMFliamdBUE9SODktMVN2SWtmNXVMVE51SVlSNXBRWmZtVlZYUXZUaXBBendjRUxSNWd4LXpta2ljWjQ1SktCYzRBRjJ3RVFxYXpYOEZBa2RERkhodw?oc=5",
+      "type": "article",
+      "title": "Predictions For The Business Of Law In 2027 - Forbes",
+      "date": "2026-12-28",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHRra2wzdF9WRFdDSjlfYklBR3N1MW5yNmV2U1RiUGhPNVZmc0JmTHd3ZVlubVp1REc3YnY2S21sYnBzaDhjdjlBMFliamdBUE9SODktMVN2SWtmNXVMVE51SVlSNXBRWmZtVlZYUXZUaXBBendjRUxSNWd4LXpta2ljWjQ1SktCYzRBRjJ3RVFxYXpYOEZBa2RERkhodw?oc=5",
+      "snippet": "Predictions For The Business Of Law In 2027 &nbsp;&nbsp; Forbes"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiiwJBVV95cUxObHIweWZoNjZVZVJwOVpYU05EbEZHdVRRV0FYS2tDb2haTUk4ZFlVWGstRUFwY0dVdUpfZ1BRMWdMUWgwZDJPS09Sc1Ywa0hNUHVoUENiUHJnS0pqZ3QyRW5kbng2UlA1OUh2ZW9lOGdkbHZsQlVKT2RBeGFqdTlFZEFlb2tONTRWOHgwdnFPVDJYbXYyQ3JTakVsU1RzWVNWR05IR24ydEJEZE1DV0Y1U0c0LTRGY2kyYmw1MUczelBCbkgzQUFzb1hJYVRGNHFSREFfdzExMHJ3TFVXWFVpZ2prSnI0WDZBaUhqWGNEQ0RId1JyS0xJT1Fla1FJZ1VFZHliY3VycnlWSlE?oc=5",
+      "type": "article",
+      "title": "Cyber Threat Actors Target Critical Infrastructure Companies: Steps You Can Take Now To Manage Regulatory And Legal Risk - Legal 500",
+      "date": "2026-12-28",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxObHIweWZoNjZVZVJwOVpYU05EbEZHdVRRV0FYS2tDb2haTUk4ZFlVWGstRUFwY0dVdUpfZ1BRMWdMUWgwZDJPS09Sc1Ywa0hNUHVoUENiUHJnS0pqZ3QyRW5kbng2UlA1OUh2ZW9lOGdkbHZsQlVKT2RBeGFqdTlFZEFlb2tONTRWOHgwdnFPVDJYbXYyQ3JTakVsU1RzWVNWR05IR24ydEJEZE1DV0Y1U0c0LTRGY2kyYmw1MUczelBCbkgzQUFzb1hJYVRGNHFSREFfdzExMHJ3TFVXWFVpZ2prSnI0WDZBaUhqWGNEQ0RId1JyS0xJT1Fla1FJZ1VFZHliY3VycnlWSlE?oc=5",
+      "snippet": "Cyber Threat Actors Target Critical Infrastructure Companies: Steps You Can Take Now To Manage Regulatory And Legal Risk &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMinAFBVV95cUxQel9CZTBmd1ppTi1IaEZxdVp1RFdvVE4wMHljQVlvMEJJYTRleG13TUdyVmVKMW56cGluc25VX0JLRFFPY3p6ZThCS3g3UHpZVkFJbmFFRllwdldfUlpjcWhHTnBsNUxMS3BRMXU4VHA3anROcUdFQzE2TEgxTEtQMzlnYVljZUlKbW00ekt0a3FVeFNSNmVIalpEN3Y?oc=5",
+      "type": "article",
+      "title": "Need help or know someone who does? A guide to NKY resources - LINK nky",
+      "date": "2026-12-28",
+      "source": "LINK nky",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQel9CZTBmd1ppTi1IaEZxdVp1RFdvVE4wMHljQVlvMEJJYTRleG13TUdyVmVKMW56cGluc25VX0JLRFFPY3p6ZThCS3g3UHpZVkFJbmFFRllwdldfUlpjcWhHTnBsNUxMS3BRMXU4VHA3anROcUdFQzE2TEgxTEtQMzlnYVljZUlKbW00ekt0a3FVeFNSNmVIalpEN3Y?oc=5",
+      "snippet": "Need help or know someone who does? A guide to NKY resources &nbsp;&nbsp; LINK nky"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa2tfbUJNNnhiQlZxNXFUeDBYYzBqaDJ6WFdyYUZxOWdjLUxWNVViS3puOWpZVDVJR3F6LThvWXE1MXY0VFpPZzR6Vzd0WHRabTJmQ195LUFfQzQ0dXJFNF91MllIbUFReXJRLWFvMG9pX2ZZVW56VkZsQy0wQ3RJY3dqUjc4eG9FVjRRN01IRFdqMURVZkc0MG5jdHIzWmZEcnAySFhoVU02ZUc1WkwxVjZ2Q0RIQjVfT3dsYW9aRUgzNG1OOC1LSXpGcFB5dldaNzZkeWpTcTdKdGtQZnB3SDdkUQ?oc=5",
+      "type": "article",
+      "title": "AI and Privileged Data at New York Law Firms: The Confidentiality Gap No One Approved - ACCESS Newswire",
+      "date": "2026-12-28",
+      "source": "ACCESS Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa2tfbUJNNnhiQlZxNXFUeDBYYzBqaDJ6WFdyYUZxOWdjLUxWNVViS3puOWpZVDVJR3F6LThvWXE1MXY0VFpPZzR6Vzd0WHRabTJmQ195LUFfQzQ0dXJFNF91MllIbUFReXJRLWFvMG9pX2ZZVW56VkZsQy0wQ3RJY3dqUjc4eG9FVjRRN01IRFdqMURVZkc0MG5jdHIzWmZEcnAySFhoVU02ZUc1WkwxVjZ2Q0RIQjVfT3dsYW9aRUgzNG1OOC1LSXpGcFB5dldaNzZkeWpTcTdKdGtQZnB3SDdkUQ?oc=5",
+      "snippet": "AI and Privileged Data at New York Law Firms: The Confidentiality Gap No One Approved &nbsp;&nbsp; ACCESS Newswire"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxNQVVpcXRhTVRmeVQ4Mzk0NjdyUVYzLTU5TGllZVZtSjBYUDlUQllBOTVEZy1fR3JkRnlDTFlaSDliV3dqeWZMdGdIWVktSEtNOVFOZXVydldZQTlMc2h1UnltRFA5bkRqak9jV1p2OGVqMXVLTjNiN2ZRQXp6NDF4bTZCeWV2VElDVm5iYkNOWVlOakthQnI5cG5NMjZUUQ?oc=5",
+      "type": "article",
+      "title": "Popeyes Franchisee Seeks Share of Chicken Price-Fixing Settlements in $5 Million Lawsuit - Law Commentary",
+      "date": "2026-12-28",
+      "source": "Law Commentary",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQVVpcXRhTVRmeVQ4Mzk0NjdyUVYzLTU5TGllZVZtSjBYUDlUQllBOTVEZy1fR3JkRnlDTFlaSDliV3dqeWZMdGdIWVktSEtNOVFOZXVydldZQTlMc2h1UnltRFA5bkRqak9jV1p2OGVqMXVLTjNiN2ZRQXp6NDF4bTZCeWV2VElDVm5iYkNOWVlOakthQnI5cG5NMjZUUQ?oc=5",
+      "snippet": "Popeyes Franchisee Seeks Share of Chicken Price-Fixing Settlements in $5 Million Lawsuit &nbsp;&nbsp; Law Commentary"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWVpNWkxOEtGZldUN3FCdWNBY1hpa1pteVZEWmxVRFVZenE4Z0lBRUtDMExUcXRiSmVpRUd4ZnlwOURLWVFGelBXYk9PeTI5Z3JVWXJlSmlnTDJ0b0VyZXAtVVlYZ0ZzTDFQd2VzZFdJZTEyWW1kdnRPYUZod1BiZWZuZjNjZmt2YmY1ODdFRFc4czJON2NJRks0VmR1TGFOXzVWQmhVN2c4UDFrakM2VUhSYnl4WkZwbkZtMUItNUFXeDFrbWc?oc=5",
+      "type": "article",
+      "title": "Even Fugitives Have Rights: The Limits of the Fugitive Disentitlement Doctrine - Law.com",
+      "date": "2026-12-28",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTWVpNWkxOEtGZldUN3FCdWNBY1hpa1pteVZEWmxVRFVZenE4Z0lBRUtDMExUcXRiSmVpRUd4ZnlwOURLWVFGelBXYk9PeTI5Z3JVWXJlSmlnTDJ0b0VyZXAtVVlYZ0ZzTDFQd2VzZFdJZTEyWW1kdnRPYUZod1BiZWZuZjNjZmt2YmY1ODdFRFc4czJON2NJRks0VmR1TGFOXzVWQmhVN2c4UDFrakM2VUhSYnl4WkZwbkZtMUItNUFXeDFrbWc?oc=5",
+      "snippet": "Even Fugitives Have Rights: The Limits of the Fugitive Disentitlement Doctrine &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFZpZTNSSTcxVmpwdExvOFh0UUJCT0UtZDlxRGFzRXV6TFJ0NXRPbi13azRZQ3JJV0M3RjVnNzJ6M0t6MDJqTURBa2tNSzNEb3VFVGpPaklHWUhDZ1ZlaTBPX3B3bHRfTGJYNGs4TGp3NkFFOTRBZHQ0RmN4VjNmM0tXS2RER0NUaVVfMU9RZHg?oc=5",
+      "type": "article",
+      "title": "Yoest: Private equity buying emergency services - Boston Herald",
+      "date": "2026-12-28",
+      "source": "Boston Herald",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFZpZTNSSTcxVmpwdExvOFh0UUJCT0UtZDlxRGFzRXV6TFJ0NXRPbi13azRZQ3JJV0M3RjVnNzJ6M0t6MDJqTURBa2tNSzNEb3VFVGpPaklHWUhDZ1ZlaTBPX3B3bHRfTGJYNGs4TGp3NkFFOTRBZHQ0RmN4VjNmM0tXS2RER0NUaVVfMU9RZHg?oc=5",
+      "snippet": "Yoest: Private equity buying emergency services &nbsp;&nbsp; Boston Herald"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYlNyaC0xd3pqRzU1eFo3LUdESkJOVHAzRjcwa2w5Z3ZHRThHcVBxYXJYRmhNdkJWYTk4Z2hxYnh3djlzTEVFd19vWWZpUWVDRUZPNjFrMU1vNFo1Vkxuc0dlVGNicmlMX2M2ck0tYUFPSm1Cc3p3d2Q0NTBkNGN4cXB5MWktUkZTVE14MVA3ZzRmZ1huN2MtdF9jbW1CUHhCTGd5V0w5dVBmWTRBbElpM1lDdFZfcE5ycEVRM2JScXJ0Umo4TGlrNEZfU3U0ek92aEVEUw?oc=5",
       "type": "article",
@@ -20,6 +110,15 @@
       "source": "ColombiaOne.com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjd2ZDMydzhqWUZHS1U1Slk4R0tWRDNUOGdiMWFEY3NUMXN4MUQ1NTdyQWs5UWo3X2NiTV9yR2t2cHFObWpiMUJlcmZ1T0MwTjJocVRHdVpiR05Fc2tmc0x2WGQzdlk0bm1fb3p5bkxaYXhSSUEyZlEtaU9SNTNjUi1ZRTZIeEZSVi1kOXoxUE1CdTdMWmc?oc=5",
       "snippet": "What Powers Will President De la Espriella Have to Restructure the State? &nbsp;&nbsp; ColombiaOne.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWpKVmJRdC1JUGdkV09ISFlaNWV6dmVaaHFTNUlCamd2YVFGMjlKb29QeGxuRVNPczA5aEFPbzNhWms2STc0V1paYkRaRlBrM3QxcTAyTG9wYTFoNWxMckhlNEUwNlQwbjBpXzFEbGhYaHVBQlo3dURXRktDY3pjYUwzNDlsdw?oc=5",
+      "type": "article",
+      "title": "CEO Outlook – entrepreneurship edition - EY",
+      "date": "2026-12-27",
+      "source": "EY",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMWpKVmJRdC1JUGdkV09ISFlaNWV6dmVaaHFTNUlCamd2YVFGMjlKb29QeGxuRVNPczA5aEFPbzNhWms2STc0V1paYkRaRlBrM3QxcTAyTG9wYTFoNWxMckhlNEUwNlQwbjBpXzFEbGhYaHVBQlo3dURXRktDY3pjYUwzNDlsdw?oc=5",
+      "snippet": "CEO Outlook – entrepreneurship edition &nbsp;&nbsp; EY"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMidEFVX3lxTFBXbUNDcGlnc1NsdHk2OGVoVGlRRm9lUmRFLXFuSl90OVdBSjl2SHJHNUgwX3k3ek5NUHJRZmJoUU9pSFE4YUVuX0pwcG00VFB6Z3o3eHhvNnFldXpZVUtUZFZpbmpUbUd5WHFzSmVWUnN2dXJS?oc=5",
@@ -56,6 +155,15 @@
       "source": "Gulf Coast Media",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdHlpc0R4eGg0dVFMVmM4aVp0NTFKY040cEd5ZEVQaUV0OFhNZTZtRnYtQk81V1UzeVVEekE2RWxFenk2NEhHSE9XdXY3a3Y4NnNrZ1M3Rm96dXpVN0xJbGVCNVRsaDJCZV9tR19hWlRTSmlpamMzRE5NT3R0ZC1NWWZZNUgtR29oamdWNUZZcmx3S0xwWWtGZDdySFk1S0p5Y1FScklBRXZGS1k4V01YbA?oc=5",
       "snippet": "Legal Services Alabama names Michael Forton as new executive director &nbsp;&nbsp; Gulf Coast Media"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eGc0OGJ2TGZfUkt4M2FKQ0lsRXNLd09ZaFdWb05ZVHNkcy1pTjNPNTRJY0ZNUGxfOXRHdWcycE5mNy1DYjk1SGFvVVlOV1Z2bm1QV190cmJwRlMwbU1pSFEyWGI5czkxU0ZIVGpnbm5HcEI2T0FfNmZ0YW1jVk0?oc=5",
+      "type": "article",
+      "title": "New Mountain Completes Appleby Investment - Bernews",
+      "date": "2026-12-26",
+      "source": "Bernews",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1eGc0OGJ2TGZfUkt4M2FKQ0lsRXNLd09ZaFdWb05ZVHNkcy1pTjNPNTRJY0ZNUGxfOXRHdWcycE5mNy1DYjk1SGFvVVlOV1Z2bm1QV190cmJwRlMwbU1pSFEyWGI5czkxU0ZIVGpnbm5HcEI2T0FfNmZ0YW1jVk0?oc=5",
+      "snippet": "New Mountain Completes Appleby Investment &nbsp;&nbsp; Bernews"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWUszT0toQk91YUFGa1ZLZDR4Uk5aNE5JeUFNbjZ4dVpJSml4NVBySXJIR09vSmtEQnJBY0JJVC13bG1VcFNFNkFZN0E2QjQzTzVNRXNpOUxhV1NoWTY0NzlOWWVlUXNaTTRfdFZuMmplaVN4dDRkMGFVMkxlcW5CSWVSeExEel9iYUNDTU9GSTB6OHdOWmtBTURsVFo0a0J2YlFvQUVrbVdoYkdwa0tFcElvZFBWOWNZVm1CVkRNRTRvVlVwS1Z1akJZbDJoUkhkdHJKd0hnQVJkUC14RkpOWHpYQ0JRUQ?oc=5",
@@ -1244,114 +1352,6 @@
       "source": "The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWTBvMFVjRVdRM0trdHpGMHZFNW95ZG8tRHVNSnVHdTZvMkNJU084ZE1ybFJmLWpFYzlRVHlRUW5xY3pYWUZUOVdxV0x4djl2Nk1ZcEpDRUxVcjAxUC02dGUzVS1tYnBVMEpnSUplS0liUTF2dkVLc0wxMXU5SzJicGhGUzhEZw?oc=5",
       "snippet": "Establishing a UK Office in 2027: Key Considerations &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimAFBVV95cUxObGhyS1F5cUQ3bUdQc0RDc05FcTRYYUtSUm9sSi1qMm5PbWtjSTVNc1dBb2hQNC1ZdFdrLS1MZUNCY0xteFB0QzM4SGxYbldKSjk3WnpQb2ZKR2dNTC1BUnJkUnpFZEU0YjV0SmVIMnJBR19Fc21fM0NseEo1SnFabml6aWJPUW1Wd0xVdzRIRXZsVTRfSWwycg?oc=5",
-      "type": "article",
-      "title": "Ajax Raises $13 Million in Funding Led by Fika Ventures - citybiz",
-      "date": "2026-12-15",
-      "source": "citybiz",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGhyS1F5cUQ3bUdQc0RDc05FcTRYYUtSUm9sSi1qMm5PbWtjSTVNc1dBb2hQNC1ZdFdrLS1MZUNCY0xteFB0QzM4SGxYbldKSjk3WnpQb2ZKR2dNTC1BUnJkUnpFZEU0YjV0SmVIMnJBR19Fc21fM0NseEo1SnFabml6aWJPUW1Wd0xVdzRIRXZsVTRfSWwycg?oc=5",
-      "snippet": "Ajax Raises $13 Million in Funding Led by Fika Ventures &nbsp;&nbsp; citybiz"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdklLdTQtajY5Njd6NUNvRWwtNUV6R1FYdGRIZjdWbHNPZUt0WjVQVWZYZTN2S2N3Nmg0YUtsNlN6OUxfSzlROEw5dUJ0d00xRUhSdnlHZnRzWmJ4UFloT3V1RjUzN0R6TFBkc1I5X2NBMEw0bFlkdnZMV3hLTGQ5Ri11YkI2OGhIelM4SkxTTWZMbTFLZ1VpdjZzMmc0b0pKcFBBN3RfSWU3VHBQS1FxTjd0QnR0LVNRVGl6OTVibU0zZw?oc=5",
-      "type": "article",
-      "title": "Irenic Acquisition Agrees to Combine With Atticor Group LLC | IACQ SEC Filing - Form 425 - StockTitan",
-      "date": "2026-12-15",
-      "source": "StockTitan",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdklLdTQtajY5Njd6NUNvRWwtNUV6R1FYdGRIZjdWbHNPZUt0WjVQVWZYZTN2S2N3Nmg0YUtsNlN6OUxfSzlROEw5dUJ0d00xRUhSdnlHZnRzWmJ4UFloT3V1RjUzN0R6TFBkc1I5X2NBMEw0bFlkdnZMV3hLTGQ5Ri11YkI2OGhIelM4SkxTTWZMbTFLZ1VpdjZzMmc0b0pKcFBBN3RfSWU3VHBQS1FxTjd0QnR0LVNRVGl6OTVibU0zZw?oc=5",
-      "snippet": "Irenic Acquisition Agrees to Combine With Atticor Group LLC | IACQ SEC Filing - Form 425 &nbsp;&nbsp; StockTitan"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDJPcDhLajBzWVBycWN6R0xuYkM0Qm85THM4OURBMm4wTmlWZXJjRnZwRmw0T3BGZnpCWmNEN0xFMVZEWlZXSnI1czBZdEFuRExIT244TWZzVDJqSzktNTBJSFdZeEs2Wjd2c1BBbUpiekowazN2N1ZtdmlYdWpnRXB0b0laZnpZcjZUa0JJZ19fXzhxQ0g4QnkxNWtCNzZEeWx2MA?oc=5",
-      "type": "article",
-      "title": "German intelligence adds 682 pages of new evidence about AfD party - Laodong.vn",
-      "date": "2026-12-15",
-      "source": "Laodong.vn",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeDJPcDhLajBzWVBycWN6R0xuYkM0Qm85THM4OURBMm4wTmlWZXJjRnZwRmw0T3BGZnpCWmNEN0xFMVZEWlZXSnI1czBZdEFuRExIT244TWZzVDJqSzktNTBJSFdZeEs2Wjd2c1BBbUpiekowazN2N1ZtdmlYdWpnRXB0b0laZnpZcjZUa0JJZ19fXzhxQ0g4QnkxNWtCNzZEeWx2MA?oc=5",
-      "snippet": "German intelligence adds 682 pages of new evidence about AfD party &nbsp;&nbsp; Laodong.vn"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdU1Tc1VvZlp2WkpGbzNiNjlTV3ZnSnVUT3hObnBoMnJaSlZUVlFFZVBFdGZ3eDVrcW91S01NamIzcUZpSGR4SHFiQWtpdzRuQnJiTGFSbW5ERXJYNzMyRTMtY25GeWktdXNPeVZnY2VjMkJ2Rm1NVVlKdm1xb2g2OVNXelJOQXlkMmRVMWRqekVncFZaWGR0RURaQ25WMDhXVnB3ZjAwck1Ud1VfM3RtSFI5bnhDcENhRXBTN2p4WUlCSGc2NDdQQ1hJcEkzVkFsT3ItV3lJVVk?oc=5",
-      "type": "article",
-      "title": "The Valley Law Group’s Katelyn Morgan Selected to 2027 Super Lawyers Rising Stars List - Tallahassee Democrat",
-      "date": "2026-12-15",
-      "source": "Tallahassee Democrat",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdU1Tc1VvZlp2WkpGbzNiNjlTV3ZnSnVUT3hObnBoMnJaSlZUVlFFZVBFdGZ3eDVrcW91S01NamIzcUZpSGR4SHFiQWtpdzRuQnJiTGFSbW5ERXJYNzMyRTMtY25GeWktdXNPeVZnY2VjMkJ2Rm1NVVlKdm1xb2g2OVNXelJOQXlkMmRVMWRqekVncFZaWGR0RURaQ25WMDhXVnB3ZjAwck1Ud1VfM3RtSFI5bnhDcENhRXBTN2p4WUlCSGc2NDdQQ1hJcEkzVkFsT3ItV3lJVVk?oc=5",
-      "snippet": "The Valley Law Group’s Katelyn Morgan Selected to 2027 Super Lawyers Rising Stars List &nbsp;&nbsp; Tallahassee Democrat"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUF5YXVnNWZmeFNpV2JpWEhxcTdIRzFyZmkwVTg1VUh6REhtNTVmUW5FR3JOSnV2ZEhiNlFkaklyMGNLN2ZZaFhRaldrZE1jR3RTX29UXzFkR2dBTVdQUUF4MlVfNEFHa09jSkt0ZHdpc1FCWWY1bUhnQkVWTkZFUmlFVXhJOVpqSzRkSDZtcExXRWFHcF9MNmhkSU5mYzJtNGJIMEVXdkJMUGVvajk3S1Z2VUNYeVgyaTZUSQ?oc=5",
-      "type": "article",
-      "title": "People Moves: Focus' Nathanson to Advise Cross-Border UHNW Advisory - Wealth Management",
-      "date": "2026-12-15",
-      "source": "Wealth Management",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSUF5YXVnNWZmeFNpV2JpWEhxcTdIRzFyZmkwVTg1VUh6REhtNTVmUW5FR3JOSnV2ZEhiNlFkaklyMGNLN2ZZaFhRaldrZE1jR3RTX29UXzFkR2dBTVdQUUF4MlVfNEFHa09jSkt0ZHdpc1FCWWY1bUhnQkVWTkZFUmlFVXhJOVpqSzRkSDZtcExXRWFHcF9MNmhkSU5mYzJtNGJIMEVXdkJMUGVvajk3S1Z2VUNYeVgyaTZUSQ?oc=5",
-      "snippet": "People Moves: Focus' Nathanson to Advise Cross-Border UHNW Advisory &nbsp;&nbsp; Wealth Management"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBkd2ZkdENrS0hRbGxhaTJjSmE4VXdlc0RXQnZocnNNNkVGM3FPdDlHMGpFa295RVdlNF9sMmpBZXBaMlFjcGtLQ09veU05QW94Tkk2ZUREZXdDRGZldlJoMzBKbEU2OXEyNFRHaWRqandqbjdOV05Lc3J3WWJDalJaQ1JqTGgxVTdSbG5EQQ?oc=5",
-      "type": "article",
-      "title": "Law Firm Chair Elected to Business Organization - Westfair Communications",
-      "date": "2026-12-15",
-      "source": "Westfair Communications",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcHBkd2ZkdENrS0hRbGxhaTJjSmE4VXdlc0RXQnZocnNNNkVGM3FPdDlHMGpFa295RVdlNF9sMmpBZXBaMlFjcGtLQ09veU05QW94Tkk2ZUREZXdDRGZldlJoMzBKbEU2OXEyNFRHaWRqandqbjdOV05Lc3J3WWJDalJaQ1JqTGgxVTdSbG5EQQ?oc=5",
-      "snippet": "Law Firm Chair Elected to Business Organization &nbsp;&nbsp; Westfair Communications"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMif0FVX3lxTE9ockRma2R0UmF0b2piWWYyR1o4bmdvRk85cEVMVjhXaUFOY0JJQ2FzbEhVekJJUkpmUDBUT0ExOWdoX0tiR2ZUdXJoNi1heEpQTjRHZzZseVZHMUNNbFBLUzFzeFVpYnU3REhBeHJQdVVtc3dtN0RscHJLcDZ2dmM?oc=5",
-      "type": "article",
-      "title": "Tulsa’s Thrive PEO acquired by national HR outsourcing company - The Journal Record",
-      "date": "2026-12-15",
-      "source": "The Journal Record",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ockRma2R0UmF0b2piWWYyR1o4bmdvRk85cEVMVjhXaUFOY0JJQ2FzbEhVekJJUkpmUDBUT0ExOWdoX0tiR2ZUdXJoNi1heEpQTjRHZzZseVZHMUNNbFBLUzFzeFVpYnU3REhBeHJQdVVtc3dtN0RscHJLcDZ2dmM?oc=5",
-      "snippet": "Tulsa’s Thrive PEO acquired by national HR outsourcing company &nbsp;&nbsp; The Journal Record"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHNrbXhtb0o3aS12TFFqWkJPbkp0Mk1QbmhRX1c4eEhjNHFxS2EySEJmRjNYaFJ1WmZBVGFmOWx3RTlybFJPZEFzWEJpWE01YURuQnZQQU5XY3FSelhFTkNaRlRlTFI4WUxtdzlYVWNUSXBJc1lNbkVwQkZreE05TFpVdW5qSDMxSjZPa2llS0tHUUgwNmEzeGJVUWdSeFQ5Rm5SRVVjZENBQ0liN2xfX9IBtgFBVV95cUxOVTJJVGpJOWdhdXh5Nmd4QzJmSFZaemc0ZVJMSVprX3FOc0lIdVhpX2RXQWE0Z211aXEwUjZGeTA4QV9fOXVVbGhSdHZQSmRfTTJWWGZOOC1BR09SOFNjQWNoWXo2UTlLaFZqcFJPaDV1MS1aOTVtZkJUVllmUkltRVFzNk8xamNYR0Yya2plNmtuZWt5Z1hhUWJYb1dsOTEwN0tTZ0pQZWJqWHZRRmRoQmhWUEx5UQ?oc=5",
-      "type": "article",
-      "title": "Massachusetts Court Rejects Chapter 93A Claim Despite Finding Bad-Faith Breach - The National Law Review",
-      "date": "2026-12-15",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRHNrbXhtb0o3aS12TFFqWkJPbkp0Mk1QbmhRX1c4eEhjNHFxS2EySEJmRjNYaFJ1WmZBVGFmOWx3RTlybFJPZEFzWEJpWE01YURuQnZQQU5XY3FSelhFTkNaRlRlTFI4WUxtdzlYVWNUSXBJc1lNbkVwQkZreE05TFpVdW5qSDMxSjZPa2llS0tHUUgwNmEzeGJVUWdSeFQ5Rm5SRVVjZENBQ0liN2xfX9IBtgFBVV95cUxOVTJJVGpJOWdhdXh5Nmd4QzJmSFZaemc0ZVJMSVprX3FOc0lIdVhpX2RXQWE0Z211aXEwUjZGeTA4QV9fOXVVbGhSdHZQSmRfTTJWWGZOOC1BR09SOFNjQWNoWXo2UTlLaFZqcFJPaDV1MS1aOTVtZkJUVllmUkltRVFzNk8xamNYR0Yya2plNmtuZWt5Z1hhUWJYb1dsOTEwN0tTZ0pQZWJqWHZRRmRoQmhWUEx5UQ?oc=5",
-      "snippet": "Massachusetts Court Rejects Chapter 93A Claim Despite Finding Bad-Faith Breach &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmhQemk4dkd5RFlSRWE0dklraDhJOFoxdGgyaVNmWDhoTTkxai1mREphT3BNemNja0lCRU95d2FISnZ4aWtFT2ZjcFBDenI4dXVacWh3MUJ4Z1BnektDbzBKLXhOQlQyMFVFMTJSMENRSHoxUjRSNE1jbFJ0dHJPcDJyMjRMYXNNU1BZVE1rRHhGQjIzVHhnTlBsemUxeDBjZkluRGFweVVVUDlYS1A4?oc=5",
-      "type": "article",
-      "title": "A Business—and A Career—built On M&A - Legal 500",
-      "date": "2026-12-15",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmhQemk4dkd5RFlSRWE0dklraDhJOFoxdGgyaVNmWDhoTTkxai1mREphT3BNemNja0lCRU95d2FISnZ4aWtFT2ZjcFBDenI4dXVacWh3MUJ4Z1BnektDbzBKLXhOQlQyMFVFMTJSMENRSHoxUjRSNE1jbFJ0dHJPcDJyMjRMYXNNU1BZVE1rRHhGQjIzVHhnTlBsemUxeDBjZkluRGFweVVVUDlYS1A4?oc=5",
-      "snippet": "A Business—and A Career—built On M&A &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmpWTlNLMkxtd3VoTHRCeW91RWVUbS04R3VxRERKY1JOOTE3dzZlc1A4dzA1NU1vajBYQjdUQUl5Wm16VDFfWGtHTjl4elFDcV8wNVJ6ZHA5RHZhcDFwRHN4MkVzZy1RQklwVjZlSlhyVWJUam4wTVlETXBVRS1fYTFZQWZjVU1SR2Z5VDU3NjRqeDdnbWNqRWtxQXlLYzR4cDdZbFB3NkwxU2huanpzS3dJbzA1VVd1cExySDlFeEJQTlpTVmZJcnRXalduMDdRSnc?oc=5",
-      "type": "article",
-      "title": "Commentary: As private equity eyes Michigan electricity customers, the industry’s track record raises concerns - Michigan Advance",
-      "date": "2026-12-15",
-      "source": "Michigan Advance",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmpWTlNLMkxtd3VoTHRCeW91RWVUbS04R3VxRERKY1JOOTE3dzZlc1A4dzA1NU1vajBYQjdUQUl5Wm16VDFfWGtHTjl4elFDcV8wNVJ6ZHA5RHZhcDFwRHN4MkVzZy1RQklwVjZlSlhyVWJUam4wTVlETXBVRS1fYTFZQWZjVU1SR2Z5VDU3NjRqeDdnbWNqRWtxQXlLYzR4cDdZbFB3NkwxU2huanpzS3dJbzA1VVd1cExySDlFeEJQTlpTVmZJcnRXalduMDdRSnc?oc=5",
-      "snippet": "Commentary: As private equity eyes Michigan electricity customers, the industry’s track record raises concerns &nbsp;&nbsp; Michigan Advance"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMimwFBVV95cUxOdldDd0hxdVkzdzJ5SE5GLXAxaTBJemQ2M3R4U2hIeWg1RU00NlJpcWN3Q1gtbWs5UEZvam5MVlNuMlNwSFRNSEhFeHZMcnRYS2lvWUFsa2ZTT2JNT0xnd0RhZU1sOGxHa2Q1RHl5RUtUMVI0OHRxNXhKN09iVHVwcDQteHJMTHhHUGZENEx6emFVV3FkRkRkQU5xbw?oc=5",
-      "type": "article",
-      "title": "Boutique law firm merges into Meyer Unkovic & Scott, adding 10 lawyers - Yahoo Finance",
-      "date": "2026-12-15",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdldDd0hxdVkzdzJ5SE5GLXAxaTBJemQ2M3R4U2hIeWg1RU00NlJpcWN3Q1gtbWs5UEZvam5MVlNuMlNwSFRNSEhFeHZMcnRYS2lvWUFsa2ZTT2JNT0xnd0RhZU1sOGxHa2Q1RHl5RUtUMVI0OHRxNXhKN09iVHVwcDQteHJMTHhHUGZENEx6emFVV3FkRkRkQU5xbw?oc=5",
-      "snippet": "Boutique law firm merges into Meyer Unkovic & Scott, adding 10 lawyers &nbsp;&nbsp; Yahoo Finance"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXduekNzWGYwMXF1d0NWVGsxUFpmb0huTGhjZUtRUGcyZk1ma3I2NGpweHJMbW1MTVNfcDdRQlVHZEZHa041aXZNOEhqYnBWMzZzUHE5YXhBWlRtamRDTlJFSU5KTFFhUG5Ta3hJQVNETnJ0MkVMODZSN042d1ptU0VqU2VtSmJqeGhtV0JfWXdhd2JXMTV5d3BSWlV0WXhpVmpnTUV2cXBDZjNiczZ2cE1uVVdOZmM?oc=5",
-      "type": "article",
-      "title": "NY High Court Scraps Law Penalizing Judges for Custody Decisions - Bloomberg Law News",
-      "date": "2026-12-15",
-      "source": "Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUXduekNzWGYwMXF1d0NWVGsxUFpmb0huTGhjZUtRUGcyZk1ma3I2NGpweHJMbW1MTVNfcDdRQlVHZEZHa041aXZNOEhqYnBWMzZzUHE5YXhBWlRtamRDTlJFSU5KTFFhUG5Ta3hJQVNETnJ0MkVMODZSN042d1ptU0VqU2VtSmJqeGhtV0JfWXdhd2JXMTV5d3BSWlV0WXhpVmpnTUV2cXBDZjNiczZ2cE1uVVdOZmM?oc=5",
-      "snippet": "NY High Court Scraps Law Penalizing Judges for Custody Decisions &nbsp;&nbsp; Bloomberg Law News"
     }
   ]
 }
