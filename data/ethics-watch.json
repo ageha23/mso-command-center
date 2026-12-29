@@ -1,8 +1,62 @@
 {
-  "lastRun": "2026-12-28T21:23:46.684973+00:00",
+  "lastRun": "2026-12-29T18:37:31.162867+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 12,
+  "addedThisRun": 9,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxOMklTSDE3LU45VUNoTWY3bWpPa3JWYTI0dlJfVEVrYlZiTkt1M0xVTGNmTHY1TUw3RW9hcjZKQ1hzMkppcGVRRWV4aXZjbGhPckFxcTVaTi1kUmozRjkxeUdGYlEyakl3ZFJPa1NwRTNvb215RzhiNkZkM1ZWM2daZXRaSDZxNEtlMW5DZXZ0QWhQeDg?oc=5",
+      "type": "article",
+      "title": "What is fair market value in physician compensation? - Medical Economics",
+      "date": "2026-12-29",
+      "source": "Medical Economics",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMklTSDE3LU45VUNoTWY3bWpPa3JWYTI0dlJfVEVrYlZiTkt1M0xVTGNmTHY1TUw3RW9hcjZKQ1hzMkppcGVRRWV4aXZjbGhPckFxcTVaTi1kUmozRjkxeUdGYlEyakl3ZFJPa1NwRTNvb215RzhiNkZkM1ZWM2daZXRaSDZxNEtlMW5DZXZ0QWhQeDg?oc=5",
+      "snippet": "What is fair market value in physician compensation? &nbsp;&nbsp; Medical Economics"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaEhOeUpMajE1dXp2UHBlRHRabk1oQ2RISzRXMFVzVGw1dmUzWW83S1FrcUY5V04tSS1tQjBIYmpMUzJMTnVkdk5rblB5ZGY1YnV4T0lnQWhSMmhIbkdZRWpaV0o2THNoUWdPVlB2V2xPQmdESVF2ZGJ4ODQyM25zTkhkaDZabmphbjVjZmlVcHNMYzdhYURpc0FfejRKZEx3OEhMWEUxRVFsN2VMV1ZNWTl4MFF5bEFMX3V3cUtuNkUwenplN2xrZ3ZfX1o2UmZLSG01cXo4YlAzTGpuSnRKM3ZnV3hvU19SM05XNlFMdFBpZldUaWZJ?oc=5",
+      "type": "article",
+      "title": "Judge Must Report Attorney’s Apparent Attempt to Obtain Confidential Custody Details: Judicial Ethics Opinion 26-119 - Law.com",
+      "date": "2026-12-29",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNaEhOeUpMajE1dXp2UHBlRHRabk1oQ2RISzRXMFVzVGw1dmUzWW83S1FrcUY5V04tSS1tQjBIYmpMUzJMTnVkdk5rblB5ZGY1YnV4T0lnQWhSMmhIbkdZRWpaV0o2THNoUWdPVlB2V2xPQmdESVF2ZGJ4ODQyM25zTkhkaDZabmphbjVjZmlVcHNMYzdhYURpc0FfejRKZEx3OEhMWEUxRVFsN2VMV1ZNWTl4MFF5bEFMX3V3cUtuNkUwenplN2xrZ3ZfX1o2UmZLSG01cXo4YlAzTGpuSnRKM3ZnV3hvU19SM05XNlFMdFBpZldUaWZJ?oc=5",
+      "snippet": "Judge Must Report Attorney’s Apparent Attempt to Obtain Confidential Custody Details: Judicial Ethics Opinion 26-119 &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0dzWjQtdUFjOTd3YUNnN3pVLV9tR1VTLWJpamlsSnJvdVRpNEc2RVlFNnVlWDdJczhCbXZuU29LSE1yLTIwNVlQdlBXN2oxYVhRMHU4OFN2dGlMQkRJNmZMdXRlMFU0dHNPQ1hoSHYtbmJuY203VkhiSjZQREl1SWc2ZGhKTnZiOVRFcmtNNmZuSWVFU2RRYVJpODRFUFZKNnpwUkw0QUREVUZINi12YWhzNDZEdHN6Ykp6TGJrRHJuX18xeXUtdV95dW9PQnZWNlBoYWlpQVVFcl9LbG53?oc=5",
+      "type": "article",
+      "title": "Two Hentschel x Lanza attorneys named to Super Lawyers 2026 Florida Rising Stars list - Morningstar",
+      "date": "2026-12-29",
+      "source": "Morningstar",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0dzWjQtdUFjOTd3YUNnN3pVLV9tR1VTLWJpamlsSnJvdVRpNEc2RVlFNnVlWDdJczhCbXZuU29LSE1yLTIwNVlQdlBXN2oxYVhRMHU4OFN2dGlMQkRJNmZMdXRlMFU0dHNPQ1hoSHYtbmJuY203VkhiSjZQREl1SWc2ZGhKTnZiOVRFcmtNNmZuSWVFU2RRYVJpODRFUFZKNnpwUkw0QUREVUZINi12YWhzNDZEdHN6Ykp6TGJrRHJuX18xeXUtdV95dW9PQnZWNlBoYWlpQVVFcl9LbG53?oc=5",
+      "snippet": "Two Hentschel x Lanza attorneys named to Super Lawyers 2026 Florida Rising Stars list &nbsp;&nbsp; Morningstar"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm9TQWhyZ295cmdseEk3OTNRQUhBUHlTT1puMmJjMGJHS3FlaWF0eGZPX0Vxa0N6OHhBTjJISDFsZlEtWnhqRTZpbUxEVm1DZERHUnE4UWdwMGpycENsVFR1SUk1T2MwVTlQdmZFNnNPU003SHdjUkcxcENzVFgwZXFDYw?oc=5",
+      "type": "article",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation - The Hacker News",
+      "date": "2026-12-29",
+      "source": "The Hacker News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVm9TQWhyZ295cmdseEk3OTNRQUhBUHlTT1puMmJjMGJHS3FlaWF0eGZPX0Vxa0N6OHhBTjJISDFsZlEtWnhqRTZpbUxEVm1DZERHUnE4UWdwMGpycENsVFR1SUk1T2MwVTlQdmZFNnNPU003SHdjUkcxcENzVFgwZXFDYw?oc=5",
+      "snippet": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation &nbsp;&nbsp; The Hacker News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM0hyajJONDgxR3hVZkN4eGpqdURSOWdkdkM0MkFYbWJTZWczbmFLWWMxQlhtN3JOU08xTGUySTJvS1FONWJ6SVNMSmp3Zk5wZEJER0Z1M3R1MzZlcm5rMEJ6WEVCdDAyM0hoYU84bGlKMExYSDduZXlJUDhiaXNyN0NvRVZfSFhRT3JNS3ZLOTZJcE95bV80d2xaRTJOMmY0cUJTM0VkaTBpWUNoc0hlV0dFQzEtUWlRTk0yRG1KWVUwRzhwbUFTclphWUNCQ01FaVhLbXFucXVXLU5WUGI5elVNYXg?oc=5",
+      "type": "article",
+      "title": "Part-Time Judge Must Disqualify From Cases Involving Former Litigants: Judicial Ethics Opinion 26-120 - Law.com",
+      "date": "2026-12-29",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPM0hyajJONDgxR3hVZkN4eGpqdURSOWdkdkM0MkFYbWJTZWczbmFLWWMxQlhtN3JOU08xTGUySTJvS1FONWJ6SVNMSmp3Zk5wZEJER0Z1M3R1MzZlcm5rMEJ6WEVCdDAyM0hoYU84bGlKMExYSDduZXlJUDhiaXNyN0NvRVZfSFhRT3JNS3ZLOTZJcE95bV80d2xaRTJOMmY0cUJTM0VkaTBpWUNoc0hlV0dFQzEtUWlRTk0yRG1KWVUwRzhwbUFTclphWUNCQ01FaVhLbXFucXVXLU5WUGI5elVNYXg?oc=5",
+      "snippet": "Part-Time Judge Must Disqualify From Cases Involving Former Litigants: Judicial Ethics Opinion 26-120 &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZzZySXJLc1hNblVyVFVXYnVvSHJ1d0w4UDZvanV2TklfV1p3TXdlMTJ5SlpEMWZickR3dnRlcGpscENFUlM0RmxlYlIyVnBRQVNwTjBvNlVUV0UzbjliVVhKOFJwbDVIMnNB?oc=5",
+      "type": "article",
+      "title": "Oscar Health Data Breach Impacts At Least 1.58M - Claim Depot",
+      "date": "2026-12-29",
+      "source": "Claim Depot",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZzZySXJLc1hNblVyVFVXYnVvSHJ1d0w4UDZvanV2TklfV1p3TXdlMTJ5SlpEMWZickR3dnRlcGpscENFUlM0RmxlYlIyVnBRQVNwTjBvNlVUV0UzbjliVVhKOFJwbDVIMnNB?oc=5",
+      "snippet": "Oscar Health Data Breach Impacts At Least 1.58M &nbsp;&nbsp; Claim Depot"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
       "type": "article",
@@ -92,6 +146,33 @@
       "source": "Boston Herald",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaFZpZTNSSTcxVmpwdExvOFh0UUJCT0UtZDlxRGFzRXV6TFJ0NXRPbi13azRZQ3JJV0M3RjVnNzJ6M0t6MDJqTURBa2tNSzNEb3VFVGpPaklHWUhDZ1ZlaTBPX3B3bHRfTGJYNGs4TGp3NkFFOTRBZHQ0RmN4VjNmM0tXS2RER0NUaVVfMU9RZHg?oc=5",
       "snippet": "Yoest: Private equity buying emergency services &nbsp;&nbsp; Boston Herald"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzZkRvSnBNc2lZU28wT2N6djU4OG5mR2FUdEZPN21aN19aaC1tdEtxVW9fQWl6LUQ2ZmRiSkJ2VmdhNTdrTERj?oc=5",
+      "type": "article",
+      "title": "Duane Morris - yespress.io",
+      "date": "2026-12-28",
+      "source": "yespress.io",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAzZkRvSnBNc2lZU28wT2N6djU4OG5mR2FUdEZPN21aN19aaC1tdEtxVW9fQWl6LUQ2ZmRiSkJ2VmdhNTdrTERj?oc=5",
+      "snippet": "Duane Morris &nbsp;&nbsp; yespress.io"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMingFBVV95cUxPSkF5ZHFCNkRzcHcycm1QV2oyVWExZlg1S2NCVXdfTVhVdFMweXlPTWV0TGtYdkVMenk4RU5CUjd4d1Z5WHhNTXQ2NTg4Ql85TWZhQU9SZzhyRy1ZSUJha3BjSzBMQVktN2FfSzg2N1ZzUXg2bTNLRTB1QnBHa0Q0S3FpekU5bTgtdFc1aUlJS3lfWV9xN1lyRGktUjBZQQ?oc=5",
+      "type": "article",
+      "title": "Stange Law Firm Approaches 20 Years in Business With National Expansion and Investment in Legal Technology - openPR.com",
+      "date": "2026-12-28",
+      "source": "openPR.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSkF5ZHFCNkRzcHcycm1QV2oyVWExZlg1S2NCVXdfTVhVdFMweXlPTWV0TGtYdkVMenk4RU5CUjd4d1Z5WHhNTXQ2NTg4Ql85TWZhQU9SZzhyRy1ZSUJha3BjSzBMQVktN2FfSzg2N1ZzUXg2bTNLRTB1QnBHa0Q0S3FpekU5bTgtdFc1aUlJS3lfWV9xN1lyRGktUjBZQQ?oc=5",
+      "snippet": "Stange Law Firm Approaches 20 Years in Business With National Expansion and Investment in Legal Technology &nbsp;&nbsp; openPR.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWtMWV8wSmFxYnVJdmYzM2RFeUF4c0M5eEY5Qk05SnpSV045aU1yTFJHcWNwcWNtYUJnbENmZkF3Y2VEb3ZubTZZWHI1ZmszRmJ4OGRmbU5FNHJPR3A3UXlHdW4xd2ZqTy1RajFOanNaSFd3a2J5bUpjeWx3aDZnZHI4eHpwcHBuZ0c5SEE1MDNGSk9LU3k1a1FqNy1DWGI2?oc=5",
+      "type": "article",
+      "title": "Mexico's 2025 Privacy Law: Rules for Phone Collection at Checkout - Mexico Business News",
+      "date": "2026-12-28",
+      "source": "Mexico Business News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLWtMWV8wSmFxYnVJdmYzM2RFeUF4c0M5eEY5Qk05SnpSV045aU1yTFJHcWNwcWNtYUJnbENmZkF3Y2VEb3ZubTZZWHI1ZmszRmJ4OGRmbU5FNHJPR3A3UXlHdW4xd2ZqTy1RajFOanNaSFd3a2J5bUpjeWx3aDZnZHI4eHpwcHBuZ0c5SEE1MDNGSk9LU3k1a1FqNy1DWGI2?oc=5",
+      "snippet": "Mexico's 2025 Privacy Law: Rules for Phone Collection at Checkout &nbsp;&nbsp; Mexico Business News"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYlNyaC0xd3pqRzU1eFo3LUdESkJOVHAzRjcwa2w5Z3ZHRThHcVBxYXJYRmhNdkJWYTk4Z2hxYnh3djlzTEVFd19vWWZpUWVDRUZPNjFrMU1vNFo1Vkxuc0dlVGNicmlMX2M2ck0tYUFPSm1Cc3p3d2Q0NTBkNGN4cXB5MWktUkZTVE14MVA3ZzRmZ1huN2MtdF9jbW1CUHhCTGd5V0w5dVBmWTRBbElpM1lDdFZfcE5ycEVRM2JScXJ0Umo4TGlrNEZfU3U0ek92aEVEUw?oc=5",
@@ -1271,87 +1352,6 @@
       "source": "ICAEW.com",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTdfMXNGSDRvczljTzZXWWZqU1dCS2gydW1SMElFc3Vsa2d6THlTTW1ucTlTc1c2Ym9TVC16VVJ4ZmlubjRUMVNjcHptY2FxNGl0Njc3WEZaMnJZRC1kTWE3dUdqQWtoRG54WVluTWJTMmNZLWxxdnhPWkdhQlhwZnRCMHRuZHM4Uk1yRHZYTWc2QlIxNTNXZmRzUGZBN2tFcl9tRExIQ1MwdlJWcWNRTldhbHJLdHpfZ2Q2UVZ3dk90WDZ3TFhDWURSWXVBdFJZR2l4ejlB?oc=5",
       "snippet": "10 questions for auditors to ask about their quality management systems &nbsp;&nbsp; ICAEW.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZy1laFdvcHQ2bWZvc0hLYVFvX0tRbTQ2QmstYUdZczExOWZwY0MtWWpkMlotUFVLU3A3eGJkVmJBYkQ5eENXNXA2WU43aUp6ZUJFTG5mM3B4SzFRN01xZnM0bG5pNXJGb09MTWFyN1VVMEY1VThuNG14dnh6X01aQkp6R3JMWlh4Vmd0dUxXUnFaUF8tQ2ltTVlyRnJoNWZIcGJQLU5zdnRLTlQwNWkyRGxzeVpsWkNnazRvbHJuU2s?oc=5",
-      "type": "article",
-      "title": "Why Miami's Tech Scene Has Room To Run In 2022 - Legal 500",
-      "date": "2026-12-16",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZy1laFdvcHQ2bWZvc0hLYVFvX0tRbTQ2QmstYUdZczExOWZwY0MtWWpkMlotUFVLU3A3eGJkVmJBYkQ5eENXNXA2WU43aUp6ZUJFTG5mM3B4SzFRN01xZnM0bG5pNXJGb09MTWFyN1VVMEY1VThuNG14dnh6X01aQkp6R3JMWlh4Vmd0dUxXUnFaUF8tQ2ltTVlyRnJoNWZIcGJQLU5zdnRLTlQwNWkyRGxzeVpsWkNnazRvbHJuU2s?oc=5",
-      "snippet": "Why Miami's Tech Scene Has Room To Run In 2022 &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmRnWW5sSTZTUExLQThGVHJqNHFOMV9CdHhQbUVFV2t6Z0JkQTZUQV90Rm5pcmRTSTBod3lOcFcxUmxyUHVhby16cEJZb050NnNxTk1XWG11WFlTLUxmS2NQOWhLRlBFWDRWeWs4clJ4RldZWnp1eExEdkdralE4RmpJRElPVHIzTGlKVVVURHVqbGlNTEZtZFBRNEh2X2V30gFWQVVfeXFMTml1Ync5WjFiRjhMbzJ3OVkwZ2ZIX1IzQVU4ZDJGYlJteEpsaHlxMFpuR1NUc29STEJMMjFBRnd4M0x6d3MzNUs1dndLdjV6eUR2c1BUbVE?oc=5",
-      "type": "article",
-      "title": "Texas Fed. Judge May Be Impeached For Abandoning Cases - Law360",
-      "date": "2026-12-16",
-      "source": "Law360",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMmRnWW5sSTZTUExLQThGVHJqNHFOMV9CdHhQbUVFV2t6Z0JkQTZUQV90Rm5pcmRTSTBod3lOcFcxUmxyUHVhby16cEJZb050NnNxTk1XWG11WFlTLUxmS2NQOWhLRlBFWDRWeWs4clJ4RldZWnp1eExEdkdralE4RmpJRElPVHIzTGlKVVVURHVqbGlNTEZtZFBRNEh2X2V30gFWQVVfeXFMTml1Ync5WjFiRjhMbzJ3OVkwZ2ZIX1IzQVU4ZDJGYlJteEpsaHlxMFpuR1NUc29STEJMMjFBRnd4M0x6d3MzNUs1dndLdjV6eUR2c1BUbVE?oc=5",
-      "snippet": "Texas Fed. Judge May Be Impeached For Abandoning Cases &nbsp;&nbsp; Law360"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmY5V1dJdllJaEQtLUM3bEg4NTgwamtVSU0tVDJBbHFKSlRwd1dqaGN2bTJ4OGRPaFBkRmd3bGEwN3F0NlZTc3ZWTl80SWNnR094ZmI1RTZuU1I4RHBfTTV4bUN1YnF2QlpBWWVoRVZJb0lBQ0QxakFuTzMxWFdyU2dMVHF5YzdVS2NWNmNkOXMtbGZBcTk5WVgxN1haNldNYl9CNUV2MmJ3OVNnSnJITVRSeGw4MXRuRUdia2J5Y212OU5WV0xPWFVLWVZJZGhOaG5iUGJucFl6Q05ZZkpxUzU0TDZDSVYtQ3RxZ21tN1RlVXhh?oc=5",
-      "type": "article",
-      "title": "Immigration law and the healthcare workforce: A specialized lawyer looks back at 2026 and ahead to 2027 - HealthExec",
-      "date": "2026-12-15",
-      "source": "HealthExec",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcmY5V1dJdllJaEQtLUM3bEg4NTgwamtVSU0tVDJBbHFKSlRwd1dqaGN2bTJ4OGRPaFBkRmd3bGEwN3F0NlZTc3ZWTl80SWNnR094ZmI1RTZuU1I4RHBfTTV4bUN1YnF2QlpBWWVoRVZJb0lBQ0QxakFuTzMxWFdyU2dMVHF5YzdVS2NWNmNkOXMtbGZBcTk5WVgxN1haNldNYl9CNUV2MmJ3OVNnSnJITVRSeGw4MXRuRUdia2J5Y212OU5WV0xPWFVLWVZJZGhOaG5iUGJucFl6Q05ZZkpxUzU0TDZDSVYtQ3RxZ21tN1RlVXhh?oc=5",
-      "snippet": "Immigration law and the healthcare workforce: A specialized lawyer looks back at 2026 and ahead to 2027 &nbsp;&nbsp; HealthExec"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihAFBVV95cUxOV21KeFlWWHVEME1NYXFFcllGb0dGaGZabXFxTDNCeUI4cml5Rl96Vnl2S3VZNkoyVUw0c05sc1ppUTlXTnNMa1NuOEZCSW0yOVFCTWI1NHJiVHAweWQyWW9QSjBUbmczVzEzWldEV3RRanJCMmg4cW4yeVExcEhIZ2szSjU?oc=5",
-      "type": "article",
-      "title": "PA. 100: Largest Law Firms - Law.com",
-      "date": "2026-12-15",
-      "source": "Law.com",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOV21KeFlWWHVEME1NYXFFcllGb0dGaGZabXFxTDNCeUI4cml5Rl96Vnl2S3VZNkoyVUw0c05sc1ppUTlXTnNMa1NuOEZCSW0yOVFCTWI1NHJiVHAweWQyWW9QSjBUbmczVzEzWldEV3RRanJCMmg4cW4yeVExcEhIZ2szSjU?oc=5",
-      "snippet": "PA. 100: Largest Law Firms &nbsp;&nbsp; Law.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOWI5VEhnTmUwN05YUjhORVFmb3R5YUYxRHhubjFaZ202T3FJRnJ5cUhDbldfV19JUWNKMWVXekg5ZDBFaHh3NmVzaWpGemZrMW1jbDRqeWstS2kxVHdmUmIzWDVvcUhVZkhZQy1WRFZxN0NybDRZTmd0Q3FjV1Izd1RRaWFDcjdZRXRjbXFMRFdpc1BQYXdWaUoySy1NcGNTa2pzRHQ2Vnl5dGt1ODRyempVMzdGc2VFR2ppeE40dkVyMFk0em9Bd2U5UlhMbElMWEpZU083WmNfNF8wcFVsVVZ6VFN2Wmlk?oc=5",
-      "type": "article",
-      "title": "Capital Meets Counsel: The NDA Is Signed. Can The Investor See The Client List? - Legal 500",
-      "date": "2026-12-15",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPOWI5VEhnTmUwN05YUjhORVFmb3R5YUYxRHhubjFaZ202T3FJRnJ5cUhDbldfV19JUWNKMWVXekg5ZDBFaHh3NmVzaWpGemZrMW1jbDRqeWstS2kxVHdmUmIzWDVvcUhVZkhZQy1WRFZxN0NybDRZTmd0Q3FjV1Izd1RRaWFDcjdZRXRjbXFMRFdpc1BQYXdWaUoySy1NcGNTa2pzRHQ2Vnl5dGt1ODRyempVMzdGc2VFR2ppeE40dkVyMFk0em9Bd2U5UlhMbElMWEpZU083WmNfNF8wcFVsVVZ6VFN2Wmlk?oc=5",
-      "snippet": "Capital Meets Counsel: The NDA Is Signed. Can The Investor See The Client List? &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUxQZlpFYWxYYnFDdzNISGJQNDczY2FTN3NCeFIyQkR6QkUzdUJkNlljTEhkZDIwTGN2TXZOTXNDUmYtakd3c1VscTdmblRnN0pzcV90ZExFcGthR0QxeTkyb0RQeHNheW96UFdRNDVFbS1QM0VJUlZEemRjNXljRlVpUFBBUE50NllIeVR2SWo0ZHRaUnNYZ0kwSEswS1BtblFWNWhydy1aSEgwQ2l4Vjc3d2FuOEt0bkE?oc=5",
-      "type": "article",
-      "title": "Hargrove Appoints Former AssetMark CEO Gurinder Ahluwalia to Board of Directors - citybiz",
-      "date": "2026-12-15",
-      "source": "citybiz",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUUxQZlpFYWxYYnFDdzNISGJQNDczY2FTN3NCeFIyQkR6QkUzdUJkNlljTEhkZDIwTGN2TXZOTXNDUmYtakd3c1VscTdmblRnN0pzcV90ZExFcGthR0QxeTkyb0RQeHNheW96UFdRNDVFbS1QM0VJUlZEemRjNXljRlVpUFBBUE50NllIeVR2SWo0ZHRaUnNYZ0kwSEswS1BtblFWNWhydy1aSEgwQ2l4Vjc3d2FuOEt0bkE?oc=5",
-      "snippet": "Hargrove Appoints Former AssetMark CEO Gurinder Ahluwalia to Board of Directors &nbsp;&nbsp; citybiz"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2NZYlBRQTRpc0M2a0hOS0I3UnNfTVpqNzhzeTZGX2Vzd00zaVAxQkxuR1ZxdF9ZUFhzdm9wVUpTNjh1MVNfYmhrY1FXYUpIMXdrWTdCYWVzOWR0ek5kazQ0UjJnYllaTExxR0NueEJsZTdLMXk2RmJtYXBrLUo1M3ZmMGV4d0JfREstLWNtVmNYYkpXNEQ2OWVFVjlKLXMwT1dFOUZHUlltemkxTUMtZWVzWHV6a2FBVzZ1anJZc1VlQQ?oc=5",
-      "type": "article",
-      "title": "Wealth Management Executive Gurinder Ahluwalia Joins Hargrove Board - Business Wire",
-      "date": "2026-12-15",
-      "source": "Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2NZYlBRQTRpc0M2a0hOS0I3UnNfTVpqNzhzeTZGX2Vzd00zaVAxQkxuR1ZxdF9ZUFhzdm9wVUpTNjh1MVNfYmhrY1FXYUpIMXdrWTdCYWVzOWR0ek5kazQ0UjJnYllaTExxR0NueEJsZTdLMXk2RmJtYXBrLUo1M3ZmMGV4d0JfREstLWNtVmNYYkpXNEQ2OWVFVjlKLXMwT1dFOUZHUlltemkxTUMtZWVzWHV6a2FBVzZ1anJZc1VlQQ?oc=5",
-      "snippet": "Wealth Management Executive Gurinder Ahluwalia Joins Hargrove Board &nbsp;&nbsp; Business Wire"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTBfUzR6Y0ZaS21JVlVwSGxoV0NMZjVkSU9KTF9LRVI4WU9Sdlc0ZXVGeUJ5ZkdYQWZ3TGg1UElYR2RwSEhFYlpCYUZldUhsZjFETmszel9iZ3llRGRpa2diaUlWc1lqS3VndVZNMngzSFFONlA0TG5JY0xlSTFfYmZjenhieDlhZkdoZS1HR0RQbU9QaFFCUTA5WlJkVXBWWUV4RkVRbTVweWhxdDF4MjJ2dGVOdTd1ekczMjN5QXY0UQ?oc=5",
-      "type": "article",
-      "title": "Legal services platform approved for Arizona’s alternative business structure program - ABA Journal",
-      "date": "2026-12-15",
-      "source": "ABA Journal",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQLTBfUzR6Y0ZaS21JVlVwSGxoV0NMZjVkSU9KTF9LRVI4WU9Sdlc0ZXVGeUJ5ZkdYQWZ3TGg1UElYR2RwSEhFYlpCYUZldUhsZjFETmszel9iZ3llRGRpa2diaUlWc1lqS3VndVZNMngzSFFONlA0TG5JY0xlSTFfYmZjenhieDlhZkdoZS1HR0RQbU9QaFFCUTA5WlJkVXBWWUV4RkVRbTVweWhxdDF4MjJ2dGVOdTd1ekczMjN5QXY0UQ?oc=5",
-      "snippet": "Legal services platform approved for Arizona’s alternative business structure program &nbsp;&nbsp; ABA Journal"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxNWTBvMFVjRVdRM0trdHpGMHZFNW95ZG8tRHVNSnVHdTZvMkNJU084ZE1ybFJmLWpFYzlRVHlRUW5xY3pYWUZUOVdxV0x4djl2Nk1ZcEpDRUxVcjAxUC02dGUzVS1tYnBVMEpnSUplS0liUTF2dkVLc0wxMXU5SzJicGhGUzhEZw?oc=5",
-      "type": "article",
-      "title": "Establishing a UK Office in 2027: Key Considerations - The National Law Review",
-      "date": "2026-12-15",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWTBvMFVjRVdRM0trdHpGMHZFNW95ZG8tRHVNSnVHdTZvMkNJU084ZE1ybFJmLWpFYzlRVHlRUW5xY3pYWUZUOVdxV0x4djl2Nk1ZcEpDRUxVcjAxUC02dGUzVS1tYnBVMEpnSUplS0liUTF2dkVLc0wxMXU5SzJicGhGUzhEZw?oc=5",
-      "snippet": "Establishing a UK Office in 2027: Key Considerations &nbsp;&nbsp; The National Law Review"
     }
   ]
 }
