@@ -1,8 +1,89 @@
 {
-  "lastRun": "2026-12-29T18:37:31.162867+00:00",
+  "lastRun": "2026-12-30T23:11:22.416145+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 9,
+  "addedThisRun": 10,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMilgJBVV95cUxNRGliZEY4TlJHTGFXX2ZXYnJZdU5ZajVCZEd3R0VCODJaYmlSdkVxWWhyekVUN21jZW5SeGF5SjdpQnVERGlydWhGWC1VUjNKdnl0Zi1oODVqOTliVHlscmtDeWhSTHZIVEVrRC1OWEV5SExWZGdRdGZ6N002WFZKSW9kTnRFOTNLN1gta0huVkVSUHhQbDVudlFieTRVLWhOUWpLdDRSbjBmMnVBOXFqU0NyOVRUU25YemFmQTJSUFpTaXgyd2w0X0lqejhGV19uVUVxbHZXRVhxSXZGaHVDa0U5WnJaMXdoZ2hBeUhFZE14VkVjbGV0YVVOV2pERjM4b1ZqaEVJLTVRTkMyZEQyQmdxWTBHUQ?oc=5",
+      "type": "article",
+      "title": "GBX International Group, Inc. Announces Memorandum of Understanding for Proposed Acquisition of Alternative Canning Solutions, Inc. - TradingView",
+      "date": "2026-12-30",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNRGliZEY4TlJHTGFXX2ZXYnJZdU5ZajVCZEd3R0VCODJaYmlSdkVxWWhyekVUN21jZW5SeGF5SjdpQnVERGlydWhGWC1VUjNKdnl0Zi1oODVqOTliVHlscmtDeWhSTHZIVEVrRC1OWEV5SExWZGdRdGZ6N002WFZKSW9kTnRFOTNLN1gta0huVkVSUHhQbDVudlFieTRVLWhOUWpLdDRSbjBmMnVBOXFqU0NyOVRUU25YemFmQTJSUFpTaXgyd2w0X0lqejhGV19uVUVxbHZXRVhxSXZGaHVDa0U5WnJaMXdoZ2hBeUhFZE14VkVjbGV0YVVOV2pERjM4b1ZqaEVJLTVRTkMyZEQyQmdxWTBHUQ?oc=5",
+      "snippet": "GBX International Group, Inc. Announces Memorandum of Understanding for Proposed Acquisition of Alternative Canning Solutions, Inc. &nbsp;&nbsp; TradingView"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1MxR1puSlRGR3JMbkNINkNqMXU3NVpUYUsxSUxOT2FjRXZyTzVxWFBYTTcxNTdIdi1FbkdCZ042T1g1TU5ZWGpiQkRjRGEyejViOGU3X2FDbEwtd0hDZnlFUXg3RUhWQmFCdkNsWXluVXhmMlpuY3BYRG15c282RnpOMV9CZ1FvZGt3U1NtSHdzLUgycms3elc0dHNMcDdGMUlKTF9TX3NIWTkwS19sV2RxTXg5Nl9URTY3c2VmUnU4VWpCQWtmczJreE0wa0FZRS05c1VwbWVNWnhqalFhNkdpbTE?oc=5",
+      "type": "article",
+      "title": "Practice Growth Partner Founder Lana Manganiello Recognized Among LA Times’ Inspirational Women - The Detroit News",
+      "date": "2026-12-30",
+      "source": "The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT1MxR1puSlRGR3JMbkNINkNqMXU3NVpUYUsxSUxOT2FjRXZyTzVxWFBYTTcxNTdIdi1FbkdCZ042T1g1TU5ZWGpiQkRjRGEyejViOGU3X2FDbEwtd0hDZnlFUXg3RUhWQmFCdkNsWXluVXhmMlpuY3BYRG15c282RnpOMV9CZ1FvZGt3U1NtSHdzLUgycms3elc0dHNMcDdGMUlKTF9TX3NIWTkwS19sV2RxTXg5Nl9URTY3c2VmUnU4VWpCQWtmczJreE0wa0FZRS05c1VwbWVNWnhqalFhNkdpbTE?oc=5",
+      "snippet": "Practice Growth Partner Founder Lana Manganiello Recognized Among LA Times’ Inspirational Women &nbsp;&nbsp; The Detroit News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWGd4bmRSenhSTWFhV0VoUVZmRl9JdmQ1NnFvYXB1SmY5MDYyTDNWdk5IVlRHd1U4ZWhxRUZnaXo4TVBFNW0zNDd2UGZQcG9wSWMzelBpRjFhbnV5Umk0dE50R3M4RU5HMUpIT0JGNndGRVVUWUdGQ2NlNEZFQTFIMTZqeWV0azRKaXRXSnp2a3R2bjJBaFRGSWl4MTBfVklGTnk3TmttX3JUb3p1dVAzYUllR052enU3TW9mRHNMdkVkZFZHaV9xWHpPQ29aS21OcHJZT241VlVEWnhGTS1yYU9lWXVTbXl6azZNZXZTenczNUtn?oc=5",
+      "type": "article",
+      "title": "Court Administrators Have Discretion Over Courthouse Decorations and Staff Attire: Judicial Ethics Opinion 26-121 - Law.com",
+      "date": "2026-12-30",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWGd4bmRSenhSTWFhV0VoUVZmRl9JdmQ1NnFvYXB1SmY5MDYyTDNWdk5IVlRHd1U4ZWhxRUZnaXo4TVBFNW0zNDd2UGZQcG9wSWMzelBpRjFhbnV5Umk0dE50R3M4RU5HMUpIT0JGNndGRVVUWUdGQ2NlNEZFQTFIMTZqeWV0azRKaXRXSnp2a3R2bjJBaFRGSWl4MTBfVklGTnk3TmttX3JUb3p1dVAzYUllR052enU3TW9mRHNMdkVkZFZHaV9xWHpPQ29aS21OcHJZT241VlVEWnhGTS1yYU9lWXVTbXl6azZNZXZTenczNUtn?oc=5",
+      "snippet": "Court Administrators Have Discretion Over Courthouse Decorations and Staff Attire: Judicial Ethics Opinion 26-121 &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUdneW9wLWJUb1drNGZEMTdCZjJJcE9EVFNxTnFVQjBqY1FZMWx4U0ZrQ3VDZlBnSVhleURuWEp6d0U4dFBFS2NIUXg3dmFJNlN6QXNOUXMxY2hoSE9TU1JtYlVocFBZSFhvVm1xV1VZMldjaER3bEI4MXlxSGtvOEJZd2Zzd1dnOVpXaURhRy1oRGNWai1PUWdMUWNOdlFBQlJCWjBTT3hPNW1GVnpNLXdBRTlGVzJQc0hQTVhEdGtnU3VDQWFHSGpsMA?oc=5",
+      "type": "article",
+      "title": "Husband of Baton Rouge Councilwoman Laurie Adams Charged With Public Bribery, Money Laundering - The Bayou Progressive",
+      "date": "2026-12-30",
+      "source": "The Bayou Progressive",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUUdneW9wLWJUb1drNGZEMTdCZjJJcE9EVFNxTnFVQjBqY1FZMWx4U0ZrQ3VDZlBnSVhleURuWEp6d0U4dFBFS2NIUXg3dmFJNlN6QXNOUXMxY2hoSE9TU1JtYlVocFBZSFhvVm1xV1VZMldjaER3bEI4MXlxSGtvOEJZd2Zzd1dnOVpXaURhRy1oRGNWai1PUWdMUWNOdlFBQlJCWjBTT3hPNW1GVnpNLXdBRTlGVzJQc0hQTVhEdGtnU3VDQWFHSGpsMA?oc=5",
+      "snippet": "Husband of Baton Rouge Councilwoman Laurie Adams Charged With Public Bribery, Money Laundering &nbsp;&nbsp; The Bayou Progressive"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiygFBVV95cUxQUld2N0MxUkVZRGVqN2MydmJFUThKNlA0V3RzSHY5di15bkpkbEVaSUQ2VFVDcHRqLTVtY3Uta0tadkhIOWhGWnJmQlN1VWw5c0QzZEtHZ2V5RHcxbGdvTllZTUtBUFJUc2p1dWlRY2RrbTRZZXBPQWExV042TXJja1d4eTBlVEZwbHFLbGdxMnJfaG1seUpva3VPdGxReHB4Sm9mZ3g3ZnlfclVOWDhTNm4ybDJveUJOZW1SN1NwbTBxU0J5QUxFXzBB?oc=5",
+      "type": "article",
+      "title": "Wisconsin Gov.-elect David Crowley makes final appointments for cabinet and senior leadership - Civic Media",
+      "date": "2026-12-30",
+      "source": "Civic Media",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUld2N0MxUkVZRGVqN2MydmJFUThKNlA0V3RzSHY5di15bkpkbEVaSUQ2VFVDcHRqLTVtY3Uta0tadkhIOWhGWnJmQlN1VWw5c0QzZEtHZ2V5RHcxbGdvTllZTUtBUFJUc2p1dWlRY2RrbTRZZXBPQWExV042TXJja1d4eTBlVEZwbHFLbGdxMnJfaG1seUpva3VPdGxReHB4Sm9mZ3g3ZnlfclVOWDhTNm4ybDJveUJOZW1SN1NwbTBxU0J5QUxFXzBB?oc=5",
+      "snippet": "Wisconsin Gov.-elect David Crowley makes final appointments for cabinet and senior leadership &nbsp;&nbsp; Civic Media"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE91RXdqTHVHOTl2eVVfc2Y1MXdqY2l2ODBZYjNmT3V2RzB4eUlJYXpkdXBLTjBwMHB2OFdKRGc0RDc0TVduUWpKUWhteEdFUzFrcjA2eWxrY0JraHdOZXpXWTB6NWJubUJa?oc=5",
+      "type": "article",
+      "title": "Lawyer Jia Mengmeng and Lawyer Li Jia were awarded the \"Strength Star\" of LegalOne for 2026 - 高朋律师事务所",
+      "date": "2026-12-30",
+      "source": "高朋律师事务所",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91RXdqTHVHOTl2eVVfc2Y1MXdqY2l2ODBZYjNmT3V2RzB4eUlJYXpkdXBLTjBwMHB2OFdKRGc0RDc0TVduUWpKUWhteEdFUzFrcjA2eWxrY0JraHdOZXpXWTB6NWJubUJa?oc=5",
+      "snippet": "Lawyer Jia Mengmeng and Lawyer Li Jia were awarded the \"Strength Star\" of LegalOne for 2026 &nbsp;&nbsp; 高朋律师事务所"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMijAJBVV95cUxQZF9vOElvLTJLdGkwWlIxTUQ1Qk1WWTFjZlZRaWJQU1J4NUJLblJmbTlfSHNEamxEeUFrVW1URGpDMFJMdlZ3am9LdFVhOGJQamdWSnNaUzZBVlZoTmxWSUluM29vSmtsbnlpTTd2Ti1BRF90bXZCMzhGdUR0eHZqM1ZKb1h1VWlDRng5V21obEV5S0JWdjZhUjc2dk1KRFo5X1UyeXpiTlQ0Z0dRSFlQaEx4M2JJUFN5eUpoT0VVQUlkRGpQRkNnbDZ4dUJBcUtXa2lQdTRnbFBjQ004QXVtWjNNMTh6WmZIZHFEc25qRVhnVEpscS15ZFZKb05fcEZNSUhERnpTcUZEaHIx?oc=5",
+      "type": "article",
+      "title": "Fresh KDS and Star Micronics Integrate Kitchen Display Systems and Label Printing to Improve Restaurant Order Accuracy - The Des Moines Register",
+      "date": "2026-12-30",
+      "source": "The Des Moines Register",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQZF9vOElvLTJLdGkwWlIxTUQ1Qk1WWTFjZlZRaWJQU1J4NUJLblJmbTlfSHNEamxEeUFrVW1URGpDMFJMdlZ3am9LdFVhOGJQamdWSnNaUzZBVlZoTmxWSUluM29vSmtsbnlpTTd2Ti1BRF90bXZCMzhGdUR0eHZqM1ZKb1h1VWlDRng5V21obEV5S0JWdjZhUjc2dk1KRFo5X1UyeXpiTlQ0Z0dRSFlQaEx4M2JJUFN5eUpoT0VVQUlkRGpQRkNnbDZ4dUJBcUtXa2lQdTRnbFBjQ004QXVtWjNNMTh6WmZIZHFEc25qRVhnVEpscS15ZFZKb05fcEZNSUhERnpTcUZEaHIx?oc=5",
+      "snippet": "Fresh KDS and Star Micronics Integrate Kitchen Display Systems and Label Printing to Improve Restaurant Order Accuracy &nbsp;&nbsp; The Des Moines Register"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFNWVWpRTnBSN3VPWGVzV0h0dGxNNHNkSDJNcS1YWjY3Z2otUUkxdkhHN2lERFVDWjlaV2F5OHZtQmd3X01FSHZMY1ZQbFh5bFBhV2tfUUY5S0U2aS1VTkpPeHZ2cDVRYlhWeW1fdzVvM2hHVldfcFdGazZ6anJZY2lhVDFiSjJuclRqQURTa0RvY0tNQVpSTHozZmV3VjBj?oc=5",
+      "type": "article",
+      "title": "What Jared Kushner’s Conflict of Interest Reveals about the Board of Peace - EJIL: Talk!",
+      "date": "2026-12-30",
+      "source": "EJIL: Talk!",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFNWVWpRTnBSN3VPWGVzV0h0dGxNNHNkSDJNcS1YWjY3Z2otUUkxdkhHN2lERFVDWjlaV2F5OHZtQmd3X01FSHZMY1ZQbFh5bFBhV2tfUUY5S0U2aS1VTkpPeHZ2cDVRYlhWeW1fdzVvM2hHVldfcFdGazZ6anJZY2lhVDFiSjJuclRqQURTa0RvY0tNQVpSTHozZmV3VjBj?oc=5",
+      "snippet": "What Jared Kushner’s Conflict of Interest Reveals about the Board of Peace &nbsp;&nbsp; EJIL: Talk!"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMic0FVX3lxTFB3TE5BVVV3d2tneXdWd1h3ZG1fYUpzZDZBSDVycDRJMFJlUmdrdWdnNklPS01sdU5qM1ZCMzdpRi1qeU1LYlBYUXd5UkxPTWZIVEhlbHhoNDBmUlJpTjJ5clVDYjVfN1BFQ2xwRHdFRDR2OEk?oc=5",
+      "type": "article",
+      "title": "An AI Ethics Policy Cannot Intervene: Who Can Actually Stop the System? - Legal Desire",
+      "date": "2026-12-30",
+      "source": "Legal Desire",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB3TE5BVVV3d2tneXdWd1h3ZG1fYUpzZDZBSDVycDRJMFJlUmdrdWdnNklPS01sdU5qM1ZCMzdpRi1qeU1LYlBYUXd5UkxPTWZIVEhlbHhoNDBmUlJpTjJ5clVDYjVfN1BFQ2xwRHdFRDR2OEk?oc=5",
+      "snippet": "An AI Ethics Policy Cannot Intervene: Who Can Actually Stop the System? &nbsp;&nbsp; Legal Desire"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxOMklTSDE3LU45VUNoTWY3bWpPa3JWYTI0dlJfVEVrYlZiTkt1M0xVTGNmTHY1TUw3RW9hcjZKQ1hzMkppcGVRRWV4aXZjbGhPckFxcTVaTi1kUmozRjkxeUdGYlEyakl3ZFJPa1NwRTNvb215RzhiNkZkM1ZWM2daZXRaSDZxNEtlMW5DZXZ0QWhQeDg?oc=5",
       "type": "article",
@@ -56,6 +137,15 @@
       "source": "Claim Depot",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GZzZySXJLc1hNblVyVFVXYnVvSHJ1d0w4UDZvanV2TklfV1p3TXdlMTJ5SlpEMWZickR3dnRlcGpscENFUlM0RmxlYlIyVnBRQVNwTjBvNlVUV0UzbjliVVhKOFJwbDVIMnNB?oc=5",
       "snippet": "Oscar Health Data Breach Impacts At Least 1.58M &nbsp;&nbsp; Claim Depot"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdGVzUUJHUG5SSXA0dUFjRzAxZkZkN2VUazluSVRJc3VVNi10VVF2UnlzTlBoc1pjbDRqY0NUaDFaZWRkRUtmMzZZUDZvUHpMd3A2RVRHQXdEU3ktWFpmLVBONGM5UkZnWXg0UnYzNnhqSjJ3VW1qazJDeTJYUHh3SVdjSG9vZDhXYVpyX0dLaWRfOEhiR3pWR1FiOW9fcmExMVBRUVR3VmZhZw?oc=5",
+      "type": "article",
+      "title": "Five Big Predictions For The Business Of Law In 2027 - Forbes",
+      "date": "2026-12-29",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdGVzUUJHUG5SSXA0dUFjRzAxZkZkN2VUazluSVRJc3VVNi10VVF2UnlzTlBoc1pjbDRqY0NUaDFaZWRkRUtmMzZZUDZvUHpMd3A2RVRHQXdEU3ktWFpmLVBONGM5UkZnWXg0UnYzNnhqSjJ3VW1qazJDeTJYUHh3SVdjSG9vZDhXYVpyX0dLaWRfOEhiR3pWR1FiOW9fcmExMVBRUVR3VmZhZw?oc=5",
+      "snippet": "Five Big Predictions For The Business Of Law In 2027 &nbsp;&nbsp; Forbes"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
@@ -1262,96 +1352,6 @@
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVnVZR25GZmkwaTVKaU9NZU9rV09kaWF0WXhkUWtXVXhSRTgwdTZ5aDJfeEt4SElfMlZoMTZ3d0ZoclNSU08xWmFWWE9Eay1qRkMyV1dfT055STZjOWE2TEp5ZllRU2ZjNi1VTHNBQmJ4V1ZWRHF5cmhlZHp0M3dCd1ZHWC1kekdWUkd2VkJNejN1eVNib2hpc19yamx5MkVCSDREWDRFWTJoMFhYSjVhSE14ZXoxbEhIVEJ1QU5Wc1ZuMm1Td3A2NVNqcEJlbVBfalMtVnNLY2s4QU9PRVFfVjB3?oc=5",
       "snippet": "DealFlow Events Announces \"Investing in Law Firms: A Discussion of MSOs, Equity and Debt\" &nbsp;&nbsp; TradingView"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1dNbzV0WDJLaFUxbjVRM0VVWjRmSEFHUmVWeVhrdXFDb3RRc2MxMzhJeGFEWElBM290amVyV3A0a2FjcElOSFZNMm5tYnUzMU1ZT1Y1RU1CeUtscHlNU0hJellzZmM2OGJhS2puazlWdU9LTlNweWdNaDNmdUEtaDhDT1pDR1RMdzAyRUZRV2EyQTdyenFTVF9fcS02TEc1TXM2NjRiTHFROG1jTjVOWHVsMUtTVU1ka0NCdjhfc0pUNWJs?oc=5",
-      "type": "article",
-      "title": "People moves: Focus chairman Michael Nathanson takes Vialto Private advisory role - InvestmentNews",
-      "date": "2026-12-16",
-      "source": "InvestmentNews",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1dNbzV0WDJLaFUxbjVRM0VVWjRmSEFHUmVWeVhrdXFDb3RRc2MxMzhJeGFEWElBM290amVyV3A0a2FjcElOSFZNMm5tYnUzMU1ZT1Y1RU1CeUtscHlNU0hJellzZmM2OGJhS2puazlWdU9LTlNweWdNaDNmdUEtaDhDT1pDR1RMdzAyRUZRV2EyQTdyenFTVF9fcS02TEc1TXM2NjRiTHFROG1jTjVOWHVsMUtTVU1ka0NCdjhfc0pUNWJs?oc=5",
-      "snippet": "People moves: Focus chairman Michael Nathanson takes Vialto Private advisory role &nbsp;&nbsp; InvestmentNews"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMigwJBVV95cUxQLWo5Z08zdWl0ZC1Uem9aYXk1b1VmVHBiNHM5OWxtYXpmQUlFNFFGUVVuUG5fbF9tb2NKNVpnQXVMeUE4NVpmNEt3d21XOUFBRmxoQWZ6YmFpSXpSN0hoLWNOLTlJcHB4eWZ2TFYwMXNycXNINF9YNmVwVklJY2pESVo5Mzl0WXZlcnpuZmxucmpFVFJsbTRqeUllSTNCWmM3QjhJSjhiYUhhTF8xYXdGUDM2Yld2dzlEWDQ1djhxU0JpRDJRUWdkNXVaSnFmdURTTl9KMTJXZG5iRE1hMW5vSkJBOGdnY3JfdThPbTlBX251NDMxczJEVXVfQU9ZakVyT2dr?oc=5",
-      "type": "article",
-      "title": "SEC Chief Accountant: Guiding Principles Still Hold For Super Intelligence In Financial Reporting - Legal 500",
-      "date": "2026-12-16",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQLWo5Z08zdWl0ZC1Uem9aYXk1b1VmVHBiNHM5OWxtYXpmQUlFNFFGUVVuUG5fbF9tb2NKNVpnQXVMeUE4NVpmNEt3d21XOUFBRmxoQWZ6YmFpSXpSN0hoLWNOLTlJcHB4eWZ2TFYwMXNycXNINF9YNmVwVklJY2pESVo5Mzl0WXZlcnpuZmxucmpFVFJsbTRqeUllSTNCWmM3QjhJSjhiYUhhTF8xYXdGUDM2Yld2dzlEWDQ1djhxU0JpRDJRUWdkNXVaSnFmdURTTl9KMTJXZG5iRE1hMW5vSkJBOGdnY3JfdThPbTlBX251NDMxczJEVXVfQU9ZakVyT2dr?oc=5",
-      "snippet": "SEC Chief Accountant: Guiding Principles Still Hold For Super Intelligence In Financial Reporting &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNmtKUUlnV0VqcjdPZ2pRNjhjUnlWemRqcWwtVjBTV0FfaXE3QzJWSW9lSWdibXNKTHhqZ2J2VDVrVlIweTRncWF3NnlOQXlLazJEOTlBNDVodGN3RlphUkZaYWF5bVpZQk5JUm9SOUxsbWV6ekFGNDVtQlBVTnY1UTN1RDhVdEZjbUVPS0o5ZDdncW15Zk5IRUtpRXlVOTgyZlhmTUJzSzltU3hsRm4zVTlQY0gtVDM0RzBIaXR4di1Pc1oybVhJd2FUeUk0SDN4UlBPM1pxbV9IOW15dVF6WFBZcGhnSkJRZG9oZFlndWpEVUdmMEE?oc=5",
-      "type": "article",
-      "title": "Massachusetts Court Rejects Chapter 93A Claim Despite Finding Bad-Faith Breach - Legal 500",
-      "date": "2026-12-16",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNmtKUUlnV0VqcjdPZ2pRNjhjUnlWemRqcWwtVjBTV0FfaXE3QzJWSW9lSWdibXNKTHhqZ2J2VDVrVlIweTRncWF3NnlOQXlLazJEOTlBNDVodGN3RlphUkZaYWF5bVpZQk5JUm9SOUxsbWV6ekFGNDVtQlBVTnY1UTN1RDhVdEZjbUVPS0o5ZDdncW15Zk5IRUtpRXlVOTgyZlhmTUJzSzltU3hsRm4zVTlQY0gtVDM0RzBIaXR4di1Pc1oybVhJd2FUeUk0SDN4UlBPM1pxbV9IOW15dVF6WFBZcGhnSkJRZG9oZFlndWpEVUdmMEE?oc=5",
-      "snippet": "Massachusetts Court Rejects Chapter 93A Claim Despite Finding Bad-Faith Breach &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMijgJBVV95cUxQYlVOb0lmcnY0LW94cG1fdUVlN3ZQTlVRS1NSOEZQME1zdTNHZG1tNXVJRFI4ZHVFQk5LVkRSTUtMQnZLVWNaNFFuVWQ5NTlxVnNSTGpaQkg1TS16VS1rUHVzMXpFbE54aWpERTY1NXFrTHcwNEhFQzZqQ1Z5TTJQanhEcEdqVldTN1FrR0RGZHJnRXNUVTFJc21iMk03MDFlQ041a0tSdzdITGRrSkR1b1dmMzl3Z2ZKUUd6OHliUkZFSnZZcGk1WHdoQ3FGZ25aeHd0ZVdHQk92SFNjMUpSZnMyZFM5LUVqMlhZMi1BNTIxMEVZXy11OU5TWm1HbmdfMFJiX3NIQThaUHd3X3c?oc=5",
-      "type": "article",
-      "title": "Non-Compete Clauses In Shareholders’ Agreements: Why Turkish Ancillary Restraints Rules Cannot Be An Afterthought - Legal 500",
-      "date": "2026-12-16",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYlVOb0lmcnY0LW94cG1fdUVlN3ZQTlVRS1NSOEZQME1zdTNHZG1tNXVJRFI4ZHVFQk5LVkRSTUtMQnZLVWNaNFFuVWQ5NTlxVnNSTGpaQkg1TS16VS1rUHVzMXpFbE54aWpERTY1NXFrTHcwNEhFQzZqQ1Z5TTJQanhEcEdqVldTN1FrR0RGZHJnRXNUVTFJc21iMk03MDFlQ041a0tSdzdITGRrSkR1b1dmMzl3Z2ZKUUd6OHliUkZFSnZZcGk1WHdoQ3FGZ25aeHd0ZVdHQk92SFNjMUpSZnMyZFM5LUVqMlhZMi1BNTIxMEVZXy11OU5TWm1HbmdfMFJiX3NIQThaUHd3X3c?oc=5",
-      "snippet": "Non-Compete Clauses In Shareholders’ Agreements: Why Turkish Ancillary Restraints Rules Cannot Be An Afterthought &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX3p1eFY2dXl3WHY2b1hmSUItTlNaWFBIeVJfanBoZHdoTUFzQ2laSVFhazY0Rmd5cXJRVEtnbGtqd19uS1Y0NWVwMnh2cm9BVXl6T3FObmt0T2dyU2NFU1pySjFLUjFHakFsNDFTa0JqRVdTVUhJd2JMby1WNE4yUHMwdUREcDM5bW9Jei1qNTRqWGlWMVBOSGc0MVplV0VMeTZrQ3M1bWhiTGRNWUc2UFhfbV9MVWRzYkFpNE5iZnk3Q1hkVEtvdU4zcUFEUFJhcHVFcm5XWVJ2MHA0aWVMSnJ6SG03QQ?oc=5",
-      "type": "article",
-      "title": "Pre-Emption Group Publish Monitoring Report And Appendix Of Best Practice - Legal 500",
-      "date": "2026-12-16",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNX3p1eFY2dXl3WHY2b1hmSUItTlNaWFBIeVJfanBoZHdoTUFzQ2laSVFhazY0Rmd5cXJRVEtnbGtqd19uS1Y0NWVwMnh2cm9BVXl6T3FObmt0T2dyU2NFU1pySjFLUjFHakFsNDFTa0JqRVdTVUhJd2JMby1WNE4yUHMwdUREcDM5bW9Jei1qNTRqWGlWMVBOSGc0MVplV0VMeTZrQ3M1bWhiTGRNWUc2UFhfbV9MVWRzYkFpNE5iZnk3Q1hkVEtvdU4zcUFEUFJhcHVFcm5XWVJ2MHA0aWVMSnJ6SG03QQ?oc=5",
-      "snippet": "Pre-Emption Group Publish Monitoring Report And Appendix Of Best Practice &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2hIQVAtcHFoYjdobHc2eTdqT1p4d09YVDliaDhCWWZzc29WR1FjM0prOXVXR0VWNVlFSnFIaHUtRExXRDlZMmFWOTZndmxQVkY0MGVlOHVYS1IxY2t5SGxJdGdVdkNSM2ptVExVZmVTZnRPaENCd3NVX0t4dVdEaXRlT21JS3QxSmdydDhzTEEyWUlFdGs5TTdWQllOM25IMDVHM3B3?oc=5",
-      "type": "article",
-      "title": "The billable hour has survived a year of upheaval, but one structural weakness for law firms could undo it - The Business Journals",
-      "date": "2026-12-16",
-      "source": "The Business Journals",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM2hIQVAtcHFoYjdobHc2eTdqT1p4d09YVDliaDhCWWZzc29WR1FjM0prOXVXR0VWNVlFSnFIaHUtRExXRDlZMmFWOTZndmxQVkY0MGVlOHVYS1IxY2t5SGxJdGdVdkNSM2ptVExVZmVTZnRPaENCd3NVX0t4dVdEaXRlT21JS3QxSmdydDhzTEEyWUlFdGs5TTdWQllOM25IMDVHM3B3?oc=5",
-      "snippet": "The billable hour has survived a year of upheaval, but one structural weakness for law firms could undo it &nbsp;&nbsp; The Business Journals"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb296bmlQdzNKanRpTG0wcThxZWdtVF9WM1p2TTNRR21LMmN1TW5fVElSbzJ0WjRSLWt5TkU1bF8xYWotV1h1bURtWXJrLWJzb24xN3ZJV2hrcGN5QzV6R3FWYWY5dUFfTmlOeXZXSlRmZUJfWnhGSW5ac2R1VmY1NksxWnVJTWlLWlZ4TVVPb3NENlBiaVB0MzdoY25Ec0NsQmRqWkxVellJbzVwM0wtdk1tVUQzMHZXV0NtYUJET0RVSHlGOUJlN3VVdmF1VC01ekE0SDlBVElZUTNQejFHUzNlVFBodnBLNTZ5NWRn?oc=5",
-      "type": "article",
-      "title": "From the President's Desk: Who will take over your firm? The succession question facing the high street - Law Society of Scotland",
-      "date": "2026-12-16",
-      "source": "Law Society of Scotland",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb296bmlQdzNKanRpTG0wcThxZWdtVF9WM1p2TTNRR21LMmN1TW5fVElSbzJ0WjRSLWt5TkU1bF8xYWotV1h1bURtWXJrLWJzb24xN3ZJV2hrcGN5QzV6R3FWYWY5dUFfTmlOeXZXSlRmZUJfWnhGSW5ac2R1VmY1NksxWnVJTWlLWlZ4TVVPb3NENlBiaVB0MzdoY25Ec0NsQmRqWkxVellJbzVwM0wtdk1tVUQzMHZXV0NtYUJET0RVSHlGOUJlN3VVdmF1VC01ekE0SDlBVElZUTNQejFHUzNlVFBodnBLNTZ5NWRn?oc=5",
-      "snippet": "From the President's Desk: Who will take over your firm? The succession question facing the high street &nbsp;&nbsp; Law Society of Scotland"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRnltMkxvZHBOSUV0OGI5bVZLVFNiY3YybUkwN2pDUnNUTkZSVmluaWtRMWhIN0xGUk5ieXFjR1RvbExYM1V6YUVVNWR6SFM0TUtQekxEbks0eElKeGphSC04RkFUNnJSU3F5a2pYelo3QW92WWxUQ2RqQVdqeERvOS13U05vWWx3ODBTX015NWdlb3lRdE5GLVBfNy1vVWNZcGlMdlBMU0dJLVRpNkZ1N0VyaXB5MHlTazVyVm05ZUlFOUIxSDRzVDNzZ2xLNktFRHZWRUhtTEU?oc=5",
-      "type": "article",
-      "title": "Professional Services - Risk, Resilience and Opportunity - 2026 Year End Insights for Professional Service Firms - www.aon.com",
-      "date": "2026-12-16",
-      "source": "www.aon.com",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRnltMkxvZHBOSUV0OGI5bVZLVFNiY3YybUkwN2pDUnNUTkZSVmluaWtRMWhIN0xGUk5ieXFjR1RvbExYM1V6YUVVNWR6SFM0TUtQekxEbks0eElKeGphSC04RkFUNnJSU3F5a2pYelo3QW92WWxUQ2RqQVdqeERvOS13U05vWWx3ODBTX015NWdlb3lRdE5GLVBfNy1vVWNZcGlMdlBMU0dJLVRpNkZ1N0VyaXB5MHlTazVyVm05ZUlFOUIxSDRzVDNzZ2xLNktFRHZWRUhtTEU?oc=5",
-      "snippet": "Professional Services - Risk, Resilience and Opportunity - 2026 Year End Insights for Professional Service Firms &nbsp;&nbsp; www.aon.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0Q4azd4SUNLNC1XY1lXR0NKTnJ5LU10TjRrYWN0dVhVZDFkdTNleFAwREExY2lTTU85TzBsaUF1RDV6VUM2dnpKYXJyV3c4YWtUMzVWa25MTW5HVHI4ZnpTT2hjejIwXy0ybXFNa0xWM0VVU25XM3J5cTdpX08yODRKeEtuaFpvNnhOM24ydGtpVEZuYXQ1NjZkYTlYNm1ZcWZ2c2ZJclpOc3lCSkRCUlc3LVNISGVhZno0eW5n?oc=5",
-      "type": "article",
-      "title": "Best Practice Principles For Proxy Advisors - Legal 500",
-      "date": "2026-12-16",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0Q4azd4SUNLNC1XY1lXR0NKTnJ5LU10TjRrYWN0dVhVZDFkdTNleFAwREExY2lTTU85TzBsaUF1RDV6VUM2dnpKYXJyV3c4YWtUMzVWa25MTW5HVHI4ZnpTT2hjejIwXy0ybXFNa0xWM0VVU25XM3J5cTdpX08yODRKeEtuaFpvNnhOM24ydGtpVEZuYXQ1NjZkYTlYNm1ZcWZ2c2ZJclpOc3lCSkRCUlc3LVNISGVhZno0eW5n?oc=5",
-      "snippet": "Best Practice Principles For Proxy Advisors &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTdfMXNGSDRvczljTzZXWWZqU1dCS2gydW1SMElFc3Vsa2d6THlTTW1ucTlTc1c2Ym9TVC16VVJ4ZmlubjRUMVNjcHptY2FxNGl0Njc3WEZaMnJZRC1kTWE3dUdqQWtoRG54WVluTWJTMmNZLWxxdnhPWkdhQlhwZnRCMHRuZHM4Uk1yRHZYTWc2QlIxNTNXZmRzUGZBN2tFcl9tRExIQ1MwdlJWcWNRTldhbHJLdHpfZ2Q2UVZ3dk90WDZ3TFhDWURSWXVBdFJZR2l4ejlB?oc=5",
-      "type": "article",
-      "title": "10 questions for auditors to ask about their quality management systems - ICAEW.com",
-      "date": "2026-12-16",
-      "source": "ICAEW.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObTdfMXNGSDRvczljTzZXWWZqU1dCS2gydW1SMElFc3Vsa2d6THlTTW1ucTlTc1c2Ym9TVC16VVJ4ZmlubjRUMVNjcHptY2FxNGl0Njc3WEZaMnJZRC1kTWE3dUdqQWtoRG54WVluTWJTMmNZLWxxdnhPWkdhQlhwZnRCMHRuZHM4Uk1yRHZYTWc2QlIxNTNXZmRzUGZBN2tFcl9tRExIQ1MwdlJWcWNRTldhbHJLdHpfZ2Q2UVZ3dk90WDZ3TFhDWURSWXVBdFJZR2l4ejlB?oc=5",
-      "snippet": "10 questions for auditors to ask about their quality management systems &nbsp;&nbsp; ICAEW.com"
     }
   ]
 }
