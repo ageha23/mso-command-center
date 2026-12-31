@@ -1,8 +1,62 @@
 {
-  "lastRun": "2026-12-30T23:11:22.416145+00:00",
+  "lastRun": "2026-12-31T18:30:02.263051+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
   "addedThisRun": 10,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kb20ycUhEbTRNRFRYRzVUTFFqSVFCSXNETHR1ckxOMGpic1VnTS1aUkxfMm5lZ1JJZXNTckV3LVhjRGZveV8tY0xlRmwwOHJXMUgycm9HZlphUlhnaTBlOXk5Y3BHSnZv?oc=5",
+      "type": "article",
+      "title": "On the Move: December 2026 Hires, Promotions, and New ACG Members - ACG Insights",
+      "date": "2026-12-31",
+      "source": "ACG Insights",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kb20ycUhEbTRNRFRYRzVUTFFqSVFCSXNETHR1ckxOMGpic1VnTS1aUkxfMm5lZ1JJZXNTckV3LVhjRGZveV8tY0xlRmwwOHJXMUgycm9HZlphUlhnaTBlOXk5Y3BHSnZv?oc=5",
+      "snippet": "On the Move: December 2026 Hires, Promotions, and New ACG Members &nbsp;&nbsp; ACG Insights"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSXk2RldoTVhLd1dnWldoc09POVlzdVlqaV9LRGpqSTAwQ3BqRXdzdFphUnphX2E3dUI4aUR4Q1dQMUxNY0lHaWhmZzhFZGF2MnR3R3AycWg4SEV2XzZFdzF4dlB6U1RMMWNDQWNvSjloZHl2MnU2Vjh6NWNLSXY5NUZHY3Axb1RMZ183Z0hfaTNReVM1TnVXUnBRUXBNMThIdXNUS1pQVDZOa29Ydm1MQnhob003ZXFvYTZUR1h4d1p5RjRLTEp4dlJ4Vlp3d1duQ3UtR2d2U3h5aksxdmZB?oc=5",
+      "type": "article",
+      "title": "Treatment Court Judge May Not Serve on Alcoholics Anonymous Board: Judicial Ethics Opinion 26-122 - Law.com",
+      "date": "2026-12-31",
+      "source": "Law.com",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSXk2RldoTVhLd1dnWldoc09POVlzdVlqaV9LRGpqSTAwQ3BqRXdzdFphUnphX2E3dUI4aUR4Q1dQMUxNY0lHaWhmZzhFZGF2MnR3R3AycWg4SEV2XzZFdzF4dlB6U1RMMWNDQWNvSjloZHl2MnU2Vjh6NWNLSXY5NUZHY3Axb1RMZ183Z0hfaTNReVM1TnVXUnBRUXBNMThIdXNUS1pQVDZOa29Ydm1MQnhob003ZXFvYTZUR1h4d1p5RjRLTEp4dlJ4Vlp3d1duQ3UtR2d2U3h5aksxdmZB?oc=5",
+      "snippet": "Treatment Court Judge May Not Serve on Alcoholics Anonymous Board: Judicial Ethics Opinion 26-122 &nbsp;&nbsp; Law.com"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXdFRkF1M2RVbFlNZUhHVFpvSGFrTmlRUktuRVB4Vk5MUzUzZmstSEtwVE1CZDhYV2htTHk3ZjViMGZBY0drSjhXY0J6b0xKZXU1ZV85bkI1bThBNEZJdGQ2LWgxNmVadWRlNkRWOG9qYVdTcWJaZTJ4Qktybm54V0dlZXl4dzQ4QXdCc0l0U0dGM1ozVU5zZWVn?oc=5",
+      "type": "article",
+      "title": "Long Island leaders reveal their predictions for the year ahead - Long Island Business News",
+      "date": "2026-12-31",
+      "source": "Long Island Business News",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQXdFRkF1M2RVbFlNZUhHVFpvSGFrTmlRUktuRVB4Vk5MUzUzZmstSEtwVE1CZDhYV2htTHk3ZjViMGZBY0drSjhXY0J6b0xKZXU1ZV85bkI1bThBNEZJdGQ2LWgxNmVadWRlNkRWOG9qYVdTcWJaZTJ4Qktybm54V0dlZXl4dzQ4QXdCc0l0U0dGM1ozVU5zZWVn?oc=5",
+      "snippet": "Long Island leaders reveal their predictions for the year ahead &nbsp;&nbsp; Long Island Business News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU3A3bUpwTU5nQ3hoWVg1NnBuOEpGMDVEaGlDQWVtaXJyQ0E2dHdWRVdJMXp5Z1M4NEtYT0lfckY3aERfcHgwcFRSc2t4M0RaRzRUUGZKbWN2UHBNcnVOMVZTOHRpMkNWSXc4SVNBa28wNTVLempEekZYUkxwYmxPQS16RlpHX0wzOG5mTUU4LVdlYjNVcjlhRmFITFp1cHNLdGFSWnRHS1FFZHhvTmtjeEFLN25mLUxqZDhTWEJjTDVuMzF6cGJueklXbWtrLTdrQWVDVjFxcExjT1NpdFBwSnNHY0lhMW8tTTdORzhn?oc=5",
+      "type": "article",
+      "title": "Access Scanning Provides Records Scanning Planning for Los Angeles Law Firms and Medical Practices - StreetInsider",
+      "date": "2026-12-31",
+      "source": "StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQU3A3bUpwTU5nQ3hoWVg1NnBuOEpGMDVEaGlDQWVtaXJyQ0E2dHdWRVdJMXp5Z1M4NEtYT0lfckY3aERfcHgwcFRSc2t4M0RaRzRUUGZKbWN2UHBNcnVOMVZTOHRpMkNWSXc4SVNBa28wNTVLempEekZYUkxwYmxPQS16RlpHX0wzOG5mTUU4LVdlYjNVcjlhRmFITFp1cHNLdGFSWnRHS1FFZHhvTmtjeEFLN25mLUxqZDhTWEJjTDVuMzF6cGJueklXbWtrLTdrQWVDVjFxcExjT1NpdFBwSnNHY0lhMW8tTTdORzhn?oc=5",
+      "snippet": "Access Scanning Provides Records Scanning Planning for Los Angeles Law Firms and Medical Practices &nbsp;&nbsp; StreetInsider"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE04cEZYR2RCSDV4bU1tQ3lYR1FxalJZTFJBUHFXRjdkNVZKRlpSS2tkWnptUllob0xlM2MtbE8zREUwWkxZdTgyb2o0S3hGeGYzalBRVHVtZTdLX2tsTkVNVWtjdjQzTS1j?oc=5",
+      "type": "article",
+      "title": "Luanxiang Fengji Xinghan Zenghui | Gaopeng Law Firm adds 16 new members to its partner team - 高朋律师事务所",
+      "date": "2026-12-31",
+      "source": "高朋律师事务所",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE04cEZYR2RCSDV4bU1tQ3lYR1FxalJZTFJBUHFXRjdkNVZKRlpSS2tkWnptUllob0xlM2MtbE8zREUwWkxZdTgyb2o0S3hGeGYzalBRVHVtZTdLX2tsTkVNVWtjdjQzTS1j?oc=5",
+      "snippet": "Luanxiang Fengji Xinghan Zenghui | Gaopeng Law Firm adds 16 new members to its partner team &nbsp;&nbsp; 高朋律师事务所"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2RmeU1yUkM0bmdzUUJxU1oweWJibndYT2NQV05TM2lSdUJadlRtQ3hwTlRiUXZCYkkxRUFJdlRiTE9yYVlIbmpSMElmdjJESHFWMnVzYmhjcGl0V3hLT3h5cUdwbFRJdEdOVHFDeEk3b2hIcVEzdG8wNFZ0dEtWRG5kczBOdkVhbmZzT0dGbzdhQQ?oc=5",
+      "type": "article",
+      "title": "Audits, lawsuit, Ethics Board actions document LORA probe - Unfiltered with Kiran",
+      "date": "2026-12-31",
+      "source": "Unfiltered with Kiran",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2RmeU1yUkM0bmdzUUJxU1oweWJibndYT2NQV05TM2lSdUJadlRtQ3hwTlRiUXZCYkkxRUFJdlRiTE9yYVlIbmpSMElmdjJESHFWMnVzYmhjcGl0V3hLT3h5cUdwbFRJdEdOVHFDeEk3b2hIcVEzdG8wNFZ0dEtWRG5kczBOdkVhbmZzT0dGbzdhQQ?oc=5",
+      "snippet": "Audits, lawsuit, Ethics Board actions document LORA probe &nbsp;&nbsp; Unfiltered with Kiran"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMilgJBVV95cUxNRGliZEY4TlJHTGFXX2ZXYnJZdU5ZajVCZEd3R0VCODJaYmlSdkVxWWhyekVUN21jZW5SeGF5SjdpQnVERGlydWhGWC1VUjNKdnl0Zi1oODVqOTliVHlscmtDeWhSTHZIVEVrRC1OWEV5SExWZGdRdGZ6N002WFZKSW9kTnRFOTNLN1gta0huVkVSUHhQbDVudlFieTRVLWhOUWpLdDRSbjBmMnVBOXFqU0NyOVRUU25YemFmQTJSUFpTaXgyd2w0X0lqejhGV19uVUVxbHZXRVhxSXZGaHVDa0U5WnJaMXdoZ2hBeUhFZE14VkVjbGV0YVVOV2pERjM4b1ZqaEVJLTVRTkMyZEQyQmdxWTBHUQ?oc=5",
       "type": "article",
@@ -85,6 +139,24 @@
       "snippet": "An AI Ethics Policy Cannot Intervene: Who Can Actually Stop the System? &nbsp;&nbsp; Legal Desire"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZE83M1Bob2VaLXk1eElpNlhpS042YVp0VlM2dnZwTnhINDg1SnNrRm12OE1kTjc3SFFvZU1TSEdBNzZBUlJ1Q3hTemdvZFUxaGhMQjZFSFB3SGZ0dWI4NkpNSzAwSDZHbUktVmxfMTlOMXVyekJsLVE2TjFLY0pnSG9YRDJ2cGtzM2xwTENCNE1tVTB4TkxwSUk5S2hILWQ1dUZjSlJZY1F0LVg2bjZqZXBRcWhxYzdxbndkR1duLWU5eE9pbW9hZndLdURSWEd3U1pJb3ZIZkVSNzlzRkNrVVhqNzRNLU1aOXg5YWVDRmV6a2hiUXhSN2txdFNMNko1WmphYjNXdjQ5aHJZWU1iZWZqajNmSlpjX2lMdzdEaW9NaENPSXhxbg?oc=5",
+      "type": "article",
+      "title": "Federal Reserve Issues Guidance On Implementation Plans And Other Enhanced Prudential Standards For Foreign Banking Organizations - Legal 500",
+      "date": "2026-12-30",
+      "source": "Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQZE83M1Bob2VaLXk1eElpNlhpS042YVp0VlM2dnZwTnhINDg1SnNrRm12OE1kTjc3SFFvZU1TSEdBNzZBUlJ1Q3hTemdvZFUxaGhMQjZFSFB3SGZ0dWI4NkpNSzAwSDZHbUktVmxfMTlOMXVyekJsLVE2TjFLY0pnSG9YRDJ2cGtzM2xwTENCNE1tVTB4TkxwSUk5S2hILWQ1dUZjSlJZY1F0LVg2bjZqZXBRcWhxYzdxbndkR1duLWU5eE9pbW9hZndLdURSWEd3U1pJb3ZIZkVSNzlzRkNrVVhqNzRNLU1aOXg5YWVDRmV6a2hiUXhSN2txdFNMNko1WmphYjNXdjQ5aHJZWU1iZWZqajNmSlpjX2lMdzdEaW9NaENPSXhxbg?oc=5",
+      "snippet": "Federal Reserve Issues Guidance On Implementation Plans And Other Enhanced Prudential Standards For Foreign Banking Organizations &nbsp;&nbsp; Legal 500"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMmR3Wmp6R3pzd3pYRGcyX0NfdkFrdURVZFJQU2JjRk01cGJxNUlIZHlzOVdxeThlZVdmZDFzT0loS3VKYmg1aG5kMVdVc2MycFZJMjZuaTlRdVprLUtNSHFMRUMxcVJTakhlZGxJQ1djaXpyU2Y4VVU5Y0kzVjhiQ0kzal9uRUxqWU5rX2JyZ1RwQWt4UWtBbFhzazR3V3FHei1RcklucmU5dUNkV01vWWRlNVNvbGc3RXVuUERJYUhNY3JwNTlEZlNhOUlDbmg5VWFxeEJkdzlGOFl6cGlVYWVTLS1GeVFyRXUtRWpOVE84TTVmc3Zyam5taw?oc=5",
+      "type": "article",
+      "title": "Adrian Fontes says outside employment with law firm complies with Arizona law and ethics - 12News",
+      "date": "2026-12-30",
+      "source": "12News",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMmR3Wmp6R3pzd3pYRGcyX0NfdkFrdURVZFJQU2JjRk01cGJxNUlIZHlzOVdxeThlZVdmZDFzT0loS3VKYmg1aG5kMVdVc2MycFZJMjZuaTlRdVprLUtNSHFMRUMxcVJTakhlZGxJQ1djaXpyU2Y4VVU5Y0kzVjhiQ0kzal9uRUxqWU5rX2JyZ1RwQWt4UWtBbFhzazR3V3FHei1RcklucmU5dUNkV01vWWRlNVNvbGc3RXVuUERJYUhNY3JwNTlEZlNhOUlDbmg5VWFxeEJkdzlGOFl6cGlVYWVTLS1GeVFyRXUtRWpOVE84TTVmc3Zyam5taw?oc=5",
+      "snippet": "Adrian Fontes says outside employment with law firm complies with Arizona law and ethics &nbsp;&nbsp; 12News"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxOMklTSDE3LU45VUNoTWY3bWpPa3JWYTI0dlJfVEVrYlZiTkt1M0xVTGNmTHY1TUw3RW9hcjZKQ1hzMkppcGVRRWV4aXZjbGhPckFxcTVaTi1kUmozRjkxeUdGYlEyakl3ZFJPa1NwRTNvb215RzhiNkZkM1ZWM2daZXRaSDZxNEtlMW5DZXZ0QWhQeDg?oc=5",
       "type": "article",
       "title": "What is fair market value in physician compensation? - Medical Economics",
@@ -146,6 +218,24 @@
       "source": "Forbes",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdGVzUUJHUG5SSXA0dUFjRzAxZkZkN2VUazluSVRJc3VVNi10VVF2UnlzTlBoc1pjbDRqY0NUaDFaZWRkRUtmMzZZUDZvUHpMd3A2RVRHQXdEU3ktWFpmLVBONGM5UkZnWXg0UnYzNnhqSjJ3VW1qazJDeTJYUHh3SVdjSG9vZDhXYVpyX0dLaWRfOEhiR3pWR1FiOW9fcmExMVBRUVR3VmZhZw?oc=5",
       "snippet": "Five Big Predictions For The Business Of Law In 2027 &nbsp;&nbsp; Forbes"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTRtMjV3WlFfZE9PdzJkdlQ2cks5UGlYeGZYQmV0SzViOFF1YXJ5LUI1QmZxWkFYSU1nMXlNamJKT3N3V3lJYkFhUnZoWjA?oc=5",
+      "type": "article",
+      "title": "South Korean Securities Firms Overhaul Investment Banking and Elevate New Leaders - 매일경제",
+      "date": "2026-12-29",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YMTRtMjV3WlFfZE9PdzJkdlQ2cks5UGlYeGZYQmV0SzViOFF1YXJ5LUI1QmZxWkFYSU1nMXlNamJKT3N3V3lJYkFhUnZoWjA?oc=5",
+      "snippet": "South Korean Securities Firms Overhaul Investment Banking and Elevate New Leaders &nbsp;&nbsp; 매일경제"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUFuc0NQOGE1NFQ5eFZRT3pYT1k4aGFoNFJ4QWxzb29ONjNmYVFCeWwwWXFfSHZ3cnNta2dTRWRfanZkQmFuMmg5cm5HZHJRc0lGWjNfdms3QkM2OTB6N3ExdEptRGtCNFJqVnY3QWluUTNRYnpmcHdFXzE0clVjbnhXZXZ6Z1NrV1lhUFRlMnZTZlFrM3pEclZ2YlFqZURGcHRoNDhxTy1XYlcxeHlnbWpwRkt4eV9hYzQ0?oc=5",
+      "type": "article",
+      "title": "DoubleU Games launches $16.25 per ADS tender offer for DoubleDown - scanx.trade",
+      "date": "2026-12-29",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUFuc0NQOGE1NFQ5eFZRT3pYT1k4aGFoNFJ4QWxzb29ONjNmYVFCeWwwWXFfSHZ3cnNta2dTRWRfanZkQmFuMmg5cm5HZHJRc0lGWjNfdms3QkM2OTB6N3ExdEptRGtCNFJqVnY3QWluUTNRYnpmcHdFXzE0clVjbnhXZXZ6Z1NrV1lhUFRlMnZTZlFrM3pEclZ2YlFqZURGcHRoNDhxTy1XYlcxeHlnbWpwRkt4eV9hYzQ0?oc=5",
+      "snippet": "DoubleU Games launches $16.25 per ADS tender offer for DoubleDown &nbsp;&nbsp; scanx.trade"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
@@ -1262,96 +1352,6 @@
       "source": "The National Law Review",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmdzV1h3MmRWMXJLQXB6d2RYbXY4My15YWQ2NncxVmZWM3ktTS1naWN3aXBxWE1JRUpIRVc0b0plSEpjTDdoWG52Y3lVY255SG02eUM1RmRJN1pLbXI5Q1R3WlJ4WEJEWHlGemhNR3R6Q1BObFFPWHR1SW1LWXRQa2hPY0RyV0V30gGOAUFVX3lxTE1ZMkZycHhBWmkteEdwcnY0eHdKZ1htc0RyUEFFSGpKeGQ1UUJnWmhUMjRGeUFkNkQyVTVMX3pXcmo1cl9EcjQ0LU1WVnJBSEtGQzk2UlB3anJHSmJadHhPaVM4V2IwMnctaEdiYmpIQ2o1cGlXcFhPd21LSGVLTEs5dEVHenF1TWJQX3VobHc?oc=5",
       "snippet": "AI's Impact Across the Private Equity Deal Life Cycle &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ2R2ZmU4aDNqX3FwdjQ0Z0xjcDQ3R0drMGV5WU0tTmRia3B5U3NpTmR4MUZRaVJDWkZlOXR4NGpwVVpJWmptNlNKR1dYRHdna0N3RVdfdG5GbUZVS1llTkJrMVpWWVpXdGNLdjZlZEZsM1B1SzZYOWxHWjBGcm9GaDZXRjRWQUhHdWtzcDBtQjROck9fY1BIeXphRHBiNnpMVVYwZ3k4VHUyTnZqMmNFVHplbGxuLWRGQlJHMjV4ZDFFQjQtVGw4VU5STzZJdlJuLURTLUlXSDVCbXVKTVptUQ?oc=5",
-      "type": "article",
-      "title": "Ethical Consumerism: A New Driver Of M&A In The Beauty And Clothing Industries - Legal 500",
-      "date": "2026-12-17",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZ2R2ZmU4aDNqX3FwdjQ0Z0xjcDQ3R0drMGV5WU0tTmRia3B5U3NpTmR4MUZRaVJDWkZlOXR4NGpwVVpJWmptNlNKR1dYRHdna0N3RVdfdG5GbUZVS1llTkJrMVpWWVpXdGNLdjZlZEZsM1B1SzZYOWxHWjBGcm9GaDZXRjRWQUhHdWtzcDBtQjROck9fY1BIeXphRHBiNnpMVVYwZ3k4VHUyTnZqMmNFVHplbGxuLWRGQlJHMjV4ZDFFQjQtVGw4VU5STzZJdlJuLURTLUlXSDVCbXVKTVptUQ?oc=5",
-      "snippet": "Ethical Consumerism: A New Driver Of M&A In The Beauty And Clothing Industries &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeEsxY09FcFVLWmVSd2FuSVRLSnctbVh2YWl2Z1ExYlc2TU9MRjM5WXpWelBDcUN2SmNMbC00ejNNN3VtZ0ZJNV82cmYydm9iUzBFZDctRlhuclNZdUUteGRvRUFTNU5RcTM2aDNBMWdXX0tBdDN6bk93aHVrQ1Y3RTZyNFo2ejdaMmdEWkVDdXpzcm41UlRFTzZKOGdJb1JySXdodTk0bE16c3d2MU9wUzVPd2h1bVJmMVktaGlYdUc4QlNRd1ZjNzhwTUVxWkJzM3BPSzVFYms?oc=5",
-      "type": "article",
-      "title": "Multi-Firm Statement In Response To 1940 Act Suits Against SPACs - Legal 500",
-      "date": "2026-12-17",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeEsxY09FcFVLWmVSd2FuSVRLSnctbVh2YWl2Z1ExYlc2TU9MRjM5WXpWelBDcUN2SmNMbC00ejNNN3VtZ0ZJNV82cmYydm9iUzBFZDctRlhuclNZdUUteGRvRUFTNU5RcTM2aDNBMWdXX0tBdDN6bk93aHVrQ1Y3RTZyNFo2ejdaMmdEWkVDdXpzcm41UlRFTzZKOGdJb1JySXdodTk0bE16c3d2MU9wUzVPd2h1bVJmMVktaGlYdUc4QlNRd1ZjNzhwTUVxWkJzM3BPSzVFYms?oc=5",
-      "snippet": "Multi-Firm Statement In Response To 1940 Act Suits Against SPACs &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekRoaURhVnNEVHotekpDcjd4Q25FZTlyWktyUG9tSkNyeU81MXdscnE0Tnp0Z19kUXZsV2lUbDZXR1EtWDNtVURKb1A0NFRYNi1seXIxcnJiRHlyX0tKLTR5a2IyQ253SWJnN3h1UmlFN3VHeVVIdkFnVlNFUXFWbEtOZmFZQTNQbzJV?oc=5",
-      "type": "article",
-      "title": "Kramer Partners Joins Green & Spiegel, Expanding Immigration Law Services in the Southeast - Lexology",
-      "date": "2026-12-17",
-      "source": "Lexology",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPekRoaURhVnNEVHotekpDcjd4Q25FZTlyWktyUG9tSkNyeU81MXdscnE0Tnp0Z19kUXZsV2lUbDZXR1EtWDNtVURKb1A0NFRYNi1seXIxcnJiRHlyX0tKLTR5a2IyQ253SWJnN3h1UmlFN3VHeVVIdkFnVlNFUXFWbEtOZmFZQTNQbzJV?oc=5",
-      "snippet": "Kramer Partners Joins Green & Spiegel, Expanding Immigration Law Services in the Southeast &nbsp;&nbsp; Lexology"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiogJBVV95cUxPb2pwLUFaWVdJdVBydXk2b1ZWMmFsN1JnRjJ4V25YLVVyQU43XzczaWxvRmF1a3lfWFotbHRwOFpPYU1VZHhoQXc2T0tSdUcxdkg3dDFoazBscUtLa0JHVDBWazBYd3BZMWtBWGg4VnNjT1pnMVVGMnJmUG1sc2tJSGxoN200T2YzOGJIc0hrMHYwVFhCYU9DaVpJT1JZeUdGQklOXy1PbHB0T0xkRmN3QUlFQzBsN2xIeHVYNXNZZmNTcTRxX0NLU1QyLWplSk9ITWU0Zm9HanBMZkJwYk5JclpGMG41ZU1CWGlkSDR1ZFhScXBhRW1WVnVHd3k0eTVSVFV5aHpIQ3lRdFIwV2FmSkN5Yks3WHhvTUNGbHl5Q1NnZw?oc=5",
-      "type": "article",
-      "title": "Healthcare M&A: Top 12 Considerations For Physicians Negotiating The Sale Of Their Practice To Private Equity - Legal 500",
-      "date": "2026-12-17",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPb2pwLUFaWVdJdVBydXk2b1ZWMmFsN1JnRjJ4V25YLVVyQU43XzczaWxvRmF1a3lfWFotbHRwOFpPYU1VZHhoQXc2T0tSdUcxdkg3dDFoazBscUtLa0JHVDBWazBYd3BZMWtBWGg4VnNjT1pnMVVGMnJmUG1sc2tJSGxoN200T2YzOGJIc0hrMHYwVFhCYU9DaVpJT1JZeUdGQklOXy1PbHB0T0xkRmN3QUlFQzBsN2xIeHVYNXNZZmNTcTRxX0NLU1QyLWplSk9ITWU0Zm9HanBMZkJwYk5JclpGMG41ZU1CWGlkSDR1ZFhScXBhRW1WVnVHd3k0eTVSVFV5aHpIQ3lRdFIwV2FmSkN5Yks3WHhvTUNGbHl5Q1NnZw?oc=5",
-      "snippet": "Healthcare M&A: Top 12 Considerations For Physicians Negotiating The Sale Of Their Practice To Private Equity &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEc2OGxjb1JmaldBN3I3VHl2SmhSX2wtNnlOZTQyUVZkZGpPQ3JQaEN6M2hzVWxqc1AxbzFzTTN2eG1BYl9wMmJMT3hqVHVQTlFqT3V4M0ZNWmdHOFEwaE1kTG43cm05U1FvbHlXc1hVd2duSHhQUVh6cE15bmg2QlB4c2pZRVAxMU5kTGlKTEdBS3hNWGt6dEFucFF3ZGI0eHJn?oc=5",
-      "type": "article",
-      "title": "NY Lawmakers Should Rethink Attorney Fee Law, Top Judge Says (2) - Bloomberg Law News",
-      "date": "2026-12-17",
-      "source": "Bloomberg Law News",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMEc2OGxjb1JmaldBN3I3VHl2SmhSX2wtNnlOZTQyUVZkZGpPQ3JQaEN6M2hzVWxqc1AxbzFzTTN2eG1BYl9wMmJMT3hqVHVQTlFqT3V4M0ZNWmdHOFEwaE1kTG43cm05U1FvbHlXc1hVd2duSHhQUVh6cE15bmg2QlB4c2pZRVAxMU5kTGlKTEdBS3hNWGt6dEFucFF3ZGI0eHJn?oc=5",
-      "snippet": "NY Lawmakers Should Rethink Attorney Fee Law, Top Judge Says (2) &nbsp;&nbsp; Bloomberg Law News"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxObmhvNDZ4VnRiRHRiZ0ZXblhtRkxxVzhwLTRZRHg1RF9NQ2kxVk1EYkNjX1dISHhqcGFENVNhSUFBa1YyRW1LWVYwNlZMdks5b3dQc1BoTVpJSXBGYm5JWDhTSF9NTlpHeHB0b0ZOdlBsNERPQTgxX2t2enJCYkJ1S29mbVR6ZDhhY25SSF93THlrcXFDTkRiVVFSbDdKQk0yeEtnVk4ySzR0TUFZYlplQ1RfVU8xbFFqa0JoTTVvM0RtR3I3aHRkbzQwMW0yZXN0ekt0WlBQaEpINEZoZnp1VkM5WDQydw?oc=5",
-      "type": "article",
-      "title": "Keeping power in check — Judicial review, parliamentary sovereignty and the rule of law in the UK - Law Society of Scotland",
-      "date": "2026-12-17",
-      "source": "Law Society of Scotland",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObmhvNDZ4VnRiRHRiZ0ZXblhtRkxxVzhwLTRZRHg1RF9NQ2kxVk1EYkNjX1dISHhqcGFENVNhSUFBa1YyRW1LWVYwNlZMdks5b3dQc1BoTVpJSXBGYm5JWDhTSF9NTlpHeHB0b0ZOdlBsNERPQTgxX2t2enJCYkJ1S29mbVR6ZDhhY25SSF93THlrcXFDTkRiVVFSbDdKQk0yeEtnVk4ySzR0TUFZYlplQ1RfVU8xbFFqa0JoTTVvM0RtR3I3aHRkbzQwMW0yZXN0ekt0WlBQaEpINEZoZnp1VkM5WDQydw?oc=5",
-      "snippet": "Keeping power in check — Judicial review, parliamentary sovereignty and the rule of law in the UK &nbsp;&nbsp; Law Society of Scotland"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUthdDNmTExudk93Z2J5NlotbkR5aktRREJVZm52T2xIa3NwWENiR1l4YS1TSDVJRTBsNFdUY1pPMkdDT1ktcHAzR0dNdG9YX2w1a3RlNldMR0cyRUpURldxcTc5OHlmazcyejBUTHEzY3M0YmRGQ0Q1LW96NGtzdlhfYlBtYzhJamN3R0RQLTRXZHQzZGJsMUpZTVlua1Z3WEhENC0xUHEzUC1VOVItMGUwT2pkX0dOVGdFaQ?oc=5",
-      "type": "article",
-      "title": "Ethics Corner: When Conflicts Rules Conflict - Legal 500",
-      "date": "2026-12-17",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRUthdDNmTExudk93Z2J5NlotbkR5aktRREJVZm52T2xIa3NwWENiR1l4YS1TSDVJRTBsNFdUY1pPMkdDT1ktcHAzR0dNdG9YX2w1a3RlNldMR0cyRUpURldxcTc5OHlmazcyejBUTHEzY3M0YmRGQ0Q1LW96NGtzdlhfYlBtYzhJamN3R0RQLTRXZHQzZGJsMUpZTVlua1Z3WEhENC0xUHEzUC1VOVItMGUwT2pkX0dOVGdFaQ?oc=5",
-      "snippet": "Ethics Corner: When Conflicts Rules Conflict &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirgFBVV95cUxNZkoyU01UUE9jV01mNEtMTkFoUUZZMkdOd2pINXFEWUttZGhlaWI4Z1JSUXFBNDJsUkRyOUF3eXNqRmRqdDg4UkJmdGkzT1BYZEFfUDBOS2hPeVVUNm82WEVBRHR5T3Z6RFR1UmVoX0JyQ3BWQ05KX1FxSWhFRzh1UjdaUW02UHlJZDhPaldYZDYzWTJvV3VZMWpfVDBIMU9xVVktNGRFeEdCZndweFE?oc=5",
-      "type": "article",
-      "title": "State's First Public Defender Aims to Evaluate Needs, Deploy Resources on Day 1 - Law.com",
-      "date": "2026-12-17",
-      "source": "Law.com",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZkoyU01UUE9jV01mNEtMTkFoUUZZMkdOd2pINXFEWUttZGhlaWI4Z1JSUXFBNDJsUkRyOUF3eXNqRmRqdDg4UkJmdGkzT1BYZEFfUDBOS2hPeVVUNm82WEVBRHR5T3Z6RFR1UmVoX0JyQ3BWQ05KX1FxSWhFRzh1UjdaUW02UHlJZDhPaldYZDYzWTJvV3VZMWpfVDBIMU9xVVktNGRFeEdCZndweFE?oc=5",
-      "snippet": "State's First Public Defender Aims to Evaluate Needs, Deploy Resources on Day 1 &nbsp;&nbsp; Law.com"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0ZoemVWSGFWY0VoLUxwSXZiZGxpRmFKVUpoeThHVlpLM3NTR19CVUQ3N2dTMXlPTzNhcEZMcnVGMDBMUkR1d2p2cGxaWWtMZWkxRFRfV3AzUWxITWV6VTJqQXBfM3BOcWR0MmtPWklaUXNjYnNRNzd2RVBzcXlRRUxIWWNUMmxBakxTZDl0R0haVVFmNjEwc3hiUWd2NkxfeVRJOURRVkthQQ?oc=5",
-      "type": "article",
-      "title": "HILL FARRER & BURRILL ELEVATES TONY TOOTELL AND CHASE BAKALY TO PARTNER - The National Law Review",
-      "date": "2026-12-16",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0ZoemVWSGFWY0VoLUxwSXZiZGxpRmFKVUpoeThHVlpLM3NTR19CVUQ3N2dTMXlPTzNhcEZMcnVGMDBMUkR1d2p2cGxaWWtMZWkxRFRfV3AzUWxITWV6VTJqQXBfM3BOcWR0MmtPWklaUXNjYnNRNzd2RVBzcXlRRUxIWWNUMmxBakxTZDl0R0haVVFmNjEwc3hiUWd2NkxfeVRJOURRVkthQQ?oc=5",
-      "snippet": "HILL FARRER & BURRILL ELEVATES TONY TOOTELL AND CHASE BAKALY TO PARTNER &nbsp;&nbsp; The National Law Review"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVnVZR25GZmkwaTVKaU9NZU9rV09kaWF0WXhkUWtXVXhSRTgwdTZ5aDJfeEt4SElfMlZoMTZ3d0ZoclNSU08xWmFWWE9Eay1qRkMyV1dfT055STZjOWE2TEp5ZllRU2ZjNi1VTHNBQmJ4V1ZWRHF5cmhlZHp0M3dCd1ZHWC1kekdWUkd2VkJNejN1eVNib2hpc19yamx5MkVCSDREWDRFWTJoMFhYSjVhSE14ZXoxbEhIVEJ1QU5Wc1ZuMm1Td3A2NVNqcEJlbVBfalMtVnNLY2s4QU9PRVFfVjB3?oc=5",
-      "type": "article",
-      "title": "DealFlow Events Announces \"Investing in Law Firms: A Discussion of MSOs, Equity and Debt\" - TradingView",
-      "date": "2026-12-16",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVnVZR25GZmkwaTVKaU9NZU9rV09kaWF0WXhkUWtXVXhSRTgwdTZ5aDJfeEt4SElfMlZoMTZ3d0ZoclNSU08xWmFWWE9Eay1qRkMyV1dfT055STZjOWE2TEp5ZllRU2ZjNi1VTHNBQmJ4V1ZWRHF5cmhlZHp0M3dCd1ZHWC1kekdWUkd2VkJNejN1eVNib2hpc19yamx5MkVCSDREWDRFWTJoMFhYSjVhSE14ZXoxbEhIVEJ1QU5Wc1ZuMm1Td3A2NVNqcEJlbVBfalMtVnNLY2s4QU9PRVFfVjB3?oc=5",
-      "snippet": "DealFlow Events Announces \"Investing in Law Firms: A Discussion of MSOs, Equity and Debt\" &nbsp;&nbsp; TradingView"
     }
   ]
 }
