@@ -1,8 +1,62 @@
 {
-  "lastRun": "2026-12-31T18:30:02.263051+00:00",
+  "lastRun": "2027-01-01T18:45:35.339101+00:00",
   "lastRunStatus": "partial: courtlistener: HTTP Error 401: Unauthorized",
-  "addedThisRun": 10,
+  "addedThisRun": 9,
   "items": [
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlNaODJGamowNnFqUU5oeUUzdUFRUzdJM0pSTF96UHV1X3lHMWt4eDhrdXFaaDdOZklVX0FNcTJ5d3BGTk12dVpuUWxITUNkNkRsRHQ4M1Bnb1E5dmxkUnhLVkRJaWJuVVZEZUthR3EtWnU3ODR1ZlpwQlBTX1FjZGdQcW5OMFlsS1J4REJFZnJxN3NpNnlJenhGa1ByQWw1XzJFdjBWd1RRN1JpbkpXT1hmTF9yaWVvS1dQaGZWN08yNGMxVm1GYVJCb1JiX3RSZHNhUzNtaDZERjRTSlV6LXZleDZzd9IB6wFBVV95cUxPQjFPRXpnZzZEM09VTmZRTUNhVXNaajZHb29WZ2tBV2UxOEx6TTIyaUg3SXBkSEhWc0hqbUJFZXlUTE1hSmQyRmY5Mmlib1JUSFpmZkl3WlI2Qzh1NDk4ZGxpWDJERGRhV1A4X1E1TU85UkZ2OVRXdmFuM0N3dFAxS19leVdud2ItMDNJcmNDSUtpRDhDN3RaSnRYSDJZUFFsNndBblhWbk96NU9tQUl6eTd1TWtNLU5zYi01SmxfeFppbUc1X19tUVNXaDhoY0ZJSHhfQ1U5WFBYQlo3QmtDaFIwNHhBeFJsbFZ3?oc=5",
+      "type": "article",
+      "title": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers - ETLegalWorld",
+      "date": "2027-01-01",
+      "source": "ETLegalWorld",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPRlNaODJGamowNnFqUU5oeUUzdUFRUzdJM0pSTF96UHV1X3lHMWt4eDhrdXFaaDdOZklVX0FNcTJ5d3BGTk12dVpuUWxITUNkNkRsRHQ4M1Bnb1E5dmxkUnhLVkRJaWJuVVZEZUthR3EtWnU3ODR1ZlpwQlBTX1FjZGdQcW5OMFlsS1J4REJFZnJxN3NpNnlJenhGa1ByQWw1XzJFdjBWd1RRN1JpbkpXT1hmTF9yaWVvS1dQaGZWN08yNGMxVm1GYVJCb1JiX3RSZHNhUzNtaDZERjRTSlV6LXZleDZzd9IB6wFBVV95cUxPQjFPRXpnZzZEM09VTmZRTUNhVXNaajZHb29WZ2tBV2UxOEx6TTIyaUg3SXBkSEhWc0hqbUJFZXlUTE1hSmQyRmY5Mmlib1JUSFpmZkl3WlI2Qzh1NDk4ZGxpWDJERGRhV1A4X1E1TU85UkZ2OVRXdmFuM0N3dFAxS19leVdud2ItMDNJcmNDSUtpRDhDN3RaSnRYSDJZUFFsNndBblhWbk96NU9tQUl6eTd1TWtNLU5zYi01SmxfeFppbUc1X19tUVNXaDhoY0ZJSHhfQ1U5WFBYQlo3QmtDaFIwNHhBeFJsbFZ3?oc=5",
+      "snippet": "CCI clears Blackstone-backed ASK Group's acquisition of SageOne Investment Managers &nbsp;&nbsp; ETLegalWorld"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMidkFVX3lxTE0tZmo5WWNGTjhqOWlrb2NBVjFnTFdmamZWSmJBeWcya1h6Ykk5V0laZWtUa1FGWHhNWHFCZ1hFT3c4bVR6OHNqN01vRlhuT3RidndkWjNpRE41NFUyYUV3bFN0bENSbG1VY01pR2JSeGtlYUhXaEE?oc=5",
+      "type": "article",
+      "title": "Ballwin Restaurant Bankruptcy Highlights Financing Costs - STL.News",
+      "date": "2027-01-01",
+      "source": "STL.News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tZmo5WWNGTjhqOWlrb2NBVjFnTFdmamZWSmJBeWcya1h6Ykk5V0laZWtUa1FGWHhNWHFCZ1hFT3c4bVR6OHNqN01vRlhuT3RidndkWjNpRE41NFUyYUV3bFN0bENSbG1VY01pR2JSeGtlYUhXaEE?oc=5",
+      "snippet": "Ballwin Restaurant Bankruptcy Highlights Financing Costs &nbsp;&nbsp; STL.News"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTdqU2JhaHlOSFZwcGY2U19nbXJTUklmZkdaNkJoSi1kbVhJMDRwcktxVXFhUHVVUVJ0YWdnQXNabnVJYUFZN3d0MDQ0WFpSbTZOczd0ZlQzY3ctTklCMUxaWE9CcWxTa2pLQktpbGpOOVljZE5QZUQ1X2NFUm02eWEwTFVMWkRxdFE?oc=5",
+      "type": "article",
+      "title": "McAfee & Taft elects record 17 new shareholders for 2027 - McAfee & Taft",
+      "date": "2027-01-01",
+      "source": "McAfee & Taft",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTdqU2JhaHlOSFZwcGY2U19nbXJTUklmZkdaNkJoSi1kbVhJMDRwcktxVXFhUHVVUVJ0YWdnQXNabnVJYUFZN3d0MDQ0WFpSbTZOczd0ZlQzY3ctTklCMUxaWE9CcWxTa2pLQktpbGpOOVljZE5QZUQ1X2NFUm02eWEwTFVMWkRxdFE?oc=5",
+      "snippet": "McAfee & Taft elects record 17 new shareholders for 2027 &nbsp;&nbsp; McAfee & Taft"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMnhOeXFPdzNvRjlyQmVjUEJQVnVqWmxkQ2Vael9uWmI4dWdLbUVQMmVmYWpOS19Qal9VTGtNTDJEQlpKeHg3b2k1RThPV1pFZzd0SUU4UHl4bzNZRWtVbUJtWC1iYlRyUENHTEtxcXZzZ2xsUFFXQ2lQdVp6aVZ5MnV4ZkN0VWl5VThtRUl0NE9ldXloeHFNZFNmRjByMzBNYjRJc2xocGk0dw?oc=5",
+      "type": "article",
+      "title": "Federal White Collar Prosecutions - Reuters",
+      "date": "2027-01-01",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMnhOeXFPdzNvRjlyQmVjUEJQVnVqWmxkQ2Vael9uWmI4dWdLbUVQMmVmYWpOS19Qal9VTGtNTDJEQlpKeHg3b2k1RThPV1pFZzd0SUU4UHl4bzNZRWtVbUJtWC1iYlRyUENHTEtxcXZzZ2xsUFFXQ2lQdVp6aVZ5MnV4ZkN0VWl5VThtRUl0NE9ldXloeHFNZFNmRjByMzBNYjRJc2xocGk0dw?oc=5",
+      "snippet": "Federal White Collar Prosecutions &nbsp;&nbsp; Reuters"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMicEFVX3lxTFB2VnlBcXZJLU9QTkh4emVDSDVGd2pfOC1aRTQtTVN6eGJEa1I3N2ExaW9MTC1jb3JTVmxsRmtoRjdYbUhLR21tSXZNX0lKOWRGQ2lnd3FrMnFseU85Z0pXeUl0MV9MSXJtMWdHNG5xbHo?oc=5",
+      "type": "article",
+      "title": "Doing Business in Estonia 2027: Tax and Investment Guide - EY",
+      "date": "2027-01-01",
+      "source": "EY",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2VnlBcXZJLU9QTkh4emVDSDVGd2pfOC1aRTQtTVN6eGJEa1I3N2ExaW9MTC1jb3JTVmxsRmtoRjdYbUhLR21tSXZNX0lKOWRGQ2lnd3FrMnFseU85Z0pXeUl0MV9MSXJtMWdHNG5xbHo?oc=5",
+      "snippet": "Doing Business in Estonia 2027: Tax and Investment Guide &nbsp;&nbsp; EY"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHZsWHZoOXBhV3dMNnVaQk9FSkl6VV9NaGk3dlNKdmhKc1lQaHRZN09qU3RtVGt1V2IwMi1VVTlXbDJlTXd5dEs0VTh4blo5YmEzOEc2bEVqZnVwbzVFWjhWNldkdDBiVW9KU2wzY2Mwb1dvTnlFQjFPVkhhYmxWQkViMVZ4SW1QcUFqeEpuNDJrbURweGc?oc=5",
+      "type": "article",
+      "title": "Faculty Advisor - Reuters",
+      "date": "2027-01-01",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHZsWHZoOXBhV3dMNnVaQk9FSkl6VV9NaGk3dlNKdmhKc1lQaHRZN09qU3RtVGt1V2IwMi1VVTlXbDJlTXd5dEs0VTh4blo5YmEzOEc2bEVqZnVwbzVFWjhWNldkdDBiVW9KU2wzY2Mwb1dvTnlFQjFPVkhhYmxWQkViMVZ4SW1QcUFqeEpuNDJrbURweGc?oc=5",
+      "snippet": "Faculty Advisor &nbsp;&nbsp; Reuters"
+    },
     {
       "id": "news:https://news.google.com/rss/articles/CBMiaEFVX3lxTE9kb20ycUhEbTRNRFRYRzVUTFFqSVFCSXNETHR1ckxOMGpic1VnTS1aUkxfMm5lZ1JJZXNTckV3LVhjRGZveV8tY0xlRmwwOHJXMUgycm9HZlphUlhnaTBlOXk5Y3BHSnZv?oc=5",
       "type": "article",
@@ -56,6 +110,15 @@
       "source": "Unfiltered with Kiran",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2RmeU1yUkM0bmdzUUJxU1oweWJibndYT2NQV05TM2lSdUJadlRtQ3hwTlRiUXZCYkkxRUFJdlRiTE9yYVlIbmpSMElmdjJESHFWMnVzYmhjcGl0V3hLT3h5cUdwbFRJdEdOVHFDeEk3b2hIcVEzdG8wNFZ0dEtWRG5kczBOdkVhbmZzT0dGbzdhQQ?oc=5",
       "snippet": "Audits, lawsuit, Ethics Board actions document LORA probe &nbsp;&nbsp; Unfiltered with Kiran"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUZ0YlFvYlZ1WGZJTHNJZlFQWFYwRHdsOFdGaDktX3ZFWV94ZVFVT25pT0JPUTQ3b2xaNW94Q3hkWGpVaDh2Mkk2WnplRWZjaWliYXJRei1zVE56ajQ3WUNZazdlakVTRDNFaGl5dlR3SC1GbWhaTkVwSUVnQ2ZZdjJ2MFNUZjU4RUo4TUpORUtPWDgwbUd0UU5BcU9UdDdRWGc?oc=5",
+      "type": "article",
+      "title": "Company Registration Cost Australia Non-Residents: A Founder's Budget and Set-Up Plan - Global Advisory Experts",
+      "date": "2026-12-31",
+      "source": "Global Advisory Experts",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQUZ0YlFvYlZ1WGZJTHNJZlFQWFYwRHdsOFdGaDktX3ZFWV94ZVFVT25pT0JPUTQ3b2xaNW94Q3hkWGpVaDh2Mkk2WnplRWZjaWliYXJRei1zVE56ajQ3WUNZazdlakVTRDNFaGl5dlR3SC1GbWhaTkVwSUVnQ2ZZdjJ2MFNUZjU4RUo4TUpORUtPWDgwbUd0UU5BcU9UdDdRWGc?oc=5",
+      "snippet": "Company Registration Cost Australia Non-Residents: A Founder's Budget and Set-Up Plan &nbsp;&nbsp; Global Advisory Experts"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMilgJBVV95cUxNRGliZEY4TlJHTGFXX2ZXYnJZdU5ZajVCZEd3R0VCODJaYmlSdkVxWWhyekVUN21jZW5SeGF5SjdpQnVERGlydWhGWC1VUjNKdnl0Zi1oODVqOTliVHlscmtDeWhSTHZIVEVrRC1OWEV5SExWZGdRdGZ6N002WFZKSW9kTnRFOTNLN1gta0huVkVSUHhQbDVudlFieTRVLWhOUWpLdDRSbjBmMnVBOXFqU0NyOVRUU25YemFmQTJSUFpTaXgyd2w0X0lqejhGV19uVUVxbHZXRVhxSXZGaHVDa0U5WnJaMXdoZ2hBeUhFZE14VkVjbGV0YVVOV2pERjM4b1ZqaEVJLTVRTkMyZEQyQmdxWTBHUQ?oc=5",
@@ -157,6 +220,15 @@
       "snippet": "Adrian Fontes says outside employment with law firm complies with Arizona law and ethics &nbsp;&nbsp; 12News"
     },
     {
+      "id": "news:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc29SOXcyV1ZaNHV3T1BaMWRFS2dvUElENHlsTjVVUUlMRkVReWRZTFFyMS1hMkNuMGVaU2tEZFpfNDFzLVlLbi1qSHN3dl9RWkNld19QdkxCbm9JeEJoZkMwRlVGRkJqbC1nWF9KRkQzLU5VeXY2RDR0ak9CNXBYZkpiQXBBbVh1XzBzY0oxdHJIWlpGdmp0ajRXRGlMbTRKUmNqMkhxbmp2VUE?oc=5",
+      "type": "article",
+      "title": "Carro sets up RM5bil ABS programme in Malaysia - The Star",
+      "date": "2026-12-30",
+      "source": "The Star",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc29SOXcyV1ZaNHV3T1BaMWRFS2dvUElENHlsTjVVUUlMRkVReWRZTFFyMS1hMkNuMGVaU2tEZFpfNDFzLVlLbi1qSHN3dl9RWkNld19QdkxCbm9JeEJoZkMwRlVGRkJqbC1nWF9KRkQzLU5VeXY2RDR0ak9CNXBYZkpiQXBBbVh1XzBzY0oxdHJIWlpGdmp0ajRXRGlMbTRKUmNqMkhxbmp2VUE?oc=5",
+      "snippet": "Carro sets up RM5bil ABS programme in Malaysia &nbsp;&nbsp; The Star"
+    },
+    {
       "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxOMklTSDE3LU45VUNoTWY3bWpPa3JWYTI0dlJfVEVrYlZiTkt1M0xVTGNmTHY1TUw3RW9hcjZKQ1hzMkppcGVRRWV4aXZjbGhPckFxcTVaTi1kUmozRjkxeUdGYlEyakl3ZFJPa1NwRTNvb215RzhiNkZkM1ZWM2daZXRaSDZxNEtlMW5DZXZ0QWhQeDg?oc=5",
       "type": "article",
       "title": "What is fair market value in physician compensation? - Medical Economics",
@@ -236,6 +308,15 @@
       "source": "scanx.trade",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTUFuc0NQOGE1NFQ5eFZRT3pYT1k4aGFoNFJ4QWxzb29ONjNmYVFCeWwwWXFfSHZ3cnNta2dTRWRfanZkQmFuMmg5cm5HZHJRc0lGWjNfdms3QkM2OTB6N3ExdEptRGtCNFJqVnY3QWluUTNRYnpmcHdFXzE0clVjbnhXZXZ6Z1NrV1lhUFRlMnZTZlFrM3pEclZ2YlFqZURGcHRoNDhxTy1XYlcxeHlnbWpwRkt4eV9hYzQ0?oc=5",
       "snippet": "DoubleU Games launches $16.25 per ADS tender offer for DoubleDown &nbsp;&nbsp; scanx.trade"
+    },
+    {
+      "id": "news:https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1l3QlhtdHo1SnJWdENsVXhONXBwNXA4eS00UmoxNXZZN2hncXAxZzNNVHhxQ1RlZl9Ec1cwbkFCdm1Da2VDWVM2RUFPVlhsUUNMY01fYk4wUzkxTUFvVlRUSWRVaUNPVnpENDc3Z3Nfb3RLVXRoQ2c2REl4X1hzeFo5MVJ5RmRscHV3bFUzS1N5Ym1VdTlhaGVoTDJfZE5mUlBJbHdWdGdZdUhFeTNaMkdn?oc=5",
+      "type": "article",
+      "title": "Former attorney for state agency among three people charged in corruption probe - Unfiltered with Kiran",
+      "date": "2026-12-29",
+      "source": "Unfiltered with Kiran",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc1l3QlhtdHo1SnJWdENsVXhONXBwNXA4eS00UmoxNXZZN2hncXAxZzNNVHhxQ1RlZl9Ec1cwbkFCdm1Da2VDWVM2RUFPVlhsUUNMY01fYk4wUzkxTUFvVlRUSWRVaUNPVnpENDc3Z3Nfb3RLVXRoQ2c2REl4X1hzeFo5MVJ5RmRscHV3bFUzS1N5Ym1VdTlhaGVoTDJfZE5mUlBJbHdWdGdZdUhFeTNaMkdn?oc=5",
+      "snippet": "Former attorney for state agency among three people charged in corruption probe &nbsp;&nbsp; Unfiltered with Kiran"
     },
     {
       "id": "news:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSDNLWk1uUWVwTS1RZll6WjliaWNvQW01bUdkb3dZaDJ3YS1Da2o4cWk5amxMcjRGaWk3Vjk1R1dxWmxUQWNLaG1Oa3RGdTR2MUNUTXpadkRaYk9ZdXZRVzJFQnVOcFFWNjZSTnNvNkRUME5GdS1kMmw0SWJlV3VJSXVlQmNqaDdTODZVUERreE5TZDlyS1d3dHBQVlVvcm9TSGh0MS1GbWlib05XZVVkdk1Md3E4bW5lY1l1Zk9hR0NfN28waEhUc0wxMmVHbHJrcUxN?oc=5",
@@ -1271,87 +1352,6 @@
       "source": "citybiz",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNVVHbEtzRnlSV1RnQnNpVmUtVWZScjRJY3hDNkZPQS16Q29Ib3Raamszd0Q5dTNKLXNjZ28wQ0trRENjTkg3UkxPcFA2QU5CZVJqWTNQdkhDY2VLVkdEN295OF9fM0dMY0RZazlNOXV2UHVjZWFRUkp1N0g5YVRuOW05MXNWZmRWc3AwQjdWSjgyZG9vYU1jakRUSEUweDdsSWpMSkZYTWNNQW5femU2UFpCNlhyY0JzRkRJS0FRYw?oc=5",
       "snippet": "C Street Advisory Group Expands Law Firm Advisory Practice With Two New Focus Areas &nbsp;&nbsp; citybiz"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU0FjZVBiSk95ek45T1ZsUG1wYlBIUUNYdlRVUkxTWUNLb29UeWxrclJFTFcyMmVsU3kxeDF2MnJueVZOZU53UGN1bm9nOGhVdFNla3JRM0E2QmYwb0tpYUxsYUJUeU1YS2taZ183VnVPQWthRmZ1RDhvLTh6TW9jclk2ZXA1LW1ScUlWUFpWRy1xRFBGTTdSZUxkX1p5ejJQTGItRVFNak9Zd1VoSncwMHlKSzNOajNrZ09SSE9KLTE0c1BjRVNCM2tzN0NLVWV6dERES3hlNzZ1cTVrTWZTS2VfWl91dG45dldWUlZIWlRxWHM?oc=5",
-      "type": "article",
-      "title": "Major changes to SRA authorisation applications: Implications for new firms, ABSs, entity changes and key role holders - Legal Futures",
-      "date": "2026-12-17",
-      "source": "Legal Futures",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOU0FjZVBiSk95ek45T1ZsUG1wYlBIUUNYdlRVUkxTWUNLb29UeWxrclJFTFcyMmVsU3kxeDF2MnJueVZOZU53UGN1bm9nOGhVdFNla3JRM0E2QmYwb0tpYUxsYUJUeU1YS2taZ183VnVPQWthRmZ1RDhvLTh6TW9jclk2ZXA1LW1ScUlWUFpWRy1xRFBGTTdSZUxkX1p5ejJQTGItRVFNak9Zd1VoSncwMHlKSzNOajNrZ09SSE9KLTE0c1BjRVNCM2tzN0NLVWV6dERES3hlNzZ1cTVrTWZTS2VfWl91dG45dldWUlZIWlRxWHM?oc=5",
-      "snippet": "Major changes to SRA authorisation applications: Implications for new firms, ABSs, entity changes and key role holders &nbsp;&nbsp; Legal Futures"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
-      "type": "article",
-      "title": "Deals tracker: MultiCare to acquire Astria hospital - Modern Healthcare",
-      "date": "2026-12-17",
-      "source": "Modern Healthcare",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFRqZk11amFzZnlZQnpGLWRMLUZDaXF3bUJGcUVMSTRXNVoxQzRzY2FHY3FpWjM2WWV3LVFReTJmQ0R6X2NWa3RwQ1BTcVBnT3pjV0JabVRaQ1QwNTd4MVZXeDNzR1MyRFdwT1ZXRHd0cDNJbUluYnFoUGNxM2s0dXZpNC1vaXN4ZEY4SWdHQjE?oc=5",
-      "snippet": "Deals tracker: MultiCare to acquire Astria hospital &nbsp;&nbsp; Modern Healthcare"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3hFTW9IQ29FZDFYY0xTM2Vsa0N0bzBweHhrUlBwSFdPX3ZIRy1zZlhQSjRKeUNNc1N6TmM1b0NOZUlndHkwdDhYaFVxdmtRLVk2Z3hRdUVjRFU5VkdZUTY0eXpuYnU4Tk41VGhwNlRrNUtjNzBiOUVmSF91WGJFRWx2VDRvdEJpbmJpZTR1R21uQ0k?oc=5",
-      "type": "article",
-      "title": "Jenner & Block Names Katya Jestin Co-Chair - Jenner & Block LLP",
-      "date": "2026-12-17",
-      "source": "Jenner & Block LLP",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd3hFTW9IQ29FZDFYY0xTM2Vsa0N0bzBweHhrUlBwSFdPX3ZIRy1zZlhQSjRKeUNNc1N6TmM1b0NOZUlndHkwdDhYaFVxdmtRLVk2Z3hRdUVjRFU5VkdZUTY0eXpuYnU4Tk41VGhwNlRrNUtjNzBiOUVmSF91WGJFRWx2VDRvdEJpbmJpZTR1R21uQ0k?oc=5",
-      "snippet": "Jenner & Block Names Katya Jestin Co-Chair &nbsp;&nbsp; Jenner & Block LLP"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi9wFBVV95cUxPanY2cUM2R1JsdEtqc29PdHNfck51cjBUWENPeTJKdWZVbXRtcWV2a0lVUVVxeEhHZHdRWkJkeWxyUG54eWR4SXZ0Q1AzN3BVS1cxc1RNb1BKVGJEWURCRlN4bGZqMGVGZlUyYngzUFJBVUhOdmdUSW1acnhmcXVoSmZaTElfelJUemR6N2ZudUltQ205bnNpT2IyUEJKZnJwblQzd0R6WE4zUmZiSTFCazJKTjdhYmdKV2VPVFB4THY1TU5mNTZrNDJkeXZNNVZCM3ViSV9SMEJxY3ZqX2F3X1JISVNVbWljcG82U3djaWZCRkxYSlBj?oc=5",
-      "type": "article",
-      "title": "Podcast - What Healthcare Investors Should Learn from California's CPOM Actions - Legal 500",
-      "date": "2026-12-17",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPanY2cUM2R1JsdEtqc29PdHNfck51cjBUWENPeTJKdWZVbXRtcWV2a0lVUVVxeEhHZHdRWkJkeWxyUG54eWR4SXZ0Q1AzN3BVS1cxc1RNb1BKVGJEWURCRlN4bGZqMGVGZlUyYngzUFJBVUhOdmdUSW1acnhmcXVoSmZaTElfelJUemR6N2ZudUltQ205bnNpT2IyUEJKZnJwblQzd0R6WE4zUmZiSTFCazJKTjdhYmdKV2VPVFB4THY1TU5mNTZrNDJkeXZNNVZCM3ViSV9SMEJxY3ZqX2F3X1JISVNVbWljcG82U3djaWZCRkxYSlBj?oc=5",
-      "snippet": "Podcast - What Healthcare Investors Should Learn from California's CPOM Actions &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcThLengwamY0TEQwQ3F4NHhVdTc4V0t3NFZfczRRUGFVa2ZrdV9CY1dJZ2ZaX0VjQXpBbUZDYkZDRXNKYmlUZ2ZMZ1VDM1JRejlvUDB0TjJDTnVhMWd3Yk5FSWM4S2lYNkd0dUl1MzNtMlJiSF9lYWU0RU5jN1B6dGpkV3VkbnZlSjlYRlg4bEZQZlg3Vmt6aGcybzVFZTVvLW5ObDMzVno4SC14WW1WMVlEc3pPOTdYM0IxcTd0NS1uUFFqdUtkdTJQa2ZiWkhvdXJiVHF1MkFlcE9peUpXYjFQRTRJU0E?oc=5",
-      "type": "article",
-      "title": "US Securities And Exchange Commission Proposes Rules For Hedging Disclosure - Legal 500",
-      "date": "2026-12-17",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNcThLengwamY0TEQwQ3F4NHhVdTc4V0t3NFZfczRRUGFVa2ZrdV9CY1dJZ2ZaX0VjQXpBbUZDYkZDRXNKYmlUZ2ZMZ1VDM1JRejlvUDB0TjJDTnVhMWd3Yk5FSWM4S2lYNkd0dUl1MzNtMlJiSF9lYWU0RU5jN1B6dGpkV3VkbnZlSjlYRlg4bEZQZlg3Vmt6aGcybzVFZTVvLW5ObDMzVno4SC14WW1WMVlEc3pPOTdYM0IxcTd0NS1uUFFqdUtkdTJQa2ZiWkhvdXJiVHF1MkFlcE9peUpXYjFQRTRJU0E?oc=5",
-      "snippet": "US Securities And Exchange Commission Proposes Rules For Hedging Disclosure &nbsp;&nbsp; Legal 500"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUJUbWIxZE1aWTFqMkJ4NkV1Z0lPN0RGY21yQzlFTWNRTVBjNFVCTGhYZ0hKcElFRWxHTEJsMGZSQ1lGWl9OUUgzMWJkei1DckJiaFQ1MzdkYWNwVE1fVjgzdWlXeW5iVnQ2Mjhyc0psMjBLTWV5UXFYR0NudXFkVy13cU1CZmtvY2N3UjZxaTRrZWc2d3pnZ3J1Qy1qVTgyZjQxY0pMMERJeEcteF9z0gFWQVVfeXFMTkZOZmdVa3ExcVhXZFNWaXgzVVFSZlppUTlLanFjdDZzLU1jYU8xMzcyT2tyOVdsTWt1Vm55cXdCZVN6b0RWWWl6d2xNdFRMZVM5cVlCZHc?oc=5",
-      "type": "article",
-      "title": "Chancery Defers Contempt Bid By Research Network Buyer - Law360",
-      "date": "2026-12-17",
-      "source": "Law360",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVUJUbWIxZE1aWTFqMkJ4NkV1Z0lPN0RGY21yQzlFTWNRTVBjNFVCTGhYZ0hKcElFRWxHTEJsMGZSQ1lGWl9OUUgzMWJkei1DckJiaFQ1MzdkYWNwVE1fVjgzdWlXeW5iVnQ2Mjhyc0psMjBLTWV5UXFYR0NudXFkVy13cU1CZmtvY2N3UjZxaTRrZWc2d3pnZ3J1Qy1qVTgyZjQxY0pMMERJeEcteF9z0gFWQVVfeXFMTkZOZmdVa3ExcVhXZFNWaXgzVVFSZlppUTlLanFjdDZzLU1jYU8xMzcyT2tyOVdsTWt1Vm55cXdCZVN6b0RWWWl6d2xNdFRMZVM5cVlCZHc?oc=5",
-      "snippet": "Chancery Defers Contempt Bid By Research Network Buyer &nbsp;&nbsp; Law360"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0toaHdXNG43di1SaWY1dVJvRnh4QUhzQjFzWGhEbExULThvMjFJWEFQMVZaeGVVbVpIT29zNzIzNjdfVDhheU5nYVhnLTdad1V5Z3FwMEpoQXlfOXgwMTI3ZXFIMEhXeTQ1NmI3bXBxQXJKTncwV3pNRUQzTnQ1Tkd6MWdFaF9HMThsR28yNHpNdWhocHZwby14d3NJRnlxNHc?oc=5",
-      "type": "article",
-      "title": "Intapp Celeste, the expert AI coworker for the business of the firm, now runs more than 140 use cases - Quantisnow",
-      "date": "2026-12-17",
-      "source": "Quantisnow",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQ0toaHdXNG43di1SaWY1dVJvRnh4QUhzQjFzWGhEbExULThvMjFJWEFQMVZaeGVVbVpIT29zNzIzNjdfVDhheU5nYVhnLTdad1V5Z3FwMEpoQXlfOXgwMTI3ZXFIMEhXeTQ1NmI3bXBxQXJKTncwV3pNRUQzTnQ1Tkd6MWdFaF9HMThsR28yNHpNdWhocHZwby14d3NJRnlxNHc?oc=5",
-      "snippet": "Intapp Celeste, the expert AI coworker for the business of the firm, now runs more than 140 use cases &nbsp;&nbsp; Quantisnow"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMihgFBVV95cUxQclAtb05ha2dvZmVvSzhZQV9TZDFuZnZmbG1hNGROM1FOLXdvM2FWVERQRUlDMzE2Nnhzd2JRWXdST2xpZ19RNVgtQTBQM1NNR3BXSGdYZDg0VVlPeDl5R1Frb0VWVTlhN3NJNnUzZ2lac0R6Z3V3eXF6bEs5Y3RtbUx4cmc5UQ?oc=5",
-      "type": "article",
-      "title": "Three Fights Over Litigation Funding Rules That Law Firm Investors Should Watch - JD Supra",
-      "date": "2026-12-17",
-      "source": "JD Supra",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQclAtb05ha2dvZmVvSzhZQV9TZDFuZnZmbG1hNGROM1FOLXdvM2FWVERQRUlDMzE2Nnhzd2JRWXdST2xpZ19RNVgtQTBQM1NNR3BXSGdYZDg0VVlPeDl5R1Frb0VWVTlhN3NJNnUzZ2lac0R6Z3V3eXF6bEs5Y3RtbUx4cmc5UQ?oc=5",
-      "snippet": "Three Fights Over Litigation Funding Rules That Law Firm Investors Should Watch &nbsp;&nbsp; JD Supra"
-    },
-    {
-      "id": "news:https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmdzV1h3MmRWMXJLQXB6d2RYbXY4My15YWQ2NncxVmZWM3ktTS1naWN3aXBxWE1JRUpIRVc0b0plSEpjTDdoWG52Y3lVY255SG02eUM1RmRJN1pLbXI5Q1R3WlJ4WEJEWHlGemhNR3R6Q1BObFFPWHR1SW1LWXRQa2hPY0RyV0V30gGOAUFVX3lxTE1ZMkZycHhBWmkteEdwcnY0eHdKZ1htc0RyUEFFSGpKeGQ1UUJnWmhUMjRGeUFkNkQyVTVMX3pXcmo1cl9EcjQ0LU1WVnJBSEtGQzk2UlB3anJHSmJadHhPaVM4V2IwMnctaEdiYmpIQ2o1cGlXcFhPd21LSGVLTEs5dEVHenF1TWJQX3VobHc?oc=5",
-      "type": "article",
-      "title": "AI's Impact Across the Private Equity Deal Life Cycle - The National Law Review",
-      "date": "2026-12-17",
-      "source": "The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSmdzV1h3MmRWMXJLQXB6d2RYbXY4My15YWQ2NncxVmZWM3ktTS1naWN3aXBxWE1JRUpIRVc0b0plSEpjTDdoWG52Y3lVY255SG02eUM1RmRJN1pLbXI5Q1R3WlJ4WEJEWHlGemhNR3R6Q1BObFFPWHR1SW1LWXRQa2hPY0RyV0V30gGOAUFVX3lxTE1ZMkZycHhBWmkteEdwcnY0eHdKZ1htc0RyUEFFSGpKeGQ1UUJnWmhUMjRGeUFkNkQyVTVMX3pXcmo1cl9EcjQ0LU1WVnJBSEtGQzk2UlB3anJHSmJadHhPaVM4V2IwMnctaEdiYmpIQ2o1cGlXcFhPd21LSGVLTEs5dEVHenF1TWJQX3VobHc?oc=5",
-      "snippet": "AI's Impact Across the Private Equity Deal Life Cycle &nbsp;&nbsp; The National Law Review"
     }
   ]
 }
